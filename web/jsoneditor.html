@@ -1,12 +1,12 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 id="title" data-navbaractive="navjsoneditor" class="h2">JSON Editor</h1>
+    <h1 id="title" data-navbaractive="navjsoneditor" class="h2">JSON-редактор</h1>
 </div>
 
 <form id="formConfig">
     <div class="card mb-3">
         <select id="select--ConfigName" name="ConfigName" class="form-control">
-            <option>-- please select --</option>
+            <option>-- выберите --</option>
             <option value="Algorithms">algorithms.config.txt</option>
             <option value="Coins">coins.config.txt</option>
             <option value="Combos">combos.config.txt</option>
@@ -102,8 +102,8 @@ $(function() {
             }
 
             if (cfg.IsLocked) {
-                document.querySelector('.modal-body').innerHTML = 'To be able to save, manually set parameter "APIlockConfig" to "0" in config.txt';
-                document.querySelector('.modal-title').textContent = 'Warning: config lock is enabled';
+                document.querySelector('.modal-body').innerHTML = 'Для сохранения вручную установите параметр "APIlockConfig" в "0" в config.txt';
+                document.querySelector('.modal-title').textContent = 'Внимание: блокировка конфигурации включена';
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
                 return false;
@@ -111,11 +111,11 @@ $(function() {
             $.post("/saveconfigjson", $(this).serialize()).done(function (data) {
                 var mbody, mtitle;
                 if (data.Success) {
-                    mbody = 'RainbowMiner will pick up the new configuration after the current round has ended.';
-                    mtitle = 'Configuration saved!';
+                    mbody = 'Bitcoin One Hour подхватит новую конфигурацию после завершения текущего раунда.';
+                    mtitle = 'Конфигурация сохранена!';
                 } else {
-                    mbody = 'Something went wrong or the configuration is locked via APILockConfig in config.txt';
-                    mtitle = 'Configuration NOT saved!';
+                    mbody = 'Что-то пошло не так или конфигурация заблокирована через APILockConfig в config.txt';
+                    mtitle = 'Конфигурация НЕ сохранена!';
                 }
                 document.querySelector('.modal-body').innerHTML = mbody;
                 document.querySelector('.modal-title').textContent = mtitle;

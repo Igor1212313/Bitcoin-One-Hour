@@ -6,18 +6,18 @@ Param(
     [string]$Color = "Yellow"
 )
     Write-Host " "
-    Write-Host "Hints (read them all! It will make entering data much easier):" -ForegroundColor $Color
+    Write-Host "Подсказки (прочитайте все! Так вводить данные будет намного проще):" -ForegroundColor $Color
     Write-Host " "
-    Write-Host "- press Return to accept the defaults" -ForegroundColor $Color
-    Write-Host "- fields marked with * are mandatory" -ForegroundColor $Color
-    Write-Host "- use comma `",`" to separate list entries" -ForegroundColor $Color
-    Write-Host "- add new entries to a list, by adding a `"+`" in front of your input" -ForegroundColor $Color
-    Write-Host "- remove entries from a list, by adding a `"-`" in front of your input" -ForegroundColor $Color
-    Write-Host "- enter `"list`" or `"help`" to show a list of all valid entries" -ForegroundColor $Color
-    Write-Host "- enter `"back`" or `"<`" to repeat the last input" -ForegroundColor $Color
-    Write-Host "- enter `"delete`" to clear a non-mandatory entry" -ForegroundColor $Color
-    Write-Host "- enter `"save`" or `"done`" to end config and save changes" -ForegroundColor $Color
-    Write-Host "- enter `"exit`" or `"cancel`" to abort without any changes to the configuration" -ForegroundColor $Color
+    Write-Host "- нажмите Enter, чтобы принять значения по умолчанию" -ForegroundColor $Color
+    Write-Host "- поля, отмеченные *, обязательны для заполнения" -ForegroundColor $Color
+    Write-Host "- используйте запятую `",`" для разделения элементов списка" -ForegroundColor $Color
+    Write-Host "- добавьте `"+`" перед вводом, чтобы добавить элемент в список" -ForegroundColor $Color
+    Write-Host "- добавьте `"-`" перед вводом, чтобы удалить элемент из списка" -ForegroundColor $Color
+    Write-Host "- введите `"list`" или `"help`", чтобы показать все допустимые значения" -ForegroundColor $Color
+    Write-Host "- введите `"back`" или `"<`", чтобы вернуться к предыдущему шагу" -ForegroundColor $Color
+    Write-Host "- введите `"delete`", чтобы очистить необязательное поле" -ForegroundColor $Color
+    Write-Host "- введите `"save`" или `"done`", чтобы завершить настройку и сохранить изменения" -ForegroundColor $Color
+    Write-Host "- введите `"exit`" или `"cancel`", чтобы выйти без сохранения изменений" -ForegroundColor $Color
     Write-Host " "
 }
 
@@ -28,21 +28,21 @@ Param(
     [string]$Color = "Cyan"
 )
     Write-Host " "
-    Write-Host "- estimate_current: the pool's current calculated profitability-estimation (more switching, relies on the honesty of the pool)" -ForegroundColor $Color
-    Write-Host "- estimate_last24h: the pool's calculated profitability-estimation for the past 24 hours (less switching, relies on the honesty of the pool)" -ForegroundColor $Color
-    Write-Host "- actual_last24h: the actual profitability over the past 24 hours (less switching)" -ForegroundColor $Color
-    Write-Host "- minimum (or minimum-2): the minimum value of estimate_current and actual_last24h will be used" -ForegroundColor $Color
-    Write-Host "- maximum (or maximum-2): the maximum value of estimate_current and actual_last24h will be used" -ForegroundColor $Color
-    Write-Host "- average (or average-2): the calculated average of estimate_current and actual_last24h will be used" -ForegroundColor $Color
-    Write-Host "- minimume (or minimum-2e): the minimum value of estimate_current and estimate_last24h will be used" -ForegroundColor $Color
-    Write-Host "- maximume (or maximum-2e): the maximum value of estimate_current and estimate_last24h will be used" -ForegroundColor $Color
-    Write-Host "- averagee (or average-2e): the calculated average of estimate_current and estimate_last24h will be used" -ForegroundColor $Color
-    Write-Host "- minimumh (or minimum-2h): the minimum value of estimate_last24h and actual_last24h will be used" -ForegroundColor $Color
-    Write-Host "- maximumh (or maximum-2h): the maximum value of estimate_last24h and actual_last24h will be used" -ForegroundColor $Color
-    Write-Host "- averageh (or average-2h): the calculated average of estimate_last24h and actual_last24h will be used" -ForegroundColor $Color
-    Write-Host "- minimumall (or minimum-3): the minimum value of the above three values will be used" -ForegroundColor $Color
-    Write-Host "- maximumall (or maximum-3): the maximum value of the above three values will be used" -ForegroundColor $Color
-    Write-Host "- averageall (or average-3): the calculated average of the above three values will be used" -ForegroundColor $Color
+    Write-Host "- estimate_current: текущая расчётная доходность пула (больше переключений, зависит от честности пула)" -ForegroundColor $Color
+    Write-Host "- estimate_last24h: расчётная доходность пула за последние 24 часа (меньше переключений, зависит от честности пула)" -ForegroundColor $Color
+    Write-Host "- actual_last24h: фактическая доходность за последние 24 часа (меньше переключений)" -ForegroundColor $Color
+    Write-Host "- minimum (or minimum-2): используется минимум из estimate_current и actual_last24h" -ForegroundColor $Color
+    Write-Host "- maximum (or maximum-2): используется максимум из estimate_current и actual_last24h" -ForegroundColor $Color
+    Write-Host "- average (or average-2): используется среднее из estimate_current и actual_last24h" -ForegroundColor $Color
+    Write-Host "- minimume (or minimum-2e): используется минимум из estimate_current и estimate_last24h" -ForegroundColor $Color
+    Write-Host "- maximume (or maximum-2e): используется максимум из estimate_current и estimate_last24h" -ForegroundColor $Color
+    Write-Host "- averagee (or average-2e): используется среднее из estimate_current и estimate_last24h" -ForegroundColor $Color
+    Write-Host "- minimumh (or minimum-2h): используется минимум из estimate_last24h и actual_last24h" -ForegroundColor $Color
+    Write-Host "- maximumh (or maximum-2h): используется максимум из estimate_last24h и actual_last24h" -ForegroundColor $Color
+    Write-Host "- averageh (or average-2h): используется среднее из estimate_last24h и actual_last24h" -ForegroundColor $Color
+    Write-Host "- minimumall (or minimum-3): используется минимум из всех трёх значений" -ForegroundColor $Color
+    Write-Host "- maximumall (or maximum-3): используется максимум из всех трёх значений" -ForegroundColor $Color
+    Write-Host "- averageall (or average-3): используется среднее из всех трёх значений" -ForegroundColor $Color
     Write-Host " "
 }
 
@@ -53,13 +53,13 @@ Param(
     [string]$Color = "Cyan"
 )
     Write-Host " "
-    Write-Host "- Live: live pool price" -ForegroundColor $Color
-    Write-Host "- Minute_5: five minutes moving average" -ForegroundColor $Color
-    Write-Host "- Minute_10: ten minutes moving average" -ForegroundColor $Color
-    Write-Host "- Hour: one hour moving average" -ForegroundColor $Color
-    Write-Host "- Day: one day moving average" -ForegroundColor $Color
-    Write-Host "- ThreeDay: three day moving average" -ForegroundColor $Color
-    Write-Host "- Week: one week moving average" -ForegroundColor $Color
+    Write-Host "- Live: текущая цена пула" -ForegroundColor $Color
+    Write-Host "- Minute_5: скользящее среднее за пять минут" -ForegroundColor $Color
+    Write-Host "- Minute_10: скользящее среднее за десять минут" -ForegroundColor $Color
+    Write-Host "- Hour: скользящее среднее за один час" -ForegroundColor $Color
+    Write-Host "- Day: скользящее среднее за один день" -ForegroundColor $Color
+    Write-Host "- ThreeDay: скользящее среднее за три дня" -ForegroundColor $Color
+    Write-Host "- Week: скользящее среднее за одну неделю" -ForegroundColor $Color
     Write-Host " "
 }
 
@@ -149,14 +149,14 @@ function Start-Setup {
         }
 
         Write-Host " "
-        Write-Host "*** RainbowMiner Configuration ***" -BackgroundColor Green -ForegroundColor Black
+        Write-Host "*** Bitcoin One Hour — Настройка ***" -BackgroundColor Green -ForegroundColor Black
         Write-Host " "
 
         try {
             $TotalMem = (($Global:DeviceCache.AllDevices | Where-Object {$_.Type -eq "Gpu" -and @("amd","intel","nvidia") -icontains $_.Vendor}).OpenCl.GlobalMemSize | Measure-Object -Sum).Sum / 1GB
             if ($IsWindows) {$TotalSwap = (Get-CimInstance Win32_PageFile | Select-Object -ExpandProperty FileSize | Measure-Object -Sum).Sum / 1GB}
             if ($TotalSwap -and $TotalMem -gt $TotalSwap) {
-                Write-Log -Level Warn "You should increase your windows pagefile to at least $TotalMem GB"
+                Write-Log -Level Warn "Рекомендуется увеличить файл подкачки Windows как минимум до $TotalMem ГБ"
                 Write-Host " "
             }
         } catch {}
@@ -172,7 +172,7 @@ function Start-Setup {
 
             if ((Test-Path ".\setup.json") -and ($SetupJson = Get-Content ".\setup.json" -Raw -ErrorAction Ignore | ConvertFrom-Json -ErrorAction Ignore)) {
 
-                Write-Host "The following data has been found in .\setup.json:" -ForegroundColor Yellow
+                Write-Host "В файле .\setup.json найдены следующие данные:" -ForegroundColor Yellow
                 Write-Host " "
                 $p = [console]::ForegroundColor
                 [console]::ForegroundColor = "Cyan"
@@ -190,16 +190,16 @@ function Start-Setup {
                     $ConfigActual | Add-Member WorkerName "$(if ($SetupJson.Autostart.WorkerName) {$SetupJson.Autostart.WorkerName} else {$DefaultWorkerName})" -Force
                     $ConfigActual | Add-Member DeviceName "$($DoSetupDevices -join ",")" -Force
                     Write-Host
-                    Write-Host "Autostarting with the following values" -BackgroundColor Yellow -ForegroundColor Black
+                    Write-Host "Автозапуск со следующими параметрами" -BackgroundColor Yellow -ForegroundColor Black
                     Write-Host " "
-                    Write-Host "WorkerName = $($ConfigActual.WorkerName)" -ForegroundColor Yellow
-                    Write-Host "DeviceName = $($ConfigActual.DeviceName)" -ForegroundColor Yellow
-                    Write-Host "ConfigName = $($DoSetupConfigs -join ",")" -ForegroundColor Yellow
+                    Write-Host "Имя воркера = $($ConfigActual.WorkerName)" -ForegroundColor Yellow
+                    Write-Host "Имя устройства = $($ConfigActual.DeviceName)" -ForegroundColor Yellow
+                    Write-Host "Имя конфигурации = $($DoSetupConfigs -join ",")" -ForegroundColor Yellow
                     Write-Host " "
                 }
 
                 if (-not ($DoSetupConfigs | Measure-Object).Count) {
-                    $DoSetupConfigs = Read-HostArray "Choose, which parts to import (enter `"All`" for complete, or leave empty to start normal setup) " -Valid (@("All")+$SetupJsonFields) -Characters "A-Z"
+                    $DoSetupConfigs = Read-HostArray "Выберите, какие части импортировать (введите `"All`" для полного импорта или оставьте пустым для обычной настройки) " -Valid (@("All")+$SetupJsonFields) -Characters "A-Z"
                 }
 
                 if (($DoSetupConfigs | Measure-Object).Count) {
@@ -219,7 +219,7 @@ function Start-Setup {
                             $WorkerName = $ConfigActual.WorkerName
                             if (-not $WorkerName -or $WorkerName -eq "`$WorkerName") {
                                 do {
-                                    $WorkerName = Read-HostString -Prompt "Enter your worker's name" -Default $DefaultWorkerName -Mandatory -Characters "A-Z0-9"
+                                    $WorkerName = Read-HostString -Prompt "Введите имя воркера" -Default $DefaultWorkerName -Mandatory -Characters "A-Z0-9"
                                 } until ($WorkerName)
                             }
                             if ($WorkerName -ne "exit") {
@@ -254,32 +254,32 @@ function Start-Setup {
                 $Config | Add-Member DisableMSIAmonitor $true -Force
             }
         } else {
-            Write-Host "Please choose, what to configure:" -ForegroundColor Yellow
+            Write-Host "Выберите, что настроить:" -ForegroundColor Yellow
             Write-Host " "
-            Write-Host "- Wallet: setup wallet addresses, worker and username, API-keys" -ForegroundColor Yellow
-            Write-Host "- Common: setup the most common RainbowMiner settings and flags" -ForegroundColor Yellow
-            Write-Host "- Energycosts: setup energy consumption values" -ForegroundColor Yellow
-            Write-Host "- Selection: select which pools, miners, algorithms to use" -ForegroundColor Yellow
-            Write-Host "- All: step through the full setup, configuring all" -ForegroundColor Yellow
-            Write-Host "- Miners: finetune miners, add command-line arguments, penalty values and more (only for the technical savvy user)" -ForegroundColor Yellow
-            Write-Host "- Pools: finetune pools, add different coin wallets, penalty values and more" -ForegroundColor Yellow
-            Write-Host "- Devices: finetune devices, select algorithms, coins and more" -ForegroundColor Yellow
-            Write-Host "- Algorithms: finetune global settings for algorithms, penalty, minimum hashrate and more" -ForegroundColor Yellow
-            Write-Host "- Coins: finetune global settings for dedicated coins, wallets, penalty, minimum hashrate and more" -ForegroundColor Yellow
-            Write-Host "- OC-Profiles: create or edit overclocking profiles" -ForegroundColor Yellow
+            Write-Host "- Wallet: адреса кошельков, воркер, имя пользователя, API-ключи" -ForegroundColor Yellow
+            Write-Host "- Common: основные настройки и флаги RainbowMiner" -ForegroundColor Yellow
+            Write-Host "- Energycosts: параметры энергопотребления" -ForegroundColor Yellow
+            Write-Host "- Selection: выбор пулов, майнеров и алгоритмов" -ForegroundColor Yellow
+            Write-Host "- All: полная пошаговая настройка всех параметров" -ForegroundColor Yellow
+            Write-Host "- Miners: тонкая настройка майнеров, аргументы командной строки, штрафы и др. (для опытных пользователей)" -ForegroundColor Yellow
+            Write-Host "- Pools: тонкая настройка пулов, кошельки монет, штрафы и др." -ForegroundColor Yellow
+            Write-Host "- Devices: тонкая настройка устройств, алгоритмы, монеты и др." -ForegroundColor Yellow
+            Write-Host "- Algorithms: глобальные настройки алгоритмов, штрафы, минимальный хешрейт и др." -ForegroundColor Yellow
+            Write-Host "- Coins: глобальные настройки монет, кошельки, штрафы, минимальный хешрейт и др." -ForegroundColor Yellow
+            Write-Host "- OC-Profiles: создание и редактирование профилей разгона" -ForegroundColor Yellow
             if (@(Get-ConfigArray $Config.PoolName) -contains "MiningRigRentals") {
-                Write-Host "- MRR: list and delete rigs at MiningRigRentals" -ForegroundColor Yellow
+                Write-Host "- MRR: список и удаление ригов на MiningRigRentals" -ForegroundColor Yellow
             }
-            Write-Host "- Network: API and client/server setup for multiple rigs within one network" -ForegroundColor Yellow
-            Write-Host "- Scheduler: different power prices and selective pause for timespans" -ForegroundColor Yellow
+            Write-Host "- Network: настройка API и клиент/сервер для нескольких ригов в одной сети" -ForegroundColor Yellow
+            Write-Host "- Scheduler: разные тарифы на электроэнергию и выборочная пауза по расписанию" -ForegroundColor Yellow
             Write-Host " "
             if (-not $Config.WorkerName -or -not $Config.PoolName) {
-                Write-Host " WARNING: without the following data, RainbowMiner is not able to start mining. " -BackgroundColor Yellow -ForegroundColor Black
-                if (-not $Config.WorkerName) {Write-Host "- No workername defined! Please go to [W]allets and input a workername! " -ForegroundColor Yellow}
-                if (-not $Config.PoolName)   {Write-Host "- No pool selected! Please go to [S]elections and add some pools! " -ForegroundColor Yellow}            
+                Write-Host " ВНИМАНИЕ: без следующих данных RainbowMiner не сможет начать майнинг. " -BackgroundColor Yellow -ForegroundColor Black
+                if (-not $Config.WorkerName) {Write-Host "- Имя воркера не задано! Перейдите в [W]allets и укажите имя воркера! " -ForegroundColor Yellow}
+                if (-not $Config.PoolName)   {Write-Host "- Пул не выбран! Перейдите в [S]elections и добавьте пулы! " -ForegroundColor Yellow}            
                 Write-Host " "
             }
-            $SetupType = Read-HostString -Prompt "$(if ($SetupOnly) {"Wi[z]ard, "})[W]allets, [C]ommon, [E]nergycosts, [S]elections, [A]ll, [M]iners, [P]ools, [D]evices, A[l]gorithms, Co[i]ns, [O]C-Profiles, $(if (@(Get-ConfigArray $Config.PoolName) -icontains "MiningRigRentals") {"M[r]r, "})[N]etwork, Sc[h]eduler, E[x]it $(if ($SetupOnly) {"setup"} else {"configuration and start mining"})" -Default "X"  -Mandatory -Characters "ZWCESAMPDLIONRHX"
+            $SetupType = Read-HostString -Prompt "$(if ($SetupOnly) {"М[a]стер, "})[W]allets, [C]ommon, [E]nergycosts, [S]elections, [A]ll, [M]iners, [P]ools, [D]evices, A[l]gorithms, Co[i]ns, [O]C-Profiles, $(if (@(Get-ConfigArray $Config.PoolName) -icontains "MiningRigRentals") {"M[r]r, "})[N]etwork, Sc[h]eduler, E[x]it $(if ($SetupOnly) {"настройки"} else {"настройки и запуск майнинга"})" -Default "X"  -Mandatory -Characters "ZWCESAMPDLIONRHX"
         }
 
         if ($SetupType -eq "Z") {$IsInitialSetup = $true;$SetupType = "A"}
@@ -308,7 +308,16 @@ function Start-Setup {
             if (-not $IsInitialSetup) {
                 Clear-Host
                 Write-Host " "
-                Write-Host "*** $GlobalSetupName Configuration ***" -BackgroundColor Green -ForegroundColor Black
+                $GlobalSetupNameDisplay = Switch ($GlobalSetupName) {
+                    "Wallet" { "Кошельки" }
+                    "Common" { "Общие настройки" }
+                    "Energycost" { "Энергозатраты" }
+                    "Selection" { "Выбор" }
+                    "Network" { "Сеть" }
+                    "All" { "Полная настройка" }
+                    default { $GlobalSetupName }
+                }
+                Write-Host "*** Bitcoin One Hour — $GlobalSetupNameDisplay ***" -BackgroundColor Green -ForegroundColor Black
             }
             Write-HostSetupHints
 
@@ -344,7 +353,7 @@ function Start-Setup {
                         "startsetup" {
                             # Start setup procedure
                             Write-Host ' '
-                            Write-Host '(1) Basic Setup' -ForegroundColor Green
+                            Write-Host '(1) Основная настройка' -ForegroundColor Green
                             Write-Host ' '
 
                             $GlobalSetupStepStore = $false
@@ -353,27 +362,27 @@ function Start-Setup {
                         "wallet" {                                                                             
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "Do you want to mine to autoexchange pools and earn BTC?" -ForegroundColor Cyan
-                                Write-Host "It is easy: Lookup your BTC wallet address and copy it to your clipboard, then press the right mouse key in this window to paste" -ForegroundColor Cyan
-                                Write-Host "If you do not want to use autoexchange pools, leave this empty (or enter `"clear`" to make it empty) and press return " -ForegroundColor Cyan
+                                Write-Host "Хотите майнить на пулах с автообменом и получать BTC?" -ForegroundColor Cyan
+                                Write-Host "Найдите адрес BTC-кошелька, скопируйте в буфер обмена и вставьте правой кнопкой мыши в это окно" -ForegroundColor Cyan
+                                Write-Host "Если не нужны пулы с автообменом, оставьте пустым (или введите `"clear`") и нажмите Enter " -ForegroundColor Cyan
                                 Write-Host " "
                             }
-                            $Config.Wallet = Read-HostString -Prompt "Enter your BTC wallet address ($(if ($Config.Wallet) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $Config.Wallet -MinLength 34 -MaxLength 64 -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Wallet = Read-HostString -Prompt "Введите адрес BTC-кошелька ($(if ($Config.Wallet) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $Config.Wallet -MinLength 34 -MaxLength 64 -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
 
                         "addcoins1" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "Now is your chance to add other currency wallets (e.g. enter XMR for Monero, ETH for Ethash ...)" -ForegroundColor Cyan
+                                Write-Host "Сейчас можно добавить кошельки других монет (например, XMR для Monero, ETH для Ethash ...)" -ForegroundColor Cyan
                                 Write-Host " "
                             }
-                            $addcoins = Read-HostBool -Prompt "Do you want to add/edit $(if ($CoinsAdded.Count) {"another "})wallet addresses of non-BTC currencies?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $addcoins = Read-HostBool -Prompt "Хотите добавить/изменить $(if ($CoinsAdded.Count) {"ещё один "})адрес кошелька для монет, отличных от BTC?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
 
                         "addcoins2" {
                             if ($addcoins) {
                                 $CoinsActual = Get-Content $ConfigFiles["Coins"].Path | ConvertFrom-Json
-                                $addcoin = Read-HostString -Prompt "Which currency do you want to add/edit (leave empty for none) " -Default "" -Valid (Get-PoolsInfo "Currency") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $addcoin = Read-HostString -Prompt "Какую валюту добавить/изменить (оставьте пустым, чтобы пропустить) " -Default "" -Valid (Get-PoolsInfo "Currency") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if (-not $CoinsActual.$addcoin) {
                                     $CoinsActual | Add-Member $addcoin ($CoinsDefault | ConvertTo-Json -Depth 10 | ConvertFrom-Json) -Force
                                 }
@@ -384,7 +393,7 @@ function Start-Setup {
 
                         "addcoins3" {
                             if ($addcoins -and $addcoin) {
-                                $CoinsActual.$addcoin.Wallet = Read-HostString -Prompt "Enter your ${addcoin} wallet address " -Default $CoinsActual.$addcoin.Wallet -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $CoinsActual.$addcoin.Wallet = Read-HostString -Prompt "Введите адрес кошелька ${addcoin} " -Default $CoinsActual.$addcoin.Wallet -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $CoinsActual.$addcoin.Wallet = $CoinsActual.$addcoin.Wallet.Trim()
                                 $CoinsActual.$addcoin | Add-Member EnableAutoPool "1" -Force
                                 $CoinsActualSave = [PSCustomObject]@{}
@@ -401,17 +410,17 @@ function Start-Setup {
                         "nicehash" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "If you plan to mine on Nicehash, you need to register an account with them, to get a NiceHash mining wallet address (please read the Pools section of our readme!). " -ForegroundColor Cyan
-                                Write-Host "If you do not want to use Nicehash as a pool, leave this empty (or enter `"clear`" to make it empty) and press return " -ForegroundColor Cyan
+                                Write-Host "Для майнинга на NiceHash зарегистрируйте аккаунт и получите адрес майнинг-кошелька (см. раздел Pools в readme). " -ForegroundColor Cyan
+                                Write-Host "Если не нужен NiceHash, оставьте пустым (или введите `"clear`") и нажмите Enter " -ForegroundColor Cyan
                                 Write-Host " "
                             }
 
-                            $NicehashWallet = Read-HostString -Prompt "Enter your NiceHash BTC mining wallet address ($(if ($NicehashWallet) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $NicehashWallet -MinLength 34 -MaxLength 64 -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $NicehashWallet = Read-HostString -Prompt "Введите адрес майнинг-кошелька NiceHash BTC ($(if ($NicehashWallet) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $NicehashWallet -MinLength 34 -MaxLength 64 -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "nicehash2" {
                             if ($NiceHashWallet -and ($NiceHashWallet -eq "`$Wallet" -or $NiceHashWallet -eq $Config.Wallet)) {
-                                Write-Host "You have entered your default wallet as Nicehash wallet. This is no longer possible, mining on Nicehash will be disabled for now." -ForegroundColor Yellow
-                                Write-Host "Go to nicehash.com and create your mining wallet first, in case you want to mine on Nicehash. " -ForegroundColor Yellow
+                                Write-Host "Основной кошелёк указан как кошелёк NiceHash. Это больше невозможно — майнинг на NiceHash временно отключён." -ForegroundColor Yellow
+                                Write-Host "Создайте майнинг-кошелёк на nicehash.com, если хотите майнить на NiceHash. " -ForegroundColor Yellow
                                 $NiceHashWallet = ''
                             } else {
                                 $GlobalSetupStepStore = $false
@@ -431,10 +440,10 @@ function Start-Setup {
                             if ($PoolNames -icontains "NiceHash") {
                                 if ($IsInitialSetup) {
                                     Write-Host " "
-                                    Write-Host "You will mine on Nicehash. If you want to see your balance in RainbowMiner, you can now enter your API Key and the API Secret. Create a new key-pair on `"My Settings->API key`" page, `"Wallet permission->View..`" and `"Mining permission->View..`" need to be set. " -ForegroundColor Cyan
+                                    Write-Host "Вы будете майнить на NiceHash. Для отображения баланса введите API Key и API Secret. Создайте пару на странице `"My Settings->API key`" с правами Wallet и Mining -> View. " -ForegroundColor Cyan
                                     Write-Host " "
                                 }
-                                $NicehashOrganizationID = Read-HostString -Prompt "Enter your Nicehash Organization Id (found on `"My Settings->API key`", enter including all '-')" -Default $NicehashOrganizationID -Characters "0-9a-f-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NicehashOrganizationID = Read-HostString -Prompt "Введите Organization Id NiceHash (на странице `"My Settings->API key`", со всеми «-»)" -Default $NicehashOrganizationID -Characters "0-9a-f-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -443,7 +452,7 @@ function Start-Setup {
                         "nicehashapikey" {
                             $PoolNames = @(Get-ConfigArray $Config.PoolName)
                             if ($PoolNames -icontains "NiceHash") {
-                                $NicehashAPIKey = Read-HostString -Prompt "Enter your Nicehash API Key (found on `"Settings`" page, enter including all '-')" -Default $NicehashAPIKey -Characters "0-9a-f-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NicehashAPIKey = Read-HostString -Prompt "Введите API Key NiceHash (на странице Settings, со всеми «-»)" -Default $NicehashAPIKey -Characters "0-9a-f-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -452,7 +461,7 @@ function Start-Setup {
                         "nicehashapisecret" {
                             $PoolNames = @(Get-ConfigArray $Config.PoolName)
                             if ($PoolNames -icontains "NiceHash") {
-                                $NicehashAPISecret = Read-HostString -Prompt "Enter your Nicehash API Secret (enter including all '-')" -Default $NicehashAPISecret -Characters "0-9a-f-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NicehashAPISecret = Read-HostString -Prompt "Введите API Secret NiceHash (со всеми «-»)" -Default $NicehashAPISecret -Characters "0-9a-f-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -461,20 +470,20 @@ function Start-Setup {
                         "workername" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "Every pool wants the miner to send a worker's name. You can change the name later. Please enter only letters and numbers. " -ForegroundColor Cyan
+                                Write-Host "Каждый пул требует указать имя воркера. Его можно изменить позже. Используйте только буквы и цифры. " -ForegroundColor Cyan
                                 Write-Host " "
                             }
-                            $Config.WorkerName = Read-HostString -Prompt "Enter your worker's name" -Default "$(if ($Config.WorkerName) {$Config.WorkerName} else {$DefaultWorkerName})" -Mandatory -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.WorkerName = Read-HostString -Prompt "Введите имя воркера" -Default "$(if ($Config.WorkerName) {$Config.WorkerName} else {$DefaultWorkerName})" -Mandatory -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
 
 
                         "mrr" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "If you plan to offer your rig for rent at MiningRigRentals, you will have to register an account with them and choose a username. Enter this username now, or leave empty to disable MiningRigRentals (can be activated, later) " -ForegroundColor Cyan
+                                Write-Host "Для аренды рига на MiningRigRentals зарегистрируйтесь и укажите имя пользователя. Оставьте пустым, чтобы отключить MRR (можно включить позже) " -ForegroundColor Cyan
                                 Write-Host " "
                             }
-                            $MRRUser = Read-HostString -Prompt "Enter your MiningRigRentals user name" -Default $MRRUser -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $MRRUser = Read-HostString -Prompt "Введите имя пользователя MiningRigRentals" -Default $MRRUser -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
 
                             $PoolNames = @(Get-ConfigArray $Config.PoolName)
                             if (-not $MRRUser) {
@@ -490,10 +499,10 @@ function Start-Setup {
                             if ($PoolNames -match "MiningRigRentals") {
                                 if ($IsInitialSetup) {
                                     Write-Host " "
-                                    Write-Host "To offer your rig at MRR, you will need an API Key and Secret (each rig should have it's own). Create each pair on MiningRigRentals's `"</> API Keys`" page. " -ForegroundColor Cyan
+                                    Write-Host "Для аренды на MRR нужны API Key и Secret (у каждого рига свои). Создайте на странице `"</> API Keys`" MiningRigRentals. " -ForegroundColor Cyan
                                     Write-Host " "
                                 }
-                                $MRRApiKey = Read-HostString -Prompt "Enter your MiningRigRentals API Key (create on MRR's `"</> API Keys`" page)" -Default $MRRApiKey -Characters "0-9a-f" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $MRRApiKey = Read-HostString -Prompt "Введите API Key MiningRigRentals (создайте на странице `"</> API Keys`")" -Default $MRRApiKey -Characters "0-9a-f" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -502,7 +511,7 @@ function Start-Setup {
                         "mrrapisecret" {
                             $PoolNames = @(Get-ConfigArray $Config.PoolName)
                             if ($PoolNames -match "MiningRigRentals") {
-                                $MRRApiSecret = Read-HostString -Prompt "Enter your MiningRigRentals API Secret (create on MRR's `"</> API Keys`" page)" -Default $MRRApiSecret -Characters "0-9a-f" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $MRRApiSecret = Read-HostString -Prompt "Введите API Secret MiningRigRentals (создайте на странице `"</> API Keys`")" -Default $MRRApiSecret -Characters "0-9a-f" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -511,42 +520,42 @@ function Start-Setup {
                         "region" {
                             $Regions = Get-Regions -AsHash
                             Write-Host " "
-                            Write-Host "Choose the region, that is nearest to your rigs (remember: you can always simply accept the default by pressing return): " -ForegroundColor Cyan
+                            Write-Host "Выберите регион, ближайший к вашим ригам (можно принять значение по умолчанию, нажав Enter): " -ForegroundColor Cyan
                             $p = [console]::ForegroundColor
                             [console]::ForegroundColor = "Cyan"
-                            $Regions.Keys | Foreach-Object {[PSCustomObject]@{Name=$Regions.$_;Value=$_}} | Group-Object -Property Name | Sort-Object Name | Format-Table @{Name="Region";Expression={$_.Name}},@{Name="Valid shortcuts/entries";Expression={"$(($_.Group.Value | Sort-Object) -join ", ")"}} | Out-Host
+                            $Regions.Keys | Foreach-Object {[PSCustomObject]@{Name=$Regions.$_;Value=$_}} | Group-Object -Property Name | Sort-Object Name | Format-Table @{Name="Регион";Expression={$_.Name}},@{Name="Допустимые сокращения/значения";Expression={"$(($_.Group.Value | Sort-Object) -join ", ")"}} | Out-Host
                             [console]::ForegroundColor = $p
                             Write-Host " "
-                            $Config.Region = Read-HostString -Prompt "Enter your region" -Default $Config.Region -Mandatory -Characters "A-Z" -Valid ($Regions.Keys + $Regions.Values | Foreach-Object {$_.ToLower()} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Region = Read-HostString -Prompt "Введите ваш регион" -Default $Config.Region -Mandatory -Characters "A-Z" -Valid ($Regions.Keys + $Regions.Values | Foreach-Object {$_.ToLower()} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableminerstatus" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "RainbowMiner can track this and all of your rig's status at https://rbminer.net (or another compatible service) " -ForegroundColor Cyan
-                                Write-Host "If you enable this feature, you may enter an existing miner status key or create a new one. " -ForegroundColor Cyan
-                                Write-Host "It is possible to enter an email address or a https://pushover.net user key to be notified in case your rig is offline. " -ForegroundColor Cyan
+                                Write-Host "RainbowMiner может отслеживать статус этого и всех ваших ригов на https://rbminer.net (или совместимом сервисе) " -ForegroundColor Cyan
+                                Write-Host "При включении можно ввести существующий ключ или создать новый. " -ForegroundColor Cyan
+                                Write-Host "Можно указать email или ключ pushover.net для уведомлений об офлайне. " -ForegroundColor Cyan
                                 Write-Host " "
                             }
-                            $Config.EnableMinerStatus = Read-HostBool -Prompt "Do you want to enable central monitoring?" -Default $Config.EnableMinerStatus | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableMinerStatus = Read-HostBool -Prompt "Включить централизованный мониторинг?" -Default $Config.EnableMinerStatus | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "minerstatusurl" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.MinerStatusURL = Read-HostString -Prompt "Enter the miner monitoring url" -Default $Config.MinerStatusUrl -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MinerStatusURL = Read-HostString -Prompt "Введите URL мониторинга майнера" -Default $Config.MinerStatusUrl -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "minerstatuskey" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.MinerStatusKey = Read-HostString -Prompt "Enter your miner monitoring status key (or enter `"new`" to create one)" -Default $Config.MinerStatusKey -Characters "nwA-F0-9-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MinerStatusKey = Read-HostString -Prompt "Введите ключ статуса (или `"new`" для создания нового)" -Default $Config.MinerStatusKey -Characters "nwA-F0-9-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.MinerStatusKey = $Config.MinerStatusKey.Trim()
                                 if ($Config.MinerStatusKey -eq "new" -or $Config.MinerStatusKey -eq "") {
                                     $Config.MinerStatusKey = Get-MinerStatusKey
                                     if ($Config.MinerStatusKey -ne "") {
-                                        Write-Host "A new miner status key has been created: " -ForegroundColor Cyan                                        
+                                        Write-Host "Создан новый ключ статуса майнера: " -ForegroundColor Cyan                                        
                                         Write-Host $Config.MinerStatusKey -ForegroundColor Yellow
-                                        Write-Host "Copy and save or write this down, to access your stats at $($Config.MinerStatusUrl)" -ForegroundColor Cyan
-                                        Write-Host "Do not forget to save your changes, or the key will not be stored into your config." -ForegroundColor Cyan
+                                        Write-Host "Скопируйте и сохраните ключ для доступа к статистике на $($Config.MinerStatusUrl)" -ForegroundColor Cyan
+                                        Write-Host "Не забудьте сохранить изменения, иначе ключ не попадёт в конфигурацию." -ForegroundColor Cyan
                                         Write-Host " "
                                     }
                                 }
@@ -556,42 +565,42 @@ function Start-Setup {
                         }
                         "showremotemachines" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.ShowRemoteMachines = Read-HostString -Prompt "Show other machines with the same Miner Status Key ($(if ($Config.ShowRemoteMachines) {"enter 'clear'"} else {"leave empty"}) to show if is server only)?" -Default $Config.ShowRemoteMachines -Valid @("","0","1") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ShowRemoteMachines = Read-HostString -Prompt "Показывать другие машины с тем же ключом статуса ($(if ($Config.ShowRemoteMachines) {"введите 'clear'"} else {"оставьте пустым"}) — только если это сервер)?" -Default $Config.ShowRemoteMachines -Valid @("","0","1") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "minerstatusemail" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.MinerStatusEmail = Read-HostString -Prompt "Enter a offline notification eMail ($(if ($Config.MinerStatusEmail) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.MinerStatusEmail -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MinerStatusEmail = Read-HostString -Prompt "Введите email для уведомлений об офлайне ($(if ($Config.MinerStatusEmail) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.MinerStatusEmail -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "pushoveruserkey" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.PushOverUserKey = Read-HostString -Prompt "Enter your https://pushover.net user key ($(if ($Config.PushOverUserKey) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.PushOverUserKey -Characters "A-Z0-9" -MinLength 30 -MaxLength 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.PushOverUserKey = Read-HostString -Prompt "Введите ключ пользователя pushover.net ($(if ($Config.PushOverUserKey) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.PushOverUserKey -Characters "A-Z0-9" -MinLength 30 -MaxLength 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "minerstatusmaxtemp" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.MinerStatusMaxTemp = Read-HostDouble -Prompt "Enter max. GPU temperature. If temp. rises above that value, a notification will be triggered" -Default $Config.MinerStatusMaxTemp -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MinerStatusMaxTemp = Read-HostDouble -Prompt "Макс. температура GPU. При превышении будет отправлено уведомление" -Default $Config.MinerStatusMaxTemp -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "minerstatusmaxcrashesperhour" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.MinerStatusMaxCrashesPerHour = Read-HostInt -Prompt "Enter max. crashes per hour allowed before a notification will be triggered (enter -1 to turn off)" -Default $Config.MinerStatusMaxCrashesPerHour -Min -1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MinerStatusMaxCrashesPerHour = Read-HostInt -Prompt "Макс. сбоев в час до уведомления (введите -1 для отключения)" -Default $Config.MinerStatusMaxCrashesPerHour -Min -1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "diskmingb" {
                             if (Get-Yes $Config.EnableMinerStatus) {
-                                $Config.DiskMinGB = Read-HostDouble -Prompt "Enter min. disk space in GB. If the disk space drops below that value, a notification will be triggered" -Default $Config.DiskMinGB -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.DiskMinGB = Read-HostDouble -Prompt "Мин. свободное место на диске в ГБ. При падении ниже — уведомление" -Default $Config.DiskMinGB -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -600,29 +609,29 @@ function Start-Setup {
                             if ($IsInitialSetup) {
                                 Write-Host " "
                                 if ($Config.RunMode -eq "server") {
-                                    Write-Host "All clients will be connected to this machines API port. Please write it down!" -ForegroundColor Cyan
+                                    Write-Host "Все клиенты подключатся к API-порту этой машины. Запишите его!" -ForegroundColor Cyan
                                     Write-Host " "
                                 } else {
-                                    Write-Host "Let's start with the local setup of this machine's API." -ForegroundColor Cyan
+                                    Write-Host "Начнём с локальной настройки API этой машины." -ForegroundColor Cyan
                                     Write-Host " "
                                 }
-                                Write-Host "RainbowMiner can be monitored using your webbrowser via API:" -Foreground Cyan
-                                Write-Host "- on this machine: http://localhost:$($Config.APIport)" -ForegroundColor Cyan
-                                Write-Host "- on most devices in the network: http://$($Session.MachineName):$($Config.APIport)" -ForegroundColor Cyan
-                                Write-Host "- on any other device in the network: http://$($Session.MyIP):$($Config.APIport)" -ForegroundColor Cyan
-                                Write-Host "- it is strongly recommended, that you enable auth and/or restrict access to specific IP-addresses in the following" -ForegroundColor Cyan
+                                Write-Host "RainbowMiner можно мониторить через браузер по API:" -Foreground Cyan
+                                Write-Host "- на этой машине: http://localhost:$($Config.APIport)" -ForegroundColor Cyan
+                                Write-Host "- на большинстве устройств в сети: http://$($Session.MachineName):$($Config.APIport)" -ForegroundColor Cyan
+                                Write-Host "- на любом устройстве в сети: http://$($Session.MyIP):$($Config.APIport)" -ForegroundColor Cyan
+                                Write-Host "- настоятельно рекомендуется включить авторизацию и/или ограничить доступ по IP" -ForegroundColor Cyan
                                 Write-Host " "
                             }
-                            $Config.APIport = Read-HostInt -Prompt "If needed, choose a different API port" -Default $Config.APIport -Mandatory -Min 1000 -Max 9999 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.APIport = Read-HostInt -Prompt "При необходимости выберите другой порт API" -Default $Config.APIport -Mandatory -Min 1000 -Max 9999 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "apiinit" {
                             if (-not (Test-APIServer -Port $Config.APIport)) {
                                 Write-Host " "
-                                Write-Host "Warning: the API is currently visible locally, on http://localhost:$($Config.APIport), only." -ForegroundColor Yellow
+                                Write-Host "Внимание: API сейчас доступен только локально на http://localhost:$($Config.APIport)." -ForegroundColor Yellow
                                 Write-Host " "
-                                if ($InitAPIServer = Read-HostBool -Prompt "Do you want to enable the API in your network? " -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                if ($InitAPIServer = Read-HostBool -Prompt "Включить API в вашей сети? " -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                     Write-Host " "
-                                    Write-Host "Ok, enable remote access to your API now.$(if (-not $Session.IsAdmin) {" Please click 'Yes' for all UAC prompts!"})"
+                                    Write-Host "Включаем удалённый доступ к API.$(if (-not $Session.IsAdmin) {" Нажимайте «Да» во всех запросах UAC!"})"
                                     Write-Host " "
                                     Initialize-APIServer -Port $Config.APIport
                                 }
@@ -631,65 +640,65 @@ function Start-Setup {
                             }
                         }
                         "apiauth" {
-                            $Config.APIauth = Read-HostBool -Prompt "Enable username/password to protect access to the API?" -Default $Config.APIAuth | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.APIauth = Read-HostBool -Prompt "Включить имя пользователя/пароль для защиты API?" -Default $Config.APIAuth | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "apiuser" {
                             if (Get-Yes $Config.APIauth) {
-                                $Config.APIuser = Read-HostString -Prompt "Enter an API username (only letters and numbers allowed, $(if ($Config.APIuser) {"enter 'clear'"} else {"leave empty"}) to disable auth)" -Default $Config.APIuser -Characters "A-Z0-9" -MinLength 3 -MaxLength 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.APIuser = Read-HostString -Prompt "Введите имя пользователя API (только буквы и цифры, $(if ($Config.APIuser) {"введите 'clear'"} else {"оставьте пустым"}) для отключения авторизации)" -Default $Config.APIuser -Characters "A-Z0-9" -MinLength 3 -MaxLength 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "apipassword" {
                             if (Get-Yes $Config.APIauth) {
-                                $Config.APIpassword = Read-HostString -Prompt "Enter an API password ($(if ($Config.APIpassword) {"enter 'clear'"} else {"leave empty"}) to disable auth)" -Default $Config.APIpassword -Characters "" -MinLength 3 -MaxLength 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.APIpassword = Read-HostString -Prompt "Введите пароль API ($(if ($Config.APIpassword) {"введите 'clear'"} else {"оставьте пустым"}) для отключения авторизации)" -Default $Config.APIpassword -Characters "" -MinLength 3 -MaxLength 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "apithreads" {
-                            $Config.APIthreads = Read-HostInt -Prompt "Enter number of possible, parallel API threads (0=automatic)" -Default $Config.APIthreads -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.APIthreads = Read-HostInt -Prompt "Число параллельных потоков API (0=автоматически)" -Default $Config.APIthreads -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "apilockconfig" {
-                            $Config.APIlockConfig = Read-HostBool -Prompt "Lock config files, so that they cannot be changed via API/localhost anymore?" -Default $Config.APIlockConfig | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.APIlockConfig = Read-HostBool -Prompt "Заблокировать конфиги от изменения через API/localhost?" -Default $Config.APIlockConfig | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "apimaxloginattemps" {
                             if (Get-Yes $Config.APIauth) {
-                                $Config.APImaxLoginAttemps = Read-HostInt -Prompt "Maximum number of failed login attempts, until IP gets blocked (0=turn off)" -Default $Config.APImaxLoginAttemps -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.APImaxLoginAttemps = Read-HostInt -Prompt "Макс. неудачных попыток входа до блокировки IP (0=отключить)" -Default $Config.APImaxLoginAttemps -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "apiblockloginattemptstime" {
                             if ((Get-Yes $Config.APIauth) -and $Config.APImaxLoginAttemps -gt 0) {
-                                $Config.APIblockLoginAttemptsTime = Read-HostString -Prompt "Enter timespan, that an IP gets blocked, after $($Config.APImaxLoginAttemps) failed login attempts (units allowed, e.h. 1h=one hour, default unit is s=seconds)" -Default $Config.APIblockLoginAttemptsTime -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.APIblockLoginAttemptsTime = Read-HostString -Prompt "Время блокировки IP после $($Config.APImaxLoginAttemps) неудачных попыток (единицы: 1h=час, по умолчанию s=секунды)" -Default $Config.APIblockLoginAttemptsTime -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.APIblockLoginAttemptsTime = $Config.APIblockLoginAttemptsTime -replace "([A-Z])[A-Z]+","`$1"
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "apiallowips" {
-                            $Config.APIallowIPs = Read-HostArray -Prompt "Enter IP addresses, that will be exclusively allowed to access the API (*-wildcard allowed, e.g. 192.168.0.*)" -Default $Config.APIallowIPs -Characters "[0-9A-F`.:`*]" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.APIallowIPs = Read-HostArray -Prompt "IP-адреса с эксклюзивным доступом к API (поддерживается *, напр. 192.168.0.*)" -Default $Config.APIallowIPs -Characters "[0-9A-F`.:`*]" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "runmode" {
-                            $Config.RunMode = Read-HostString -Prompt "Select the operation mode of this rig (standalone,server,client)" -Default $Config.RunMode -Valid @("standalone","server","client") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.RunMode = Read-HostString -Prompt "Выберите режим работы рига (standalone,server,client)" -Default $Config.RunMode -Valid @("standalone","server","client") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($Config.RunMode -eq "") {$Config.RunMode = "standalone"}
                             if ($Config.RunMode -eq "server") {
                                 Write-Host " "
-                                Write-Host "Write down the following:" -ForegroundColor Yellow
-                                Write-Host "- Servername: $($Session.MachineName)" -ForegroundColor Yellow
-                                Write-Host "- IP-Address: $($Session.MyIP)" -Foreground Yellow
+                                Write-Host "Запишите следующее:" -ForegroundColor Yellow
+                                Write-Host "- Имя сервера: $($Session.MachineName)" -ForegroundColor Yellow
+                                Write-Host "- IP-адрес: $($Session.MyIP)" -Foreground Yellow
                                 Write-Host " "
                             }
                         }
                         "serverinit" {
                             if ($Config.RunMode -eq "Server" -and -not (Test-APIServer -Port $Config.APIport)) {
                                 Write-Host " "
-                                Write-Host "Warning: For server operation, an additional firewall rule will be needed." -ForegroundColor Yellow
+                                Write-Host "Внимание: для режима сервера потребуется правило брандмауэра." -ForegroundColor Yellow
                                 Write-Host " "
-                                $InitAPIServer = Read-HostBool -Prompt "Do you want to add this rule to the firewall now? " -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $InitAPIServer = Read-HostBool -Prompt "Добавить это правило в брандмауэр сейчас? " -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 Write-Host " "
-                                Write-Host "Ok, adding a rule to your firewall now.$(if (-not $Session.IsAdmin) {" Please click 'Yes' for all UAC prompts!"})"
+                                Write-Host "Добавляем правило в брандмауэр.$(if (-not $Session.IsAdmin) {" Нажимайте «Да» во всех запросах UAC!"})"
                                 Write-Host " " 
                                 if ($InitAPIServer) {Initialize-APIServer -Port $Config.APIport}
                             } else {
@@ -698,9 +707,9 @@ function Start-Setup {
                         }
                         "serverinit2" {
                             if ($Config.RunMode -eq "Server") {
-                                $Config.StartPaused = Read-HostBool "Start the Server machine in pause/no-mining mode automatically? " -Default $Config.StartPaused | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.StartPaused = Read-HostBool "Запускать сервер автоматически в режиме паузы/без майнинга? " -Default $Config.StartPaused | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } elseif (Get-Yes $Config.StartPaused) {
-                                $Config.StartPaused = -not (Read-HostBool -Prompt "RainbowMiner is currently configured to start in pause/no-mining mode. Do you want to disable that?" -Default $true)
+                                $Config.StartPaused = -not (Read-HostBool -Prompt "RainbowMiner настроен на запуск в паузе. Отключить это?" -Default $true)
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -709,31 +718,31 @@ function Start-Setup {
                             if ($Config.RunMode -eq "client") {
                                 if ($IsInitialSetup) {
                                     Write-Host " "
-                                    Write-Host "Now let us continue with your server's credentials" -ForegroundColor Cyan
+                                    Write-Host "Продолжим с учётными данными сервера" -ForegroundColor Cyan
                                     Write-Host " "
                                 }
-                                $Config.ServerName = Read-HostString -Prompt "Enter the server's $(if ($IsWindows) {"name or "})IP-address ($(if ($Config.ServerName) {"enter 'clear'"} else {"leave empty"}) for standalone operation)" -Default $Config.ServerName -Characters "A-Z0-9-_\." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ServerName = Read-HostString -Prompt "Введите $(if ($IsWindows) {"имя или "})IP-адрес сервера ($(if ($Config.ServerName) {"введите 'clear'"} else {"оставьте пустым"}) для автономного режима)" -Default $Config.ServerName -Characters "A-Z0-9-_\." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "serverport" {
                             if ($Config.RunMode -eq "client") {
-                                $Config.ServerPort = Read-HostInt -Prompt "Enter the server's API port ($(if ($Config.ServerPort) {"enter 'clear'"} else {"leave empty"}) for standalone operation)" -Default $Config.ServerPort -Min 0 -Max 9999 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ServerPort = Read-HostInt -Prompt "Введите API-порт сервера ($(if ($Config.ServerPort) {"введите 'clear'"} else {"оставьте пустым"}) для автономного режима)" -Default $Config.ServerPort -Min 0 -Max 9999 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "serveruser" {
                             if ($Config.RunMode -eq "client") {
-                                $Config.ServerUser = Read-HostString -Prompt "If you have auth enabled on your server's API, enter the username ($(if ($Config.ServerUser) {"enter 'clear'"} else {"leave empty"}) for no auth)" -Default $Config.ServerUser -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ServerUser = Read-HostString -Prompt "Если на API сервера включена авторизация, введите имя пользователя ($(if ($Config.ServerUser) {"введите 'clear'"} else {"оставьте пустым"}) без авторизации)" -Default $Config.ServerUser -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "serverpassword" {
                             if ($Config.RunMode -eq "client" -and $Config.ServerUser -ne "") {
-                                $Config.ServerPassword = Read-HostString -Prompt "If you have auth enabled on your server's API, enter the password ($(if ($Config.ServerPassword) {"enter 'clear'"} else {"leave empty"}) for no auth)" -Default $Config.ServerPassword -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ServerPassword = Read-HostString -Prompt "Если на API сервера включена авторизация, введите пароль ($(if ($Config.ServerPassword) {"введите 'clear'"} else {"оставьте пустым"}) без авторизации)" -Default $Config.ServerPassword -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -744,17 +753,17 @@ function Start-Setup {
 
                                 if ($Config.ServerName -and $Config.ServerPort -and (Test-TcpServer -Server $Config.ServerName -Port $Config.ServerPort -Timeout 2)) {
                                     Write-Host " "
-                                    Write-Host "Server connected successfully!" -ForegroundColor Green
+                                    Write-Host "Подключение к серверу успешно!" -ForegroundColor Green
                                     Write-Host " "
                                 } else {
                                     Write-Host " "
-                                    Write-Host "Server not found!" -ForegroundColor Red
+                                    Write-Host "Сервер не найден!" -ForegroundColor Red
                                     Write-Host " "
-                                    if (Read-HostBool "Retry to connect?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                    if (Read-HostBool "Повторить подключение?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                         $GlobalSetupStepStore = $false
                                         throw "Goto clientconnect"
                                     }
-                                    if (Read-HostBool "Restart client/server queries?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                    if (Read-HostBool "Начать запросы клиент/сервер заново?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                         $GlobalSetupStepStore = $false
                                         throw "Goto runmode"
                                     }
@@ -767,12 +776,12 @@ function Start-Setup {
                             if ($Config.RunMode -eq "client") {
                                 if ($IsInitialSetup) {
                                     Write-Host " "
-                                    Write-Host "It is possible to let the server rig control pools/coins/balance data of the client." -ForegroundColor Cyan
-                                    Write-Host "This reduces network traffic significantly. The local pool setup will be ignored." -ForegroundColor Cyan
-                                    Write-Host "MiningRigRentals is exluded - this pool always runs locally." -ForegroundColor Cyan
+                                    Write-Host "Сервер может управлять пулами/монетами/балансом клиента." -ForegroundColor Cyan
+                                    Write-Host "Это значительно снижает сетевой трафик. Локальная настройка пулов будет проигнорирована." -ForegroundColor Cyan
+                                    Write-Host "MiningRigRentals исключён — этот пул всегда работает локально." -ForegroundColor Cyan
                                     Write-Host " "
                                 }
-                                $Config.EnableServerPools = Read-HostBool "Use the server's pool/coins/balance statistics and mine exactly to those pools (except for MiningRigRentals)? " -Default $Config.EnableServerPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableServerPools = Read-HostBool "Использовать статистику пулов/монет/баланса сервера и майнить на те же пулы (кроме MiningRigRentals)? " -Default $Config.EnableServerPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -781,26 +790,26 @@ function Start-Setup {
                             if ($Config.RunMode -eq "client") {
                                 if ($IsInitialSetup) {
                                     Write-Host " "
-                                    Write-Host "RainbowMiner can use centralized configuration files:" -ForegroundColor Cyan
-                                    Write-Host "selected config files will be downloaded automatically, if changed on the server rig" -ForegroundColor Cyan
+                                    Write-Host "RainbowMiner может использовать централизованные файлы конфигурации:" -ForegroundColor Cyan
+                                    Write-Host "выбранные файлы загружаются автоматически при изменении на сервере" -ForegroundColor Cyan
                                     Write-Host " "
-                                    Write-Host "HINT:" -Foreground Cyan
-                                    Write-Host "If specific config files for this client are needed, put them into subdirectory `".\Config\$($Config.WorkerName.ToLower())`" on your server" -ForegroundColor Cyan
-                                    Write-Host "Clients can be grouped together for shared config files. You will be asked for a group, if you enable now." -ForegroundColor Cyan
+                                    Write-Host "ПОДСКАЗКА:" -Foreground Cyan
+                                    Write-Host "Для отдельных конфигов клиента поместите файлы в подкаталог `".\Config\$($Config.WorkerName.ToLower())`" на сервере" -ForegroundColor Cyan
+                                    Write-Host "Клиенты можно объединять для общих конфигов. При включении будет запрошена группа." -ForegroundColor Cyan
                                     Write-Host " "
                                 }
-                                $Config.EnableServerConfig = Read-HostBool "Enable automatic download of selected server config files? " -Default $Config.EnableServerConfig | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableServerConfig = Read-HostBool "Включить автоматическую загрузку выбранных конфигов с сервера? " -Default $Config.EnableServerConfig | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "groupname" {
                             if ($Config.RunMode -eq "client" -and (Get-Yes $Config.EnableServerConfig)) {
-                                $Config.GroupName = Read-HostString -Prompt "Enter a group name, if clients should be grouped together for shared config (($(if ($Config.GroupName) {"enter 'clear'"} else {"leave empty"}) for no group)" -Default $Config.GroupName -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.GroupName = Read-HostString -Prompt "Имя группы для объединения клиентов с общим конфигом (($(if ($Config.GroupName) {"введите 'clear'"} else {"оставьте пустым"}) без группы)" -Default $Config.GroupName -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if ($IsInitialSetup -and $Config.GroupName) {
                                     Write-Host " "
-                                    Write-Host "HINT:" -Foreground Cyan
-                                    Write-Host "If specific config files for this client's group are needed, put them into subdirectory `".\Config\$($Config.GroupName.ToLower())`" on your server" -ForegroundColor Cyan
+                                    Write-Host "ПОДСКАЗКА:" -Foreground Cyan
+                                    Write-Host "Для конфигов группы клиентов поместите файлы в `".\Config\$($Config.GroupName.ToLower())`" на сервере" -ForegroundColor Cyan
                                     Write-Host " "
                                 }
                             } else {
@@ -809,7 +818,7 @@ function Start-Setup {
                         }
                         "serverconfigname" {
                             if ($Config.RunMode -eq "client" -and (Get-Yes $Config.EnableServerConfig)) {
-                                $Config.ServerConfigName = Read-HostArray -Prompt "Enter the config files to be copied to this machine" -Default $Config.ServerConfigName -Characters "A-Z" -Valid @("algorithms","coins","config","miners","mrr","mrralgorithms","ocprofiles","pools","scheduler","userpools") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ServerConfigName = Read-HostArray -Prompt "Какие файлы конфигурации копировать на эту машину" -Default $Config.ServerConfigName -Characters "A-Z" -Valid @("algorithms","coins","config","miners","mrr","mrralgorithms","ocprofiles","pools","scheduler","userpools") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -817,9 +826,9 @@ function Start-Setup {
                         "excludeserverconfigvars1" {
                             if ($Config.RunMode -eq "client" -and $Config.ServerConfigName -match "config" -and (Get-Yes $Config.EnableServerConfig)) {
                                 Write-Host " "
-                                Write-Host "Select all config parameters, that should not be overwritten with the server's config" -ForegroundColor Cyan
+                                Write-Host "Выберите параметры, которые не должны перезаписываться конфигом сервера" -ForegroundColor Cyan
                                 Write-Host " "
-                                $Config.EnableServerExcludeList = Read-HostBool -Prompt "Use the server's exclusion list?" -Default $Config.EnableServerExcludeList | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableServerExcludeList = Read-HostBool -Prompt "Использовать список исключений сервера?" -Default $Config.EnableServerExcludeList | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -827,13 +836,13 @@ function Start-Setup {
                         "excludeserverconfigvars2" {
                             if (-not $Config.EnableServerExcludeList -and $Config.RunMode -eq "client" -and $Config.ServerConfigName -match "config" -and (Get-Yes $Config.EnableServerConfig)) {
                                 Write-Host " "
-                                Write-Host "- exclude in config.txt: use the parameter name" -ForegroundColor Cyan
-                                Write-Host "- exclude in pools.config.txt:" -ForegroundColor Cyan
-                                Write-Host "  `"pools:<poolname>`" to protect all parameters of a pool" -ForegroundColor Cyan
-                                Write-Host "  `"pools:<poolname>:<parameter>`" to protect a specific parameter of a pool" -ForegroundColor Cyan
-                                Write-Host "   e.g. `"pools:MiningRigRentals:API_Key`" will protect API_Key for MiningRigRentals" -ForegroundColor Cyan
+                                Write-Host "- исключить в config.txt: имя параметра" -ForegroundColor Cyan
+                                Write-Host "- исключить в pools.config.txt:" -ForegroundColor Cyan
+                                Write-Host "  `"pools:<имя_пула>`" — защитить все параметры пула" -ForegroundColor Cyan
+                                Write-Host "  `"pools:<имя_пула>:<параметр>`" — защитить конкретный параметр" -ForegroundColor Cyan
+                                Write-Host "   напр. `"pools:MiningRigRentals:API_Key`" защитит API_Key для MiningRigRentals" -ForegroundColor Cyan
                                 Write-Host " "
-                                $Config.ExcludeServerConfigVars = Read-HostArray -Prompt "Enter all config parameters, that should not be overwritten (if unclear, use default values!)" -Default $Config.ExcludeServerConfigVars -Characters "A-Z0-9:_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ExcludeServerConfigVars = Read-HostArray -Prompt "Параметры, которые не должны перезаписываться (если неясно — оставьте по умолчанию!)" -Default $Config.ExcludeServerConfigVars -Characters "A-Z0-9:_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -843,7 +852,7 @@ function Start-Setup {
 
                                 if ($DownloadServerNow) {
                                     if (Get-ServerConfig -ConfigFiles $ConfigFiles -ConfigName @(Get-ConfigArray $Config.ServerConfigName) -ExcludeConfigVars @(Get-ConfigArray $Config.ExcludeServerConfigVars) -Server $Config.ServerName -Port $Config.ServerPort -Workername $Config.WorkerName -Username $Config.ServerUser -Password $Config.ServerPassword -Force -EnableServerExcludeList:$Config.EnableServerExcludeList) {
-                                        Write-Host "Configfiles downloaded successfully!" -ForegroundColor Green
+                                        Write-Host "Файлы конфигурации успешно загружены!" -ForegroundColor Green
                                         Write-Host " "
                                         Get-ConfigArray $Config.ServerConfigName | Foreach-Object {
                                             if ($Var = $ConfigFiles.Keys -eq $_) {
@@ -878,7 +887,7 @@ function Start-Setup {
                                         }
                                         $GlobalSetupStepStore = $false
                                     } else {
-                                        Write-Host "Error downloading configfiles!" -ForegroundColor Yellow
+                                        Write-Host "Ошибка загрузки файлов конфигурации!" -ForegroundColor Yellow
                                         Write-Host " "
                                     }
                                     $DownloadServerNow = $false
@@ -886,19 +895,19 @@ function Start-Setup {
 
                                 if ($GlobalSetupStepStore) {
                                     if (Test-TcpServer -Server $Config.ServerName -Port $Config.ServerPort -Timeout 2) {
-                                        if (Read-HostBool "Download server configuration now? This will restart the setup with the new values loaded." -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                        if (Read-HostBool "Загрузить конфигурацию сервера сейчас? Настройка перезапустится с новыми значениями." -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                             $DownloadServerNow = $true
                                             throw "Goto save"
                                         }
                                     } else {
                                         Write-Host " "
-                                        Write-Host "Server not found!" -ForegroundColor Red
+                                        Write-Host "Сервер не найден!" -ForegroundColor Red
                                         Write-Host " "
-                                        if (Read-HostBool "Retry to connect?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                        if (Read-HostBool "Повторить подключение?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                             $GlobalSetupStepStore = $false
                                             throw "Goto clientinit"
                                         }
-                                        if (Read-HostBool "Restart client/server queries?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                        if (Read-HostBool "Начать запросы клиент/сервер заново?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                             $GlobalSetupStepStore = $false
                                             throw "Goto runmode"
                                         }
@@ -910,57 +919,57 @@ function Start-Setup {
                         }
                         "enableautominerports" {
                             if (-not $IsInitialSetup) {
-                                $Config.EnableAutoMinerPorts = Read-HostBool -Prompt "Enable automatic port switching, if miners try to run on used ports" -Default $Config.EnableAutoMinerPorts | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableAutoMinerPorts = Read-HostBool -Prompt "Автопереключение портов при занятости" -Default $Config.EnableAutoMinerPorts | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "currency" {
-                            $Config.Currency = Read-HostArray -Prompt "Enter all currencies to be displayed (e.g. EUR,USD,BTC)" -Default $Config.Currency -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Currency = Read-HostArray -Prompt "Валюты для отображения (напр. EUR,USD,BTC)" -Default $Config.Currency -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($Config.Currency -notcontains "BTC") {
-                                Write-Host "BTC is mandatory - adding it automatically" -ForegroundColor Yellow
+                                Write-Host "BTC обязателен — добавляется автоматически" -ForegroundColor Yellow
                                 $Config.Currency += "BTC"
                             }
                         }
                         "benchmarkintervalsetup" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "RainbowMiner includes a lot of different miner programs. Before the regular profit switching operation may start," -ForegroundColor Cyan
-                                Write-Host "all programs need to be benchmarked on your system, once. The benchmarks will already mine into your wallet," -ForegroundColor Cyan
-                                Write-Host "but it may take a long time to finish. Please be patient. It is a one time thing." -ForegroundColor Cyan
-                                Write-Host "Note: if you don't care about accuracy and just want to get going, you may switch to a fastlane in the next step." -ForegroundColor Cyan
+                                Write-Host "RainbowMiner включает много майнеров. Перед началом переключения по прибыльности" -ForegroundColor Cyan
+                                Write-Host "все программы нужно один раз протестировать на вашей системе. Бенчмарк уже майнит на ваш кошелёк," -ForegroundColor Cyan
+                                Write-Host "но это может занять много времени. Подождите — это делается один раз." -ForegroundColor Cyan
+                                Write-Host "Примечание: если точность не важна, на следующем шаге можно включить fastlane." -ForegroundColor Cyan
                                 Write-Host " "
-                                Write-Host "Please select the benchmark-accuracy. This value will determine the runtime interval used for benchmarks" -ForegroundColor Cyan
-                                Write-Host "(this value can be set to individual values by directly changing BenchmarkInterval in config.txt)." -ForegroundColor Cyan
-                                Write-Host "- Quick   = 60 seconds (should be enough, for most cases)" -ForegroundColor Cyan
-                                Write-Host "- Normal  = 90 seconds" -ForegroundColor Cyan
-                                Write-Host "- Precise = 180 seconds" -ForegroundColor Cyan
-                                $BenchmarkAccuracy = Read-HostString -Prompt "Please select the benchmark accuracy (enter quick,normal or precise)" -Default $(if ($Config.BenchmarkInterval -le 60){"quick"} elseif ($Config.BenchmarkInterval -le 90) {"normal"} else {"precise"}) -Valid @("quick","normal","precise") -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                Write-Host "Выберите точность бенчмарка. От неё зависит длительность тестирования" -ForegroundColor Cyan
+                                Write-Host "(значение можно задать в BenchmarkInterval в config.txt)." -ForegroundColor Cyan
+                                Write-Host "- Быстрый = 60 секунд (достаточно в большинстве случаев)" -ForegroundColor Cyan
+                                Write-Host "- Обычный = 90 секунд" -ForegroundColor Cyan
+                                Write-Host "- Точный  = 180 секунд" -ForegroundColor Cyan
+                                $BenchmarkAccuracy = Read-HostString -Prompt "Выберите точность бенчмарка (quick, normal или precise)" -Default $(if ($Config.BenchmarkInterval -le 60){"quick"} elseif ($Config.BenchmarkInterval -le 90) {"normal"} else {"precise"}) -Valid @("quick","normal","precise") -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.BenchmarkInterval = Switch($BenchmarkAccuracy) {"quick" {60};"normal" {90};"precise" {180}}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enablefastlanebenchmark" {
-                            $Config.EnableFastlaneBenchmark = Read-HostBool -Prompt "Enable fastlane benchmark and download live values for hashrate/powerdraw (very inaccurate)" -Default $Config.EnableFastlaneBenchmark | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableFastlaneBenchmark = Read-HostBool -Prompt "Включить fastlane-бенчмарк с живыми значениями (очень неточно)" -Default $Config.EnableFastlaneBenchmark | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "fastlanebenchmarktypecpu" {
                             if ($Config.EnableFastlaneBenchmark) {
-                                $Config.FastlaneBenchmarkTypeCPU = Read-HostString -Prompt "Fastlane benchmark: use average, minimum or maximum live values for CPU miners?" -Default $Config.FastlaneBenchmarkTypeCPU -Valid @("avg","min","max") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.FastlaneBenchmarkTypeCPU = Read-HostString -Prompt "Fastlane: avg/min/max для CPU?" -Default $Config.FastlaneBenchmarkTypeCPU -Valid @("avg","min","max") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "fastlanebenchmarktypegpu" {
                             if ($Config.EnableFastlaneBenchmark) {
-                                $Config.FastlaneBenchmarkTypeGPU = Read-HostString -Prompt "Fastlane benchmark: Use average, minimum or maximum live values for GPU miners?" -Default $Config.FastlaneBenchmarkTypeGPU -Valid @("avg","min","max") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.FastlaneBenchmarkTypeGPU = Read-HostString -Prompt "Fastlane: avg/min/max для GPU?" -Default $Config.FastlaneBenchmarkTypeGPU -Valid @("avg","min","max") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enablefastlanebenchmarkmissing" {
                             if ($Config.EnableFastlaneBenchmark) {
-                                $Config.EnableFastlaneBenchmarkMissing = Read-HostBool -Prompt "Fastlane benchmark: benchmark missing device/miner/algos instead of setting them to failed?" -Default $Config.EnableFastlaneBenchmarkMissing | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableFastlaneBenchmarkMissing = Read-HostBool -Prompt "Fastlane: бенчмаркировать отсутствующие вместо неудачных?" -Default $Config.EnableFastlaneBenchmarkMissing | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -968,7 +977,7 @@ function Start-Setup {
                         "poolname" {
                             if ($SetupType -eq "A") {
                                 Write-Host ' '
-                                Write-Host '(2) Select your pools, miners and algorithm (be sure you read the notes in the README.md)' -ForegroundColor Green
+                                Write-Host '(2) Выбор пулов, майнеров и алгоритмов (прочитайте README.md)' -ForegroundColor Green
                                 Write-Host ' '
                             }
 
@@ -976,112 +985,112 @@ function Start-Setup {
 
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "Choose your mining pools from this list or accept the default for a head start (read the Pools section of our readme for more details): " -ForegroundColor Cyan
+                                Write-Host "Выберите пулы из списка или примите значения по умолчанию (подробнее в разделе Pools readme): " -ForegroundColor Cyan
                                 Write-Host "$($AvailPools -join ", ")" -ForegroundColor Cyan
                                 Write-Host " "
                             }
 
                             if ($CoinsWithWallets = $CoinsActual.PSObject.Properties | Where-Object {$_.Value.Wallet} | Foreach-Object {$_.Name} | Select-Object -Unique | Sort-Object) {
-                                Write-Host "You have entered wallets for the following currencies. Consider adding some of the proposed pools:" -ForegroundColor Cyan
+                                Write-Host "Вы указали кошельки для следующих монет. Рассмотрите добавление предложенных пулов:" -ForegroundColor Cyan
                                 $p = [console]::ForegroundColor
                                 [console]::ForegroundColor = "Cyan"
                                 $CoinsPools = @(Get-PoolsInfo "Minable" $CoinsWithWallets -AsObjects | Select-Object)
                                 $CoinsWithWallets | Foreach-Object {
                                     $Currency = $_
-                                    [PSCustomObject]@{Currency=$_; "pools without autoexchange"=$(@($CoinsPools | Where-Object {$_.Currencies -icontains $Currency} | Where-Object {-not $PoolsSetup."$($_.Pool)".Autoexchange -or $_.Pool -match "ZergPool"} | Select-Object -ExpandProperty Pool | Sort-Object) -join ",")}
+                                    [PSCustomObject]@{Currency=$_; "пулы без автообмена"=$(@($CoinsPools | Where-Object {$_.Currencies -icontains $Currency} | Where-Object {-not $PoolsSetup."$($_.Pool)".Autoexchange -or $_.Pool -match "ZergPool"} | Select-Object -ExpandProperty Pool | Sort-Object) -join ",")}
                                 } | Format-Table -Wrap | Out-Host
                                 [console]::ForegroundColor = $p
                             }
 
-                            Write-Host "Hint: `"+entryname`" = add an entry to a list, `"-entryname`" = remove an entry from a list" -ForegroundColor Yellow
+                            Write-Host "Подсказка: `"+имя`" = добавить в список, `"-имя`" = удалить из списка" -ForegroundColor Yellow
                             Write-Host " "
 
-                            $Config.PoolName = Read-HostArray -Prompt "Enter the pools you want to mine" -Default $Config.PoolName -Mandatory -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PoolName = Read-HostArray -Prompt "Введите пулы для майнинга" -Default $Config.PoolName -Mandatory -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "autoaddcoins" {
                             if ($IsInitialSetup -and $CoinsWithWallets.Count) {
-                                $AutoAddCoins = Read-HostBool -Prompt "Automatically add wallets for $($CoinsWithWallets -join ", ") to pools?" -Default $AutoAddCoins | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $AutoAddCoins = Read-HostBool -Prompt "Автоматически добавить кошельки $($CoinsWithWallets -join ", ") в пулы?" -Default $AutoAddCoins | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "excludepoolname" {
-                            $Config.ExcludePoolName = Read-HostArray -Prompt "Enter the pools you do want to exclude from mining" -Default $Config.ExcludePoolName -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludePoolName = Read-HostArray -Prompt "Пулы для исключения из майнинга" -Default $Config.ExcludePoolName -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "minername" {
                             if ($IsInitialSetup) {
                                 Write-Host " "
-                                Write-Host "You are almost done :) Our defaults for miners and algorithms give you a good start. If you want, you can skip the settings for now " -ForegroundColor Cyan
+                                Write-Host "Почти готово :) Настройки майнеров и алгоритмов по умолчанию — хороший старт. Можно пропустить эти параметры " -ForegroundColor Cyan
                                 Write-Host " "
-                                $Skip = Read-HostBool -Prompt "Do you want to skip the miner and algorithm setup?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Skip = Read-HostBool -Prompt "Пропустить настройку майнеров и алгоритмов?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if ($Skip) {throw "Goto devicenamebegin"}
                             }
-                            $Config.MinerName = Read-HostArray -Prompt "Enter the miners you want to use ($(if ($Config.MinerName) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $Config.MinerName -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MinerName = Read-HostArray -Prompt "Майнеры для использования ($(if ($Config.MinerName) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $Config.MinerName -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludeminername" {
-                            $Config.ExcludeMinerName = Read-HostArray -Prompt "Enter the miners you do want to exclude" -Default $Config.ExcludeMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludeMinerName = Read-HostArray -Prompt "Майнеры для исключения" -Default $Config.ExcludeMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "preferminername" {
-                            $Config.PreferMinerName = Read-HostArray -Prompt "Enter the miners, that you prefer over the others" -Default $Config.PreferMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PreferMinerName = Read-HostArray -Prompt "Предпочитаемые майнеры" -Default $Config.PreferMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "preferminermargin" {
-                            $Config.PreferMinerMargin = Read-HostDouble -Prompt "Choose one of your preferred miners, if it's hashrate is not lower than xx% of the top miner's (in percent)" -Default $Config.PreferMinerMargin -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PreferMinerMargin = Read-HostDouble -Prompt "Предпочитать майнер, если его хешрейт не ниже xx% от лучшего (в %)" -Default $Config.PreferMinerMargin -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "algorithm" {
-                            $Config.Algorithm = Read-HostArray -Prompt "Enter the algorithm you want to mine ($(if ($Config.Algorithm) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $Config.Algorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Algorithm = Read-HostArray -Prompt "Алгоритмы для майнинга ($(if ($Config.Algorithm) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $Config.Algorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludealgorithm" {
-                            $Config.ExcludeAlgorithm = Read-HostArray -Prompt "Enter the algorithm you do want to exclude " -Default $Config.ExcludeAlgorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludeAlgorithm = Read-HostArray -Prompt "Алгоритмы для исключения " -Default $Config.ExcludeAlgorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disableunprofitablealgolist" {
-                            $Config.DisableUnprofitableAlgolist = Read-HostBool -Prompt "Disable the built-in list of unprofitable algorithms " -Default $Config.DisableUnprofitableAlgolist | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableUnprofitableAlgolist = Read-HostBool -Prompt "Отключить встроенный список невыгодных алгоритмов " -Default $Config.DisableUnprofitableAlgolist | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disableunprofitablecpualgolist" {
-                            $Config.DisableUnprofitableCpuAlgolist = Read-HostBool -Prompt "Disable the built-in list of unprofitable algorithms on CPU " -Default $Config.DisableUnprofitableCpuAlgolist | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableUnprofitableCpuAlgolist = Read-HostBool -Prompt "Отключить встроенный список невыгодных алгоритмов на CPU " -Default $Config.DisableUnprofitableCpuAlgolist | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableneverprofitablealgos" {
-                            $Config.EnableNeverprofitableAlgos = Read-HostBool -Prompt "Enable algorithms that are considered never profitable " -Default $Config.EnableNeverprofitableAlgos | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableNeverprofitableAlgos = Read-HostBool -Prompt "Включить «никогда невыгодные» алгоритмы " -Default $Config.EnableNeverprofitableAlgos | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludecoinsymbol" {
-                            $Config.ExcludeCoinSymbol = Read-HostArray -Prompt "Enter the name of coins by currency symbol, you want to globaly exclude " -Default $Config.ExcludeCoinSymbol -Characters "\`$A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludeCoinSymbol = Read-HostArray -Prompt "Исключить монеты по символу глобально " -Default $Config.ExcludeCoinSymbol -Characters "\`$A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludecoin" {
-                            $Config.ExcludeCoin = Read-HostArray -Prompt "Enter the name of coins by name, you want to globaly exclude " -Default $Config.ExcludeCoin -Characters "`$A-Z0-9. " | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludeCoin = Read-HostArray -Prompt "Исключить монеты по имени глобально " -Default $Config.ExcludeCoin -Characters "`$A-Z0-9. " | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disabledualmining" {
-                            $Config.DisableDualMining = Read-HostBool -Prompt "Disable all dual mining algorithm" -Default $Config.DisableDualMining | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableDualMining = Read-HostBool -Prompt "Отключить все алгоритмы dual mining" -Default $Config.DisableDualMining | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enabledualminingduringrentals" {
                             if (-not $Config.DisableDualMining) {
-                                $Config.EnableDualMiningDuringRentals = Read-HostBool -Prompt "Allow dual mining during rentals" -Default $Config.EnableDualMiningDuringRentals | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableDualMiningDuringRentals = Read-HostBool -Prompt "Разрешить dual mining во время аренды" -Default $Config.EnableDualMiningDuringRentals | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "disablezerowattminers" {
-                            $Config.DisableZeroWattMiners = Read-HostBool -Prompt "Disable all miners that report 0 Watt" -Default $Config.DisableZeroWattMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableZeroWattMiners = Read-HostBool -Prompt "Отключить майнеры с 0 Вт" -Default $Config.DisableZeroWattMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludeminerswithfee" {
-                            $Config.ExcludeMinersWithFee = Read-HostBool -Prompt "Exclude all miners with developer fee" -Default $Config.ExcludeMinersWithFee | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludeMinersWithFee = Read-HostBool -Prompt "Исключить майнеры с комиссией разработчика" -Default $Config.ExcludeMinersWithFee | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablecheckminingconflict" {
-                            $Config.EnableCheckMiningConflict = Read-HostBool -Prompt "Enable conflict check if running CPU hungry GPU miners (for weak CPUs)" -Default $Config.EnableCheckMiningConflict | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableCheckMiningConflict = Read-HostBool -Prompt "Проверка конфликтов CPU/GPU-майнеров (для слабых CPU)" -Default $Config.EnableCheckMiningConflict | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableethashzombiemode" {
-                            $Config.EnableEthashZombieMode = Read-HostBool -Prompt "Enable Ethash mining with slower hashrate, even if the current DAG size doesn't fit into the GPU memory" -Default $Config.EnableEthashZombieMode | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableEthashZombieMode = Read-HostBool -Prompt "Ethash zombie mode при нехватке памяти DAG" -Default $Config.EnableEthashZombieMode | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableminerstosavedag" {
-                            $Config.EnableMinersToSaveDAG = Read-HostBool -Prompt "Allow miners (currently TTminer only) to save DAGs to disk, speeds up minerstart, but costs a lot of diskspace" -Default $Config.EnableMinersToSaveDAG | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableMinersToSaveDAG = Read-HostBool -Prompt "Разрешить сохранение DAG на диск (TTminer), ускоряет запуск, но занимает место" -Default $Config.EnableMinersToSaveDAG | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablerandomx1gbpages" {
-                            $Config.EnableRandomX1GBPages = Read-HostBool -Prompt "Allow miners to enable 1GB Pages for RandomX like algorithms (currently SrbMinerMulti only)" -Default $Config.EnableRandomX1GBPages | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableRandomX1GBPages = Read-HostBool -Prompt "Разрешить 1GB Pages для RandomX (SrbMinerMulti)" -Default $Config.EnableRandomX1GBPages | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
 
                         }
                         "devicenamebegin" {
                             $GlobalSetupStepStore = $false
                             if ($SetupType -eq "A") {
                                 Write-Host ' '
-                                Write-Host '(3) Select the devices to mine on and miningmode' -ForegroundColor Green
+                                Write-Host '(3) Выбор устройств для майнинга и режима' -ForegroundColor Green
                                 Write-Host ' '
                             }
                             if ($IsInitialSetup) {
@@ -1089,7 +1098,7 @@ function Start-Setup {
                             }
                         }
                         "miningmode" {
-                            $Config.MiningMode = Read-HostString "Select mining mode (legacy/device/combo)" -Default $Config.MiningMode -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MiningMode = Read-HostString "Режим майнинга (legacy/device/combo)" -Default $Config.MiningMode -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($Config.MiningMode -like "l*") {$Config.MiningMode="legacy"}
                             elseif ($Config.MiningMode -like "c*") {$Config.MiningMode="combo"}
                             else {$Config.MiningMode="device"}
@@ -1097,20 +1106,20 @@ function Start-Setup {
                         "mincombooversingleratio" {
                             if ($Config.MiningMode -like "c*") {
                                 Write-Host " "
-                                Write-Host "Adjust the minimum profit ratio for combo-miner over single-miners"
-                                Write-Host "One miner will be used instead of many single-miners, if the profit is better than $("{0:f1}" -f ($Config.MinComboOverSingleRatio*100))% of the sum of profits of the single miners" -ForegroundColor Yellow                            
+                                Write-Host "Минимальное соотношение прибыли combo-майнера к одиночным"
+                                Write-Host "Один майнер будет использоваться вместо нескольких, если прибыль выше $("{0:f1}" -f ($Config.MinComboOverSingleRatio*100))% от суммы прибыли одиночных майнеров" -ForegroundColor Yellow                            
                          
-                                $Config.MinComboOverSingleRatio = Read-HostDouble -Prompt "Min. combo over single profit rate in %" -Default ($Config.MinComboOverSingleRatio*100) -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MinComboOverSingleRatio = Read-HostDouble -Prompt "Мин. соотношение прибыли combo к одиночным в %" -Default ($Config.MinComboOverSingleRatio*100) -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.MinComboOverSingleRatio = $Config.MinComboOverSingleRatio / 100
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "devicename" {
-                            $Config.DeviceName = Read-HostArray -Prompt "Enter the devices you want to use for mining " -Default $Config.DeviceName -Characters "A-Z0-9#\*" -Valid @($SetupDevices | Foreach-Object {$_.Type.ToUpper();if ($Config.MiningMode -eq "legacy") {if (@("amd","intel","nvidia") -icontains $_.Vendor -and $_.Type -eq "gpu") {$_.Vendor}} else {if (@("amd","intel","nvidia") -icontains $_.Vendor -and $_.Type -eq "gpu") {$_.Vendor;$_.Model};$_.Name}} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DeviceName = Read-HostArray -Prompt "Устройства для майнинга " -Default $Config.DeviceName -Characters "A-Z0-9#\*" -Valid @($SetupDevices | Foreach-Object {$_.Type.ToUpper();if ($Config.MiningMode -eq "legacy") {if (@("amd","intel","nvidia") -icontains $_.Vendor -and $_.Type -eq "gpu") {$_.Vendor}} else {if (@("amd","intel","nvidia") -icontains $_.Vendor -and $_.Type -eq "gpu") {$_.Vendor;$_.Model};$_.Name}} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludedevicename" {
-                            $Config.ExcludeDeviceName = Read-HostArray -Prompt "Enter the devices to exclude from mining " -Default $Config.ExcludeDeviceName -Characters "A-Z0-9#\*" -Valid @($SetupDevices | Foreach-Object {$_.Type.ToUpper();$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ExcludeDeviceName = Read-HostArray -Prompt "Устройства для исключения " -Default $Config.ExcludeDeviceName -Characters "A-Z0-9#\*" -Valid @($SetupDevices | Foreach-Object {$_.Type.ToUpper();$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($GlobalSetupSteps.Contains("devicenameend")) {throw "Goto devicenameend"}
                         }
                         "devicenamewizard" {
@@ -1136,12 +1145,12 @@ function Start-Setup {
                                 throw "Goto devicenamewizard$($AvailDeviceGPUVendors[0].ToLower())1"
                             }
                             if ($AvailDeviceCounts["GPU"] -eq 1) {
-                                if (Read-HostBool -Prompt "Mine on your $($SetupDevices | Where-Object {$_.Type -eq "gpu" -and $_.Vendor -eq $AvailDeviceGPUVendors[0]} | Select -ExpandProperty Model_Name -Unique)" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                if (Read-HostBool -Prompt "Майнить на $($SetupDevices | Where-Object {$_.Type -eq "gpu" -and $_.Vendor -eq $AvailDeviceGPUVendors[0]} | Select -ExpandProperty Model_Name -Unique)?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                     $NewDeviceName[$AvailDeviceGPUVendors[0]] = $AvailDeviceGPUVendors[0]
                                 }
                                 throw "Goto devicenamewizardcpu1"
                             }
-                            if (Read-HostBool -Prompt "Mine on all available GPU ($($AvailDeviceGPUVendors -join ' and '), choose no to select devices)" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                            if (Read-HostBool -Prompt "Майнить на всех GPU ($($AvailDeviceGPUVendors -join ' и '), введите no для выбора устройств)" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                 foreach ($p in $AvailDeviceGPUVendors) {$NewDeviceName[$p] = @($p)}
                                 throw "Goto devicenamewizardcpu1"
                             }
@@ -1149,7 +1158,7 @@ function Start-Setup {
                         "devicenamewizardamd1" {
                             $NewDeviceName["AMD"] = @()
                             if ($AvailDeviceCounts["AMD"] -gt 0) {
-                                if (Read-HostBool -Prompt "Do you want to mine on $(if ($AvailDeviceCounts["AMD"] -gt 1) {"all AMD GPUs"}else{"your AMD GPU"})" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                if (Read-HostBool -Prompt "Майнить на $(if ($AvailDeviceCounts["AMD"] -gt 1) {"всех AMD GPU"}else{"вашей AMD GPU"})?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                     $NewDeviceName["AMD"] = @("AMD")
                                 }
                             } else {
@@ -1158,7 +1167,7 @@ function Start-Setup {
                         }
                         "devicenamewizardamd2" {
                             if ($AvailDeviceCounts["AMD"] -gt 1 -and $NewDeviceName["AMD"].Count -eq 0) {
-                                $NewDeviceName["AMD"] = Read-HostArray -Prompt "Enter the AMD devices you want to use for mining " -Characters "A-Z0-9#" -Valid @($SetupDevices | Where-Object {$_.Vendor -eq "AMD" -and $_.Type -eq "GPU"} | Foreach-Object {$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NewDeviceName["AMD"] = Read-HostArray -Prompt "AMD-устройства для майнинга " -Characters "A-Z0-9#" -Valid @($SetupDevices | Where-Object {$_.Vendor -eq "AMD" -and $_.Type -eq "GPU"} | Foreach-Object {$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -1166,7 +1175,7 @@ function Start-Setup {
                         "devicenamewizardintel1" {
                             $NewDeviceName["INTEL"] = @()
                             if ($AvailDeviceCounts["INTEL"] -gt 0) {
-                                if (Read-HostBool -Prompt "Do you want to mine on $(if ($AvailDeviceCounts["INTEL"] -gt 1) {"all INTEL GPUs"}else{"your INTEL GPU"})" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                if (Read-HostBool -Prompt "Майнить на $(if ($AvailDeviceCounts["INTEL"] -gt 1) {"всех INTEL GPU"}else{"вашей INTEL GPU"})?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                     $NewDeviceName["INTEL"] = @("INTEL")
                                 }
                             } else {
@@ -1175,7 +1184,7 @@ function Start-Setup {
                         }
                         "devicenamewizardintel2" {
                             if ($AvailDeviceCounts["INTEL"] -gt 1 -and $NewDeviceName["INTEL"].Count -eq 0) {
-                                $NewDeviceName["INTEL"] = Read-HostArray -Prompt "Enter the INTEL devices you want to use for mining " -Characters "A-Z0-9#" -Valid @($SetupDevices | Where-Object {$_.Vendor -eq "INTEL" -and $_.Type -eq "GPU"} | Foreach-Object {$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NewDeviceName["INTEL"] = Read-HostArray -Prompt "INTEL-устройства для майнинга " -Characters "A-Z0-9#" -Valid @($SetupDevices | Where-Object {$_.Vendor -eq "INTEL" -and $_.Type -eq "GPU"} | Foreach-Object {$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -1183,7 +1192,7 @@ function Start-Setup {
                         "devicenamewizardnvidia1" {
                             $NewDeviceName["NVIDIA"] = @()
                             if ($AvailDeviceCounts["NVIDIA"] -gt 0) {
-                                if (Read-HostBool -Prompt "Do you want to mine on $(if ($AvailDeviceCounts["NVIDIA"] -gt 1) {"all NVIDIA GPUs"}else{"your NVIDIA GPU"})" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                if (Read-HostBool -Prompt "Майнить на $(if ($AvailDeviceCounts["NVIDIA"] -gt 1) {"всех NVIDIA GPU"}else{"вашей NVIDIA GPU"})?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                     $NewDeviceName["NVIDIA"] = @("NVIDIA")
                                 }
                             } else {
@@ -1192,14 +1201,14 @@ function Start-Setup {
                         }
                         "devicenamewizardnvidia2" {
                             if ($AvailDeviceCounts["NVIDIA"] -gt 1 -and $NewDeviceName["NVIDIA"].Count -eq 0) {
-                                $NewDeviceName["NVIDIA"] = Read-HostArray -Prompt "Enter the NVIDIA devices you want to use for mining " -Characters "A-Z0-9#" -Valid @($SetupDevices | Where-Object {$_.Vendor -eq "NVIDIA" -and $_.Type -eq "GPU"} | Foreach-Object {$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NewDeviceName["NVIDIA"] = Read-HostArray -Prompt "NVIDIA-устройства для майнинга " -Characters "A-Z0-9#" -Valid @($SetupDevices | Where-Object {$_.Vendor -eq "NVIDIA" -and $_.Type -eq "GPU"} | Foreach-Object {$_.Vendor;$_.Model;$_.Name} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "devicenamewizardcpu1" {
                             $NewDeviceName["CPU"] = @()
-                            if (Read-HostBool -Prompt "Do you want to mine on your CPU$(if ($AvailDeviceCounts["cpu"] -gt 1){"s"})" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                            if (Read-HostBool -Prompt "Майнить на CPU$(if ($AvailDeviceCounts["cpu"] -gt 1){"s"})?" -Default $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                 $NewDeviceName["CPU"] = @("CPU")
                             }
                         }
@@ -1208,32 +1217,32 @@ function Start-Setup {
                             $Config.DeviceName = @($NewDeviceName.Values | Where-Object {$_} | Foreach-Object {$_} | Select-Object -Unique | Sort-Object)
                             if ($Config.DeviceName.Count -eq 0) {
                                 Write-Host " "
-                                if (Read-HostBool -Prompt "No devices selected. Do you want to restart the device setup?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
+                                if (Read-HostBool -Prompt "Устройства не выбраны. Начать настройку устройств заново?" -Default $true | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}) {
                                     $GlobalSetupStepBack = $GlobalSetupStepBack.Where({$_ -notmatch "^devicenamewizard"})                                                
                                     throw "Goto devicenamewizard"
                                 }
                                 Write-Host " "
-                                Write-Host "No mining on this machine. RainbowMiner will start paused. " -ForegroundColor Yellow
+                                Write-Host "На этой машине майнинг не будет. RainbowMiner запустится на паузе. " -ForegroundColor Yellow
                                 Write-Host " "
                                 $Config.StartPaused = $true
                             }
                             if ($NewDeviceName["AMD"]) {
                                 Write-Host " "
-                                Write-Host "Since you plan to mine on AMD, the minimum delay between miner change will be set to 2 seconds" -ForegroundColor Yellow
+                                Write-Host "Для AMD минимальная задержка между сменами майнера будет 2 секунды" -ForegroundColor Yellow
                                 Write-Host " "
                                 $Config.Delay = 2
                             }
                             if ($NewDeviceName["INTEL"]) {
                                 Write-Host " "
-                                Write-Host "Mining on INTEL GPUs is in beta mode." -ForegroundColor Yellow
-                                Write-Host "- Don't do it unless you know exactly what you are doing." -ForegroundColor Yellow
-                                Write-Host "- Don't mine Onboard-GPUs, they might overheat and your system can be destroyed." -ForegroundColor Yellow
+                                Write-Host "Майнинг на GPU INTEL в бета-режиме." -ForegroundColor Yellow
+                                Write-Host "- Не делайте этого без понимания рисков." -ForegroundColor Yellow
+                                Write-Host "- Не майните на встроенных GPU — возможен перегрев и повреждение системы." -ForegroundColor Yellow
                                 Write-Host " "
                             }
                         }
                         "cpuminingthreads" {
                             if ($Config.DeviceName -icontains "CPU") {
-                                $Config.CPUMiningThreads = Read-HostInt -Prompt "How many softwarethreads should be used for CPU mining? (0 or $(if ($Config.CPUMiningThreads) {"enter 'clear'"} else {"leave empty"}) for auto)" -Default $Config.CPUMiningThreads -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.CPUMiningThreads = Read-HostInt -Prompt "Сколько потоков использовать для CPU-майнинга? (0 или $(if ($Config.CPUMiningThreads) {"введите 'clear'"} else {"оставьте пустым"}) — автоматически)" -Default $Config.CPUMiningThreads -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -1242,28 +1251,28 @@ function Start-Setup {
                             if ($Config.DeviceName -icontains "CPU") {
                                 $CurrentAffinity = ConvertFrom-CPUAffinity $Config.CPUMiningAffinity
                                 Write-Host " "
-                                Write-Host "Your CPU features $($Global:GlobalCPUInfo.Threads) threads on $($Global:GlobalCPUInfo.Cores) cores. " -ForegroundColor Yellow
-                                Write-Host "Currently mining on the green threads: " -ForegroundColor Yellow -NoNewline
+                                Write-Host "Ваш процессор: $($Global:GlobalCPUInfo.Threads) потоков на $($Global:GlobalCPUInfo.Cores) ядрах. " -ForegroundColor Yellow
+                                Write-Host "Сейчас майнинг на зелёных потоках: " -ForegroundColor Yellow -NoNewline
                                 for($thr=0;$thr -lt $Global:GlobalCPUInfo.Threads;$thr++) {
                                     Write-Host " $thr " -BackgroundColor $(if ($thr -in $CurrentAffinity){"Green"}else{"DarkGray"}) -ForegroundColor Black -NoNewline
                                 }
                                 if ($CurrentAffinity.Count) {
                                     Write-Host " = $($Config.CPUMiningAffinity)"
                                 } else {
-                                    Write-Host " (no affinity set)"
+                                    Write-Host " (привязка не задана)"
                                 }
                                 Write-Host " "
-                                $NewAffinity = Read-HostArray -Prompt "Choose CPU threads (list of integer, $(if ($CurrentAffinity) {"enter 'clear'"} else {"leave empty"}) for no assignment)" -Default $CurrentAffinity -Valid ([string[]]@(0..($Global:GlobalCPUInfo.Threads-1))) -Characters "0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $NewAffinity = Read-HostArray -Prompt "Выберите потоки CPU (список чисел, $(if ($CurrentAffinity) {"введите 'clear'"} else {"оставьте пустым"}) без привязки)" -Default $CurrentAffinity -Valid ([string[]]@(0..($Global:GlobalCPUInfo.Threads-1))) -Characters "0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.CPUMiningAffinity = if ($NewAffinity.Count -gt 0) {ConvertTo-CPUAffinity $NewAffinity -ToHex} else {""}
                                 if (Compare-Object @($NewAffinity|Select-Object) @($CurrentAffinity|Select-Object)) {
-                                    Write-Host "Now mining on the green threads: " -ForegroundColor Yellow -NoNewline
+                                    Write-Host "Сейчас майнинг на зелёных потоках: " -ForegroundColor Yellow -NoNewline
                                     for($thr=0;$thr -lt $Global:GlobalCPUInfo.Threads;$thr++) {
                                         Write-Host " $thr " -BackgroundColor $(if ($thr -in $NewAffinity){"Green"}else{"DarkGray"}) -ForegroundColor Black -NoNewline
                                     }
                                     if ($NewAffinity.Count) {
                                         Write-Host " = $($Config.CPUMiningAffinity)"
                                     } else {
-                                        Write-Host " (no affinity set)" 
+                                        Write-Host " (привязка не задана)" 
                                     }
                                 }
                             } else {
@@ -1272,7 +1281,7 @@ function Start-Setup {
                         }
                         "enableautoadjustaffinity" {
                             if ($Config.DeviceName -icontains "CPU") {
-                                $Config.EnableAutoAdjustAffinity = Read-HostBool -Prompt "Automatically free 1-2 threads, if all threads are selected for CPU mining." -Default $Config.EnableAutoAdjustAffinity | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableAutoAdjustAffinity = Read-HostBool -Prompt "Освобождать 1–2 потока при выборе всех для CPU-майнинга." -Default $Config.EnableAutoAdjustAffinity | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -1280,28 +1289,28 @@ function Start-Setup {
                         "gpuminingaffinity" {
                             $CurrentAffinity = ConvertFrom-CPUAffinity $Config.GPUMiningAffinity
                             Write-Host " "
-                            Write-Host "Your CPU features $($Global:GlobalCPUInfo.Threads) threads on $($Global:GlobalCPUInfo.Cores) cores. " -ForegroundColor Yellow
-                            Write-Host "GPU miners are currently using the green threads to validate their results: " -ForegroundColor Yellow -NoNewline
+                            Write-Host "Ваш процессор: $($Global:GlobalCPUInfo.Threads) потоков на $($Global:GlobalCPUInfo.Cores) ядрах. " -ForegroundColor Yellow
+                            Write-Host "GPU-майнеры используют зелёные потоки для проверки результатов: " -ForegroundColor Yellow -NoNewline
                             for($thr=0;$thr -lt $Global:GlobalCPUInfo.Threads;$thr++) {
                                 Write-Host " $thr " -BackgroundColor $(if ($thr -in $CurrentAffinity){"Green"}else{"DarkGray"}) -ForegroundColor Black -NoNewline
                             }
                             if ($CurrentAffinity.Count) {
                                 Write-Host " = $($Config.GPUMiningAffinity)"
                             } else {
-                                Write-Host " (no affinity set)"
+                                Write-Host " (привязка не задана)"
                             }
                             Write-Host " "
-                            $NewAffinity = Read-HostArray -Prompt "Choose CPU threads (list of integer, $(if ($CurrentAffinity) {"enter 'clear'"} else {"leave empty"}) for no assignment)" -Default $CurrentAffinity -Valid ([string[]]@(0..($Global:GlobalCPUInfo.Threads-1))) -Characters "0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $NewAffinity = Read-HostArray -Prompt "Выберите потоки CPU (список чисел, $(if ($CurrentAffinity) {"введите 'clear'"} else {"оставьте пустым"}) без привязки)" -Default $CurrentAffinity -Valid ([string[]]@(0..($Global:GlobalCPUInfo.Threads-1))) -Characters "0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             $Config.GPUMiningAffinity = if ($NewAffinity.Count -gt 0) {ConvertTo-CPUAffinity $NewAffinity -ToHex} else {""}
                             if (Compare-Object @($NewAffinity|Select-Object) @($CurrentAffinity|Select-Object)) {
-                                Write-Host "GPU miners now validating on the green threads: " -ForegroundColor Yellow -NoNewline
+                                Write-Host "GPU-майнеры проверяют на зелёных потоках: " -ForegroundColor Yellow -NoNewline
                                 for($thr=0;$thr -lt $Global:GlobalCPUInfo.Threads;$thr++) {
                                     Write-Host " $thr " -BackgroundColor $(if ($thr -in $NewAffinity){"Green"}else{"DarkGray"}) -ForegroundColor Black -NoNewline
                                 }
                                 if ($NewAffinity.Count) {
                                     Write-Host " = $($Config.GPUMiningAffinity)"
                                 } else {
-                                    Write-Host " (no affinity set)" 
+                                    Write-Host " (привязка не задана)" 
                                 }
                             }
                         }
@@ -1311,258 +1320,258 @@ function Start-Setup {
                         }
                         "pooldatawindow" {
                             Write-Host " "
-                            Write-Host "Choose the default pool datawindow" -ForegroundColor Green
+                            Write-Host "Выберите окно данных пула по умолчанию" -ForegroundColor Green
 
                             Write-HostSetupDataWindowHints
 
-                            $Config.PoolDataWindow = Read-HostString -Prompt "Enter which default datawindow is to be used ($(if ($Config.PoolDataWindow) {"enter 'clear'"} else {"leave empty"}) for automatic)" -Default $Config.PoolDataWindow -Characters "A-Z0-9_-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PoolDataWindow = Read-HostString -Prompt "Какое окно данных пула использовать ($(if ($Config.PoolDataWindow) {"введите 'clear'"} else {"оставьте пустым"}) автоматически)" -Default $Config.PoolDataWindow -Characters "A-Z0-9_-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableerrorratio" {
-                            $Config.EnableErrorRatio = Read-HostBool -Prompt "Enable pool price auto-correction" -Default $Config.EnableErrorRatio | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableErrorRatio = Read-HostBool -Prompt "Включить автокоррекцию цены пула" -Default $Config.EnableErrorRatio | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "maxerrorratio" {
                             if ($Config.EnableErrorRatio) {
-                                $Config.MaxErrorRatio = Read-HostDouble -Prompt "Maximum error ratio for yiimp pool price auto-correction" -Default $Config.MaxErrorRatio -Min 1 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MaxErrorRatio = Read-HostDouble -Prompt "Макс. коэффициент ошибки yiimp для автокоррекции цены" -Default $Config.MaxErrorRatio -Min 1 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "poolstataverage" {
                             Write-Host " "
-                            Write-Host "Choose the default pool moving average live price trendline" -ForegroundColor Green
+                            Write-Host "Выберите скользящее среднее цены пула (live)" -ForegroundColor Green
 
                             Write-HostSetupStatAverageHints
 
-                            $Config.PoolStatAverage = Read-HostString -Prompt "Enter which default moving average is to be used ($(if ($Config.PoolStatAverage) {"enter 'clear'"} else {"leave empty"}) for default)" -Default $Config.PoolStatAverage -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PoolStatAverage = Read-HostString -Prompt "Какое скользящее среднее использовать ($(if ($Config.PoolStatAverage) {"введите 'clear'"} else {"оставьте пустым"}) по умолчанию)" -Default $Config.PoolStatAverage -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "poolstataveragestable" {
                             Write-Host " "
-                            Write-Host "Choose the default pool moving average stable price trendline" -ForegroundColor Green
+                            Write-Host "Выберите скользящее среднее цены пула (stable)" -ForegroundColor Green
 
                             Write-HostSetupStatAverageHints
 
-                            $Config.PoolStatAverageStable = Read-HostString -Prompt "Enter which default moving average is to be used ($(if ($Config.PoolStatAverageStable) {"enter 'clear'"} else {"leave empty"}) for default)" -Default $Config.PoolStatAverageStable -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PoolStatAverageStable = Read-HostString -Prompt "Какое скользящее среднее использовать ($(if ($Config.PoolStatAverageStable) {"введите 'clear'"} else {"оставьте пустым"}) по умолчанию)" -Default $Config.PoolStatAverageStable -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "hashrateweight" {
                             Write-Host " "
-                            Write-Host "Adjust hashrate weight" -ForegroundColor Green
+                            Write-Host "Настройка веса хешрейта" -ForegroundColor Green
                             Write-Host " "
-                            Write-Host "Formula: price * (1-(hashrate weight/100)*(1-(rel. hashrate)^(hashrate weight strength/100))" -ForegroundColor Cyan
+                            Write-Host "Формула: price * (1-(hashrate weight/100)*(1-(rel. hashrate)^(hashrate weight strength/100))" -ForegroundColor Cyan
                             Write-Host " "
-                            $Config.HashrateWeight = Read-HostInt -Prompt "Adjust weight of pool hashrates on the profit comparison in % (0..100, 0=disable)" -Default $Config.HashrateWeight -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.HashrateWeight = Read-HostInt -Prompt "Вес хешрейта пула в сравнении прибыли в % (0..100, 0=отключить)" -Default $Config.HashrateWeight -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "hashrateweightstrength" {
-                            $Config.HashrateWeightStrength = Read-HostInt -Prompt "Adjust the strength of the weight (integer, 0=no weight, 100=linear, 200=square)" -Default $Config.HashrateWeightStrength -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.HashrateWeightStrength = Read-HostInt -Prompt "Сила веса (целое, 0=без веса, 100=линейно, 200=квадрат)" -Default $Config.HashrateWeightStrength -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "poolaccuracyweight" {
-                            $Config.PoolAccuracyWeight = Read-HostInt -Prompt "Adjust weight of pools accuracy on the profit comparison in % (0..100, 0=disable)" -Default $Config.PoolAccuracyWeight -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PoolAccuracyWeight = Read-HostInt -Prompt "Вес точности пулов в сравнении прибыли в % (0..100, 0=отключить)" -Default $Config.PoolAccuracyWeight -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "minerfaulttolerancegpu" {
-                            $Config.MinerFaultToleranceGPU = Read-HostInt -Prompt "Set the GPU miner fault tolerance in % (10..100)" -Default $Config.MinerFaultToleranceGPU -Min 10 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MinerFaultToleranceGPU = Read-HostInt -Prompt "Допуск сбоев GPU-майнера в % (10..100)" -Default $Config.MinerFaultToleranceGPU -Min 10 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "minerfaulttolerancecpu" {
-                            $Config.MinerFaultToleranceCPU = Read-HostInt -Prompt "Set the CPU miner fault tolerance in % (10..100)" -Default $Config.MinerFaultToleranceCPU -Min 10 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MinerFaultToleranceCPU = Read-HostInt -Prompt "Допуск сбоев CPU-майнера в % (10..100)" -Default $Config.MinerFaultToleranceCPU -Min 10 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "profitspikeprotection" {
-                            $Config.ProfitSpikeProtection = Read-HostDouble -Prompt "Profit files will not be updated, if the actual value is above the average profit x this factor (0=disable)" -Default $Config.ProfitSpikeProtection -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ProfitSpikeProtection = Read-HostDouble -Prompt "Файлы прибыли не обновляются, если значение выше средней прибыли × этот коэффициент (0=отключить)" -Default $Config.ProfitSpikeProtection -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "defaultpoolregion" {
-                            $Config.DefaultPoolRegion = Read-HostArray -Prompt "Enter the default region order, if pool does not offer a stratum in your region" -Default $Config.DefaultPoolRegion -Mandatory -Characters "A-Z" -Valid @(Get-Regions) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DefaultPoolRegion = Read-HostArray -Prompt "Порядок регионов по умолчанию, если пул не предлагает stratum в вашем регионе" -Default $Config.DefaultPoolRegion -Mandatory -Characters "A-Z" -Valid @(Get-Regions) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "uistyle" {
                             if ($SetupType -eq "A") {
                                 Write-Host ' '
-                                Write-Host '(4) Select desired output' -ForegroundColor Green
+                                Write-Host '(4) Настройка отображения' -ForegroundColor Green
                                 Write-Host ' '
                             }
 
-                            $Config.UIstyle = Read-HostString -Prompt "Select style of user interface (full/lite)" -Default $Config.UIstyle -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.UIstyle = Read-HostString -Prompt "Стиль интерфейса (full/lite)" -Default $Config.UIstyle -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($Config.UIstyle -like "l*"){$Config.UIstyle="lite"}else{$Config.UIstyle="full"}   
                         }
                         "uisorting" {
-                            $Config.UIsorting = Read-HostString -Prompt "Select sorting for user interface (biased/profit)" -Default $Config.UIsorting -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.UIsorting = Read-HostString -Prompt "Сортировка интерфейса (biased/profit)" -Default $Config.UIsorting -Mandatory -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($Config.UIsorting -like "p*"){$Config.UIsorting="profit"}else{$Config.UIsorting="biased"}   
                         }
                         "uiprofitcolumns" {
-                            $Config.UIProfitColumns = Read-HostArray -Prompt "Define columns for miner lists in UI" -Default $Config.UIProfitColumns -Characters "A-Z0-9" -Valid @("Miner","Fee","Algorithm","Speed","Diff","Power","Profit","TTF","Accuracy","Pool","PoolFee","Wallet") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.UIProfitColumns = Read-HostArray -Prompt "Колонки списка майнеров в интерфейсе" -Default $Config.UIProfitColumns -Characters "A-Z0-9" -Valid @("Miner","Fee","Algorithm","Speed","Diff","Power","Profit","TTF","Accuracy","Pool","PoolFee","Wallet") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "uifullbenchmarklist" {
-                            $Config.UIFullBenchmarkList = Read-HostBool -Prompt "Show non-extended benchmarks in minerlist" -Default $Config.UIFullBenchmarkList | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.UIFullBenchmarkList = Read-HostBool -Prompt "Показывать нерасширенные бенчмарки в списке майнеров" -Default $Config.UIFullBenchmarkList | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "fastestmineronly" {
-                            $Config.FastestMinerOnly = Read-HostBool -Prompt "Show fastest miner only" -Default $Config.FastestMinerOnly | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.FastestMinerOnly = Read-HostBool -Prompt "Показывать только самый быстрый майнер" -Default $Config.FastestMinerOnly | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableheatmyflat" {
-                            $Config.EnableHeatMyFlat = Read-HostDouble -Prompt "Prioritize heat over profit to heat my flat. Set intensity from 0 to 10, (0 to disable, 5 is a good point to start)" -Default $Config.EnableHeatMyFlat -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableHeatMyFlat = Read-HostDouble -Prompt "Приоритет обогрева над прибылью. Интенсивность 0–10 (0=отключить, 5 — хорошая отправная точка)" -Default $Config.EnableHeatMyFlat -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             $Config.EnableHeatMyFlat = [Math]::Round($Config.EnableHeatMyFlat,1)
                         }
                         "enableminingheatcontrol" {
-                            $Config.EnableMiningHeatControl = Read-HostBool -Prompt "Enable mining heat control" -Default $Config.EnableMiningHeatControl | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableMiningHeatControl = Read-HostBool -Prompt "Включить управление теплом при майнинге" -Default $Config.EnableMiningHeatControl | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "miningheatcontrol" {
                             if (Get-Yes $Config.EnableMiningHeatControl) {
-                                $Config.MiningHeatControl = Read-HostDouble -Prompt "Adjust heat vs. profit (0=min.heat, 2=max.profit, 3=max.revenue, 5=max.heat)" -Default $Config.MiningHeatControl -Min 0 -Max 5 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MiningHeatControl = Read-HostDouble -Prompt "Баланс тепло/прибыль (0=мин.тепло, 2=макс.прибыль, 3=макс.доход, 5=макс.тепло)" -Default $Config.MiningHeatControl -Min 0 -Max 5 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.MiningHeatControl = "$([Math]::Round($Config.MiningHeatControl,1))"
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "maxactivitydays" {
-                            $Config.MaxActivityDays = Read-HostInt -Prompt "History length for activity-list on localhost in days" -Default $Config.MaxActivityDays -Min 1 -Max 7 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxActivityDays = Read-HostInt -Prompt "Длина истории активности на localhost в днях" -Default $Config.MaxActivityDays -Min 1 -Max 7 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablealgorithmvariants" {
-                            $Config.EnableAlgorithmVariants = Read-HostBool -Prompt "Enable automatic use of algorithm variants (e.g. if you exclude/select Ethash, all variants like Ethash2g, KawPow2g will be excluded/selected too)" -Default $Config.EnableAlgorithmVariants | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableAlgorithmVariants = Read-HostBool -Prompt "Автоматически учитывать варианты алгоритмов (напр. Ethash → Ethash2g, KawPow2g)" -Default $Config.EnableAlgorithmVariants | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablealgorithmmapping" {
-                            $Config.EnableAlgorithmMapping = Read-HostBool -Prompt "Show Equihash ','-numbers, instead of the RainbowMiner way" -Default $Config.EnableAlgorithmMapping | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableAlgorithmMapping = Read-HostBool -Prompt "Показывать номера Equihash «,» вместо формата RainbowMiner" -Default $Config.EnableAlgorithmMapping | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "showpoolbalances" {
-                            $Config.ShowPoolBalances = Read-HostBool -Prompt "Show all available pool balances" -Default $Config.ShowPoolBalances | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ShowPoolBalances = Read-HostBool -Prompt "Показывать все доступные балансы пулов" -Default $Config.ShowPoolBalances | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "showpoolbalancesdetails" {
                             if ($Config.ShowPoolBalances) {
-                                $Config.ShowPoolBalancesDetails = Read-HostBool -Prompt "Show all at a pool mined coins as one extra row" -Default $Config.ShowPoolBalancesDetails | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ShowPoolBalancesDetails = Read-HostBool -Prompt "Показывать все монеты пула одной дополнительной строкой" -Default $Config.ShowPoolBalancesDetails | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "showpoolbalancesexcludedpools" {
                             if ($Config.ShowPoolBalances -and $Config.ExcludePoolName) {
-                                $Config.ShowPoolBalancesExcludedPools = Read-HostBool -Prompt "Show balances from excluded pools, too" -Default $Config.ShowPoolBalancesExcludedPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ShowPoolBalancesExcludedPools = Read-HostBool -Prompt "Показывать балансы исключённых пулов" -Default $Config.ShowPoolBalancesExcludedPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "excludecoinsymbolbalances" {
                             if ($Config.ShowPoolBalances) {
-                                $Config.ExcludeCoinsymbolBalances = Read-HostArray -Prompt "Exclude coinsymbols from balances ($(if ($Config.ExcludeCoinsymbolBalances) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $Config.ExcludeCoinsymbolBalances -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ExcludeCoinsymbolBalances = Read-HostArray -Prompt "Исключить символы монет из балансов ($(if ($Config.ExcludeCoinsymbolBalances) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $Config.ExcludeCoinsymbolBalances -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "showwalletbalances" {
-                            $Config.ShowWalletBalances = Read-HostBool -Prompt "Show all available wallet balances" -Default $Config.ShowWalletBalances | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ShowWalletBalances = Read-HostBool -Prompt "Показывать все доступные балансы кошельков" -Default $Config.ShowWalletBalances | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "walletbalances" {
                             if ($Config.ShowWalletBalances) {
-                                $Config.WalletBalances = Read-HostArray -Prompt "Select which coin's wallets should be listed ($(if ($Config.WalletBalances) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $Config.WalletBalances -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.WalletBalances = Read-HostArray -Prompt "Какие кошельки монет показывать ($(if ($Config.WalletBalances) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $Config.WalletBalances -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "showminerwindow" {
-                            $Config.ShowMinerWindow = Read-HostBool -Prompt "Show miner in own windows" -Default $Config.ShowMinerWindow | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ShowMinerWindow = Read-HostBool -Prompt "Показывать майнер в отдельных окнах" -Default $Config.ShowMinerWindow | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "ignorefees" {
                             if ($SetupType -eq "A") {
                                 Write-Host ' '
-                                Write-Host '(5) Setup other / technical' -ForegroundColor Green
+                                Write-Host '(5) Прочие и технические параметры' -ForegroundColor Green
                                 Write-Host ' '
                             }
 
-                            $Config.IgnoreFees = Read-HostBool -Prompt "Ignore Pool/Miner developer fees" -Default $Config.IgnoreFees | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.IgnoreFees = Read-HostBool -Prompt "Игнорировать комиссии пула/майнера" -Default $Config.IgnoreFees | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "watchdog" {
-                            $Config.Watchdog = Read-HostBool -Prompt "Enable watchdog" -Default $Config.Watchdog | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Watchdog = Read-HostBool -Prompt "Включить watchdog" -Default $Config.Watchdog | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "excludefromwatchdog" {
                             if ($Config.Watchdog) {
-                                $Config.ExcludeFromWatchdog = Read-HostArray -Prompt "Enter the pools, miners or algorithms you do want to exclude from WatchDog " -Default $Config.ExcludeFromWatchdog -Characters "A-Z0-9\.-_" -Valid ((Get-Algorithms | Foreach-Object {Get-Algorithm $_} | Select-Object -Unique | Sort-Object) + $Session.AvailMiners + $AvailPools) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ExcludeFromWatchdog = Read-HostArray -Prompt "Пулы, майнеры или алгоритмы для исключения из WatchDog " -Default $Config.ExcludeFromWatchdog -Characters "A-Z0-9\.-_" -Valid ((Get-Algorithms | Foreach-Object {Get-Algorithm $_} | Select-Object -Unique | Sort-Object) + $Session.AvailMiners + $AvailPools) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "openclplatformsorting" {
-                            $Config.OpenCLPlatformSorting = Read-HostArray -Prompt "Optional: define the OpenCL-platform sorting ($(if ($Config.OpenCLPlatformSorting) {"enter 'clear'"} else {"leave empty"}) for automatic detection; if you change this, RainbowMiner needs a restart)" -Default $Config.OpenCLPlatformSorting -Characters "A-Z" -Valid @("AMD","INTEL","NVIDIA") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.OpenCLPlatformSorting = Read-HostArray -Prompt "Необязательно: порядок платформ OpenCL ($(if ($Config.OpenCLPlatformSorting) {"введите 'clear'"} else {"оставьте пустым"}) для автоопределения; при изменении нужен перезапуск RainbowMiner)" -Default $Config.OpenCLPlatformSorting -Characters "A-Z" -Valid @("AMD","INTEL","NVIDIA") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "msia" {
                             $GlobalSetupStepStore = $false
                             if (-not $Config.EnableOCProfiles) {
-                                $Config.MSIAprofile = Read-HostInt -Prompt "Enter default MSI Afterburner profile (0 to disable all MSI profile action)" -Default $Config.MSIAprofile -Min 0 -Max 5 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.MSIAprofile = Read-HostInt -Prompt "Профиль MSI Afterburner по умолчанию (0 — отключить все действия MSI)" -Default $Config.MSIAprofile -Min 0 -Max 5 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $GlobalSetupStepStore = $true                                                
                             }
                         }
                         "msiapath" {
                             $GlobalSetupStepStore = $false
                             if (-not $Config.EnableOCProfiles -and $Config.MSIAprofile -gt 0) {
-                                $Config.MSIApath = Read-HostString -Prompt "Enter path to MSI Afterburner" -Default $Config.MSIApath -Characters '' | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
-                                if (-not (Test-Path $Config.MSIApath)) {Write-Host "MSI Afterburner not found at given path. Please try again or disable.";throw "Goto msiapath"}
+                                $Config.MSIApath = Read-HostString -Prompt "Путь к MSI Afterburner" -Default $Config.MSIApath -Characters '' | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                if (-not (Test-Path $Config.MSIApath)) {Write-Host "MSI Afterburner не найден по указанному пути. Повторите или отключите.";throw "Goto msiapath"}
                                 $GlobalSetupStepStore = $true
                             }
                         }
                         "nvsmipath" {
                             $GlobalSetupStepStore = $false
                             if ($Config.EnableOCProfiles -and ($Global:DeviceCache.AllDevices | where-object vendor -eq "nvidia" | measure-object).count -gt 0) {
-                                $Config.NVSMIpath = Read-HostString -Prompt "Enter path to Nvidia NVSMI" -Default $Config.NVSMIpath -Characters '' | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
-                                if (-not (Test-Path $Config.NVSMIpath)) {Write-Host "Nvidia NVSMI not found at given path. RainbowMiner will use included nvsmi" -ForegroundColor Yellow}
+                                $Config.NVSMIpath = Read-HostString -Prompt "Путь к Nvidia NVSMI" -Default $Config.NVSMIpath -Characters '' | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                if (-not (Test-Path $Config.NVSMIpath)) {Write-Host "Nvidia NVSMI не найден. RainbowMiner использует встроенный nvsmi" -ForegroundColor Yellow}
                                 $GlobalSetupStepStore = $true
                             }
                         }
                         "ethpillenable" {
                             if ((Compare-Object @($SetupDevices.Model | Select-Object -Unique) @('GTX1080','GTX1080Ti','TITANXP') -ExcludeDifferent -IncludeEqual | Measure-Object).Count -gt 0) {
-                                $Config.EthPillEnable = Read-HostString -Prompt "Enable OhGodAnETHlargementPill https://bitcointalk.org/index.php?topic=3370685.0 (when mining Ethash)" -Default $Config.EthPillEnable -Valid @('disable','RevA','RevB') | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EthPillEnable = Read-HostString -Prompt "Включить OhGodAnETHlargementPill (при майнинге Ethash)" -Default $Config.EthPillEnable -Valid @('disable','RevA','RevB') | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "ethpillenablemtp" {
                             if ((Compare-Object @($SetupDevices.Model | Select-Object -Unique) @('GTX1080','GTX1080Ti','TITANXP') -ExcludeDifferent -IncludeEqual | Measure-Object).Count -gt 0) {
-                                $Config.EthPillEnableMTP = Read-HostString -Prompt "Enable OhGodAnETHlargementPill https://bitcointalk.org/index.php?topic=3370685.0 (when mining MTP)" -Default $Config.EthPillEnableMTP -Valid @('disable','RevA','RevB') | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EthPillEnableMTP = Read-HostString -Prompt "Включить OhGodAnETHlargementPill (при майнинге MTP)" -Default $Config.EthPillEnableMTP -Valid @('disable','RevA','RevB') | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableocprofiles" {
-                            $Config.EnableOCProfiles = Read-HostBool -Prompt "Enable custom overclocking profiles (MSI Afterburner profiles will be disabled)" -Default $Config.EnableOCProfiles | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableOCProfiles = Read-HostBool -Prompt "Включить пользовательские профили разгона (профили MSI Afterburner будут отключены)" -Default $Config.EnableOCProfiles | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableocvoltage" {
                             if ($Config.EnableOCProfiles) {
-                                $Config.EnableOCVoltage = Read-HostBool -Prompt "Enable custom overclocking voltage setting" -Default $Config.EnableOCVoltage | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableOCVoltage = Read-HostBool -Prompt "Включить настройку напряжения при разгоне" -Default $Config.EnableOCVoltage | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableoclinuxsetallpstates" {
                             if ($IsLinux -and $Config.EnableOCProfiles) {
-                                $Config.EnableOCLinuxSetAllPStates = Read-HostBool -Prompt "Enable set mem/core offsets to all PStates, instead to the highest only." -Default $Config.EnableOCLinuxSetAllPStates | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableOCLinuxSetAllPStates = Read-HostBool -Prompt "Применять смещения памяти/ядра ко всем PStates, а не только к максимальному." -Default $Config.EnableOCLinuxSetAllPStates | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableoclinuxforcepstate" {
                             if ($IsLinux -and $Config.EnableOCProfiles) {
-                                $Config.EnableOCLinuxForcePState = Read-HostBool -Prompt "Enable force all GPUs into workload P-State, even when not mining" -Default $Config.EnableOCLinuxForcePState | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableOCLinuxForcePState = Read-HostBool -Prompt "Принудительно переводить все GPU в рабочий P-State даже без майнинга" -Default $Config.EnableOCLinuxForcePState | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "ocresetinterval" {
                             if ($Config.EnableOCProfiles) {
-                                $Config.OCResetInterval = Read-HostInt -Prompt "Enter the interval to reset the overclocking settings of the running miners, in seconds (0=disable)" -Default $Config.OCResetInterval -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.OCResetInterval = Read-HostInt -Prompt "Интервал сброса разгона работающих майнеров в секундах (0=отключить)" -Default $Config.OCResetInterval -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableocfullreset" {
-                            $Config.EnableOCFullReset = Read-HostBool -Prompt "Enable reset of all possible overclocking settings (instead of the prior set values, only), when a miner is closed." -Default $Config.EnableOCFullReset | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableOCFullReset = Read-HostBool -Prompt "Сбрасывать все параметры разгона (а не только предыдущие) при закрытии майнера." -Default $Config.EnableOCFullReset | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablelinuxminerniceness" {
                             if ($IsLinux) {
-                                $Config.EnableLinuxMinerNiceness = Read-HostBool -Prompt "Enable nice command for miners?" -Default $Config.EnableLinuxMinerNiceness | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableLinuxMinerNiceness = Read-HostBool -Prompt "Включить команду nice для майнеров?" -Default $Config.EnableLinuxMinerNiceness | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "linuxminerniceness" {
                             if ($IsLinux -and $Config.EnableLinuxMinerNiceness) {
-                                $Config.LinuxMinerNiceness = Read-HostInt -Prompt "Enter niceness for miners in the range of -20 (least nice) to 19 (super nice)" -Default $Config.LinuxMinerNiceness -Min -20 -Max 19 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.LinuxMinerNiceness = Read-HostInt -Prompt "Приоритет nice для майнеров от -20 (наименьший) до 19 (максимальный)" -Default $Config.LinuxMinerNiceness -Min -20 -Max 19 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enablelinuxheadless" {
                             if ($IsLinux) {
-                                $Config.EnableLinuxHeadless = Read-HostBool -Prompt "Are you using a headless linux?" -Default $Config.EnableLinuxHeadless | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableLinuxHeadless = Read-HostBool -Prompt "Используете headless Linux?" -Default $Config.EnableLinuxHeadless | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
@@ -1570,7 +1579,7 @@ function Start-Setup {
                         "linuxdisplay" {
                             if ($IsLinux -and $Config.EnableLinuxHeadless) {
                                 if ($Config.LinuxDisplay -eq "`$LinuxDisplay") {$Config.LinuxDisplay = $ConfigSetup.LinuxDisplay}
-                                $Config.LinuxDisplay = Read-HostString -Prompt "Enter string for DISPLAY environement (normally :0)" -Default $Config.LinuxDisplay -Characters ":\.0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.LinuxDisplay = Read-HostString -Prompt "Строка DISPLAY (обычно :0)" -Default $Config.LinuxDisplay -Characters ":\.0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.LinuxDisplay = $Config.LinuxDisplay.Trim()
                                 if ($ConfigSetup.LinuxDisplay -eq $Config.LinuxDisplay) {$Config.LinuxDisplay = "`$LinuxDisplay"}
                             } else {
@@ -1580,7 +1589,7 @@ function Start-Setup {
                         "linuxxauthority" {
                             if ($IsLinux -and $Config.EnableLinuxHeadless) {
                                 if ($Config.LinuxXAuthority -eq "`$LinuxXAuthority") {$Config.LinuxXAuthority = $ConfigSetup.LinuxXAuthority}
-                                $Config.LinuxXAuthority = Read-HostString -Prompt "Enter string for XAUTHORITY environement" -Default $Config.LinuxXAuthority -Characters '' | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.LinuxXAuthority = Read-HostString -Prompt "Строка XAUTHORITY" -Default $Config.LinuxXAuthority -Characters '' | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $Config.LinuxXAuthority = $Config.LinuxXAuthority.Trim()
                                 if ($ConfigSetup.LinuxXAuthority -eq $Config.LinuxXAuthority) {$Config.LinuxXAuthority = "`$LinuxXAuthority"}
                             } else {
@@ -1589,188 +1598,188 @@ function Start-Setup {
                         }
                         "linuxminerterminal" {
                             if ($IsLinux) {
-                                $Config.LinuxMinerTerminal = Read-HostString -Prompt "Select the prefered linux miner terminal (enter auto, tmux or screen)" -Default $Config.LinuxMinerTerminal -Valid @("auto","screen","tmux") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.LinuxMinerTerminal = Read-HostString -Prompt "Предпочитаемый терминал майнера Linux (auto, tmux или screen)" -Default $Config.LinuxMinerTerminal -Valid @("auto","screen","tmux") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableminersasroot" {
                             if ($IsLinux) {
-                                $Config.EnableMinersAsRoot = Read-HostBool -Prompt "Run miners as root, if OCDaemon is running?" -Default $Config.EnableMinersAsRoot | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableMinersAsRoot = Read-HostBool -Prompt "Запускать майнеры от root, если работает OCDaemon?" -Default $Config.EnableMinersAsRoot | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableautoupdate" {
-                            $Config.EnableAutoUpdate = Read-HostBool -Prompt "Enable automatic update, as soon as a new release is published" -Default $Config.EnableAutoUpdate | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableAutoUpdate = Read-HostBool -Prompt "Автоматически обновляться при выходе новой версии" -Default $Config.EnableAutoUpdate | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableautoalgorithmadd" {
-                            $Config.EnableAutoAlgorithmAdd = Read-HostBool -Prompt "Automatically add new algorithms to config.txt during update" -Default $Config.EnableAutoAlgorithmAdd | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableAutoAlgorithmAdd = Read-HostBool -Prompt "Автоматически добавлять новые алгоритмы в config.txt при обновлении" -Default $Config.EnableAutoAlgorithmAdd | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableautobenchmark" {
-                            $Config.EnableAutoBenchmark = Read-HostBool -Prompt "Automatically start benchmarks of updated miners" -Default $Config.EnableAutoBenchmark | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableAutoBenchmark = Read-HostBool -Prompt "Автоматически запускать бенчмарк обновлённых майнеров" -Default $Config.EnableAutoBenchmark | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "autobenchmarkmode" {
                             if ($Config.EnableAutoBenchmark) {
-                                $Config.AutoBenchmarkMode = Read-HostString -Prompt "Select auto benchmark mode: 'all' = benchmark all algos, 'updated' = benchmark only updated algos" -Default $Config.AutoBenchmarkMode -Valid @("all","updated") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.AutoBenchmarkMode = Read-HostString -Prompt "Режим автобенчмарка: all — все алгоритмы, updated — только обновлённые" -Default $Config.AutoBenchmarkMode -Valid @("all","updated") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enableresetvega" {
                             if ($SetupDevices | Where-Object {$_.Vendor -eq "AMD" -and $_.Model -match "Vega"}) {
-                                $Config.EnableResetVega = Read-HostBool -Prompt "Reset VEGA devices before miner (re-)start (needs admin privileges)" -Default $Config.EnableResetVega | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableResetVega = Read-HostBool -Prompt "Сбрасывать VEGA перед (пере)запуском майнера (нужны права администратора)" -Default $Config.EnableResetVega | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "proxy" {
-                            $Config.Proxy = Read-HostString -Prompt "Enter proxy address, if used ($(if ($Config.Proxy) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.Proxy -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Proxy = Read-HostString -Prompt "Адрес прокси, если используется ($(if ($Config.Proxy) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.Proxy -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             $ProxyUri = if ($Config.Proxy) {[uri]$Config.Proxy}
                         }
                         "proxyusername" {
                             if ($ProxyUri -and -not $ProxyUri.userInfo) {
-                                $Config.ProxyUsername = Read-HostString -Prompt "Enter the proxy's username, if needed ($(if ($Config.ProxyUsername) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.ProxyUsername | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ProxyUsername = Read-HostString -Prompt "Имя пользователя прокси, если нужно ($(if ($Config.ProxyUsername) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.ProxyUsername | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "proxypassword" {
                             if ($ProxyUri -and -not $ProxyUri.userInfo) {
-                                $Config.ProxyPassword = Read-HostString -Prompt "Enter the proxy's password, if needed ($(if ($Config.ProxyPassword) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.ProxyPassword | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.ProxyPassword = Read-HostString -Prompt "Пароль прокси, если нужен ($(if ($Config.ProxyPassword) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.ProxyPassword | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "enablecurl" {
                             if ($Session.Curl) {
-                                $Config.EnableCurl = Read-HostBool -Prompt "Use cURL instead of the built-in web requests (enable this, if you get Asyncloader has crashed warnings)" -Default $Config.EnableCurl | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.EnableCurl = Read-HostBool -Prompt "Использовать cURL вместо встроенных запросов (если появляются предупреждения Asyncloader)" -Default $Config.EnableCurl | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "interval" {
-                            $Config.Interval = Read-HostInt -Prompt "Enter the script's loop interval in seconds" -Default $Config.Interval -Mandatory -Min 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Interval = Read-HostInt -Prompt "Интервал цикла скрипта в секундах" -Default $Config.Interval -Mandatory -Min 30 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "benchmarkinterval" {
-                            $Config.BenchmarkInterval = Read-HostInt -Prompt "Enter the script's loop interval in seconds, used for benchmarks" -Default $Config.BenchmarkInterval -Mandatory -Min 60 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.BenchmarkInterval = Read-HostInt -Prompt "Интервал цикла для бенчмарков в секундах" -Default $Config.BenchmarkInterval -Mandatory -Min 60 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "maxcrashesduringbenchmark" {
-                            $Config.MaxCrashesDuringBenchmark = Read-HostInt -Prompt "Maximum number of allowed crashes, until benchmark fails" -Default $Config.MaxCrashesDuringBenchmark -Mandatory -Min 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxCrashesDuringBenchmark = Read-HostInt -Prompt "Макс. допустимых сбоев до провала бенчмарка" -Default $Config.MaxCrashesDuringBenchmark -Mandatory -Min 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "minimumminingintervals" {
-                            $Config.MinimumMiningIntervals = Read-HostInt -Prompt "Minimum mining intervals, before the regular loop starts" -Default $Config.MinimumMiningIntervals -Mandatory -Min 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MinimumMiningIntervals = Read-HostInt -Prompt "Минимальные интервалы майнинга перед обычным циклом" -Default $Config.MinimumMiningIntervals -Mandatory -Min 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "delay" {
-                            $Config.Delay = Read-HostInt -Prompt "Enter the delay before each minerstart in seconds (set to a value > 0 if you experience BSOD)" -Default $Config.Delay -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Delay = Read-HostInt -Prompt "Задержка перед запуском майнера в секундах (>0 при BSOD)" -Default $Config.Delay -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disableextendinterval" {
-                            $Config.DisableExtendInterval = Read-HostBool -Prompt "Disable interval extension during benchmark (speeds benchmark up, but will be less accurate for some algorithm)" -Default $Config.DisableExtendInterval | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableExtendInterval = Read-HostBool -Prompt "Отключить удлинение интервала при бенчмарке (быстрее, но менее точно)" -Default $Config.DisableExtendInterval | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "switchingprevention" {
-                            $Config.SwitchingPrevention = Read-HostInt -Prompt "Adjust switching prevention: the higher, the less switching of miners (0 to disable)" -Default $Config.SwitchingPrevention -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.SwitchingPrevention = Read-HostInt -Prompt "Защита от переключения майнеров: чем выше значение, тем реже переключение (0 для отключения)" -Default $Config.SwitchingPrevention -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "poolswitchinghysteresis" {
-                            $Config.PoolSwitchingHysteresis = Read-HostDouble -Prompt "Prevention of pool-to-pool hopping: the higher, the less switching (in %, 0 to disable)" -Default $Config.PoolSwitchingHysteresis -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PoolSwitchingHysteresis = Read-HostDouble -Prompt "Защита от переключения между пулами: чем выше значение, тем реже переключение (в %, 0 для отключения)" -Default $Config.PoolSwitchingHysteresis -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "minerswitchinghysteresis" {
-                            $Config.MinerSwitchingHysteresis = Read-HostDouble -Prompt "Prevention of on-pool miner-to-miner hopping: the higher, the less switching (in %, 0 to disable)" -Default $Config.MinerSwitchingHysteresis -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MinerSwitchingHysteresis = Read-HostDouble -Prompt "Защита от переключения между майнерами на одном пуле: чем выше значение, тем реже переключение (в %, 0 для отключения)" -Default $Config.MinerSwitchingHysteresis -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "maxrejectedshareratio" {
                             Write-Host " "
-                            Write-Host "Adjust the maximum failure rate"
-                            Write-Host "Miner will be disabled, if their % of rejected shares grows larger than this number" -ForegroundColor Yellow                            
+                            Write-Host "Максимальный процент отклонённых долей"
+                            Write-Host "Майнер будет отключён, если процент отклонённых долей превысит это значение" -ForegroundColor Yellow                            
                          
-                            $Config.MaxRejectedShareRatio = Read-HostDouble -Prompt "Maximum rejected share rate in %" -Default ($Config.MaxRejectedShareRatio*100) -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxRejectedShareRatio = Read-HostDouble -Prompt "Макс. процент отклонённых долей в %" -Default ($Config.MaxRejectedShareRatio*100) -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             $Config.MaxRejectedShareRatio = $Config.MaxRejectedShareRatio / 100
                         }
                         "maxallowedluck" {
                             Write-Host " "
-                            Write-Host "Adjust the maximum allowed luck (24h-blockrate divided by time since last block found)"
-                            Write-Host "Pool profitability will be scaled down, if the maximum luck has been reached." -ForegroundColor Yellow                            
+                            Write-Host "Максимально допустимая удача (24ч-блокрейт / время с последнего блока)"
+                            Write-Host "Доходность пула будет снижена при достижении максимальной удачи." -ForegroundColor Yellow                            
                          
-                            $Config.MaxAllowedLuck = Read-HostDouble -Prompt "Maximum pool luck in % (0=allow any luck)" -Default ($Config.MaxAllowedLuck*100) -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxAllowedLuck = Read-HostDouble -Prompt "Макс. удача пула в % (0=любая)" -Default ($Config.MaxAllowedLuck*100) -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             $Config.MaxAllowedLuck = $Config.MaxAllowedLuck / 100
                         }
                         "maxtimesincelastblock" {
                             Write-Host " "
-                            Write-Host "Adjust the maximum allowed time, after last block has been found"
-                            Write-Host "Pool profitability will be scaled down, if the maximum has been reached." -ForegroundColor Yellow   
+                            Write-Host "Максимальное время с момента последнего найденного блока"
+                            Write-Host "Доходность пула будет снижена при достижении максимума." -ForegroundColor Yellow   
 
-                            $Config.MaxTimeSinceLastBlock = Read-HostString -Prompt "Enter allowed maximum time since last found block (units allowed, e.h. 1h=one hour, default unit is s=seconds)" -Default $Config.MaxTimeSinceLastBlock -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxTimeSinceLastBlock = Read-HostString -Prompt "Макс. время с последнего найденного блока (единицы: 1h=час, по умолчанию s=секунды)" -Default $Config.MaxTimeSinceLastBlock -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             $Config.MaxTimeSinceLastBlock = $Config.MaxTimeSinceLastBlock -replace "([A-Z])[A-Z]+","`$1"
                         }
                         "enablefastswitching" {
-                            $Config.EnableFastSwitching = Read-HostBool -Prompt "Enable fast switching mode (expect frequent miner changes, not recommended)" -Default $Config.EnableFastSwitching | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableFastSwitching = Read-HostBool -Prompt "Быстрое переключение (частые смены майнеров, не рекомендуется)" -Default $Config.EnableFastSwitching | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "forcestableprice" {
-                            $Config.ForceStablePrice = Read-HostBool -Prompt "Force all miners to use the stable price (by default, Nicehash uses it's live price)" -Default $Config.ForceStablePrice | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ForceStablePrice = Read-HostBool -Prompt "Принудительно использовать стабильную цену (по умолчанию Nicehash — live)" -Default $Config.ForceStablePrice | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "usetimesync" {
-                            $Config.UseTimeSync = Read-HostBool -Prompt "Enable automatic time/NTP synchronization (needs admin rights)" -Default $Config.UseTimeSync | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.UseTimeSync = Read-HostBool -Prompt "Автосинхронизация времени/NTP (нужны права администратора)" -Default $Config.UseTimeSync | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "websitesforonlinecheck" {
-                            $Config.WebsitesForOnlineCheck = Read-HostArray -Prompt "Enter list of websites, that RainbowMiner pings for testing the internet connection" -Default $Config.WebsitesForOnlineCheck -Characters "A-Z0-9-\._" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.WebsitesForOnlineCheck = Read-HostArray -Prompt "Список сайтов для проверки интернет-соединения" -Default $Config.WebsitesForOnlineCheck -Characters "A-Z0-9-\._" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "staticcpuminerport" {
                             if ($Config.DeviceName -icontains "CPU") {
-                                $Config.StaticCPUMinerPort = Read-HostInt -Prompt "Enter a static API port number for all CPU miners (0=use default ports)" -Default $Config.StaticCPUMinerPort -Min 0 -Max 65535 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.StaticCPUMinerPort = Read-HostInt -Prompt "Статический порт API для всех CPU-майнеров (0=по умолчанию)" -Default $Config.StaticCPUMinerPort -Min 0 -Max 65535 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "staticgpuminerport" {
                             if (Compare-Object $Config.DeviceName @("CPU") | Where-Object SideIndicator -eq "<=") {
-                                $Config.StaticGPUMinerPort = Read-HostInt -Prompt "Enter a static API port number for all GPU miners (0=use default ports)" -Default $Config.StaticGPUMinerPort -Min 0 -Max 65535 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.StaticGPUMinerPort = Read-HostInt -Prompt "Статический порт API для всех GPU-майнеров (0=по умолчанию)" -Default $Config.StaticGPUMinerPort -Min 0 -Max 65535 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "miningprioritycpu" {
-                            $Config.MiningPriorityCPU = Read-HostInt -Prompt "Adjust CPU mining process priority (-2..3)" -Default $Config.MiningPriorityCPU -Min -2 -Max 3 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MiningPriorityCPU = Read-HostInt -Prompt "Приоритет процесса CPU-майнинга (-2..3)" -Default $Config.MiningPriorityCPU -Min -2 -Max 3 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "miningprioritygpu" {
-                            $Config.MiningPriorityGPU = Read-HostInt -Prompt "Adjust GPU mining process priority (-2..3)" -Default $Config.MiningPriorityGPU -Min -2 -Max 3 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MiningPriorityGPU = Read-HostInt -Prompt "Приоритет процесса GPU-майнинга (-2..3)" -Default $Config.MiningPriorityGPU -Min -2 -Max 3 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "autoexecpriority" {
-                            $Config.AutoexecPriority = Read-HostInt -Prompt "Adjust autoexec command's process priority (-2..3)" -Default $Config.AutoexecPriority -Min -2 -Max 3 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.AutoexecPriority = Read-HostInt -Prompt "Приоритет процесса autoexec (-2..3)" -Default $Config.AutoexecPriority -Min -2 -Max 3 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disablemsiamonitor" {
-                            $Config.DisableMSIAmonitor = Read-HostBool -Prompt "Disable MSI Afterburner monitor/control" -Default $Config.DisableMSIAmonitor | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableMSIAmonitor = Read-HostBool -Prompt "Отключить мониторинг/управление MSI Afterburner" -Default $Config.DisableMSIAmonitor | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disableapi" {
-                            $Config.DisableAPI = Read-HostBool -Prompt "Disable localhost API" -Default $Config.DisableAPI | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableAPI = Read-HostBool -Prompt "Отключить API localhost" -Default $Config.DisableAPI | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disableasyncloader" {
-                            $Config.DisableAsyncLoader = Read-HostBool -Prompt "Disable asynchronous loader" -Default $Config.DisableAsyncLoader | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableAsyncLoader = Read-HostBool -Prompt "Отключить асинхронный загрузчик" -Default $Config.DisableAsyncLoader | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "disableinternetcheck" {
-                            $Config.DisableInternetCheck = Read-HostBool -Prompt "Disable check for internet in case of `"Internet is down`" messages" -Default $Config.DisableInternetCheck | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.DisableInternetCheck = Read-HostBool -Prompt "Отключить проверку интернета при сообщениях «Internet is down»" -Default $Config.DisableInternetCheck | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "powerpricecurrency" {
-                            $Config.PowerPriceCurrency = Read-HostString -Prompt "Enter currency of power price (e.g. USD,EUR,CYN)" -Default $Config.PowerPriceCurrency -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PowerPriceCurrency = Read-HostString -Prompt "Валюта тарифа на электроэнергию (напр. USD,EUR,RUB)" -Default $Config.PowerPriceCurrency -Characters "A-Z" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "powerprice" {
-                            $Config.PowerPrice = Read-HostDouble -Prompt "Enter the current power price per kWh (kilowatt hour)" -Default $Config.PowerPrice | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PowerPrice = Read-HostDouble -Prompt "Текущая цена за кВт·ч" -Default $Config.PowerPrice | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "poweroffset" {
-                            $Config.PowerOffset = Read-HostDouble -Prompt "Optional: enter your rig's base power consumption in W (will be added during mining) " -Default $Config.PowerOffset | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PowerOffset = Read-HostDouble -Prompt "Необязательно: базовое энергопотребление рига в Вт (добавляется при майнинге) " -Default $Config.PowerOffset | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "poweroffsetpercent" {
-                            $Config.PowerOffsetPercent = Read-HostDouble -Prompt "Optional: enter your rig's base power consumption in % (will be added during mining) " -Default $Config.PowerOffsetPercent -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PowerOffsetPercent = Read-HostDouble -Prompt "Необязательно: базовое энергопотребление рига в % (добавляется при майнинге) " -Default $Config.PowerOffsetPercent -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "powercputdp" {
-                            $Config.PowerCPUtdp = Read-HostDouble -Prompt "Optional: enter your CPU's TDP/maximum power consumption in W (set to 0 to use internal TDP tables, set to value if that fails) " -Default $Config.PowerCPUtdp | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PowerCPUtdp = Read-HostDouble -Prompt "Необязательно: TDP/макс. мощность CPU в Вт (0=внутренние таблицы TDP) " -Default $Config.PowerCPUtdp | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "octopustariffcode" {
                             Write-Host " "
-                            Write-Host "If you live in the UK and are an Octopus customer, you can let RainbowMiner pull the variable energy prices"
-                            Write-Host "Just enter your current trariff code. It's in the format E-1R-{product_code}-{region_code}, where product code"
-                            Write-Host "is something like SILVER-2017-1, AGILE-18-02-21, ... and region code is a capital letter, range A to P" 
+                            Write-Host "Для клиентов Octopus в Великобритании RainbowMiner может получать переменные тарифы"
+                            Write-Host "Введите код тарифа в формате E-1R-{product_code}-{region_code}, где product code"
+                            Write-Host "например SILVER-2017-1, AGILE-18-02-21, ... а region code — буква от A до P" 
 
                             $octopus_ok = $false
                             do {
-                                $Config.OctopusTariffCode = Read-HostString -Prompt "To use the variable power prices from Octopus UK, enter your tariff code (format E-1R-{product_code}-{region_code})" -Default $Config.OctopusTariffCode -Characters "A-Z0-9-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.OctopusTariffCode = Read-HostString -Prompt "Для переменных тарифов Octopus UK введите код тарифа (формат E-1R-{product_code}-{region_code})" -Default $Config.OctopusTariffCode -Characters "A-Z0-9-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if ($Config.OctopusTariffCode -ne '') {
                                     if ($Config.OctopusTariffCode -match "^E-[12]R-([A-Z0-9-]+)-[A-Z]$") {
                                         $ProductCode = $Matches[1]
@@ -1778,14 +1787,14 @@ function Start-Setup {
                                         try {
                                             $OctopusRequest = Invoke-GetUrl "https://api.octopus.energy/v1/products/${ProductCode}/electricity-tariffs/$($Config.OctopusTariffCode)/standard-unit-rates/?period_from=${fromto}" -timeout 10
                                             $OctopusRequest.results | Where-Object {(-not $_.valid_from -or $_.valid_from -le $fromto) -and (-not $_.valid_to -or $_.valid_to -gt $fromto)} | Foreach-Object {
-                                                Write-Host "The tariff code is valid: your current rate is $($_.value_inc_vat) p/kWh" -ForegroundColor Green
+                                                Write-Host "Код тарифа верный: текущая ставка $($_.value_inc_vat) p/кВт·ч" -ForegroundColor Green
                                                 $octopus_ok = $true
                                             }
                                         } catch {
-                                            Write-Host "The tariff code is not in the Octopus database. Sometimes the letter code part is correct, but the date part isn't. Try AGILE-18-02-21 or GO-18-06-12 or SILVER-2017-1" -ForegroundColor Yellow
+                                            Write-Host "Код тарифа не найден в базе Octopus. Попробуйте AGILE-18-02-21, GO-18-06-12 или SILVER-2017-1" -ForegroundColor Yellow
                                         }
                                     } else {
-                                        Write-Host "WARNING: Syntax is wrong. Please use the format E-1R-{product_code}-{region_code}" -ForegroundColor Yellow
+                                        Write-Host "ВНИМАНИЕ: неверный формат. Используйте E-1R-{product_code}-{region_code}" -ForegroundColor Yellow
                                     }
                                 } else {
                                     $octopus_ok = $true
@@ -1794,107 +1803,107 @@ function Start-Setup {
                         }
                         "powerpriceapi" {
                             Write-Host " "
-                            Write-Host "Connect RainbowMiner to a power price API like NodeRed"
+                            Write-Host "Подключите RainbowMiner к API тарифа на электроэнергию (например NodeRed)"
                             Write-Host ""
-                            $Config.PowerPriceApi = Read-HostString -Prompt "Enter an url to your power price API endpoint ($(if ($Config.PowerPriceApi) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.PowerPriceApi -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=\{\}" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.PowerPriceApi = Read-HostString -Prompt "URL API тарифа на электроэнергию ($(if ($Config.PowerPriceApi) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.PowerPriceApi -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=\{\}" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "powerpriceapivalue" {
                             if ($Config.PowerPriceApi) {
-                                $Config.PowerPriceApiValue = Read-HostString -Prompt "Enter path to value in json ($(if ($Config.PowerPriceApiValue) {"enter 'clear' or #"} else {"leave empty or enter #"}) if the API returns a plain number)" -Default $Config.PowerPriceApiValue -Characters "A-Z0-9-\._#\[\]" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.PowerPriceApiValue = Read-HostString -Prompt "Путь к значению в JSON ($(if ($Config.PowerPriceApiValue) {"введите 'clear' или #"} else {"оставьте пустым или введите #"}) если API возвращает просто число)" -Default $Config.PowerPriceApiValue -Characters "A-Z0-9-\._#\[\]" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "powerpriceapiinterval" {
                             if ($Config.PowerPriceApi) {
-                                $Config.PowerPriceApiInterval = Read-HostInt -Prompt "Enter the interval to call the PowerPriceApi in seconds (0=use default interval)" -Default $Config.PowerPriceApiInterval -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Config.PowerPriceApiInterval = Read-HostInt -Prompt "Интервал вызова PowerPriceApi в секундах (0=по умолчанию)" -Default $Config.PowerPriceApiInterval -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             } else {
                                 $GlobalSetupStepStore = $false
                             }
                         }
                         "fixedcostperday" {
-                            $Config.FixedCostPerDay = Read-HostDouble -Prompt "Optional: enter cumulative fixed costs per day (in power price currency, will be added during mining) " -Default $Config.FixedCostPerDay | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.FixedCostPerDay = Read-HostDouble -Prompt "Необязательно: фиксированные затраты в день (в валюте тарифа) " -Default $Config.FixedCostPerDay | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "usepowerprice" {
-                            $Config.UsePowerPrice = Read-HostBool -Prompt "Include cost of electricity and/or fixed cost into profit calculations" -Default $Config.UsePowerPrice | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.UsePowerPrice = Read-HostBool -Prompt "Учитывать стоимость электричества и/или фикс. затраты в расчёте прибыли" -Default $Config.UsePowerPrice | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "checkprofitability" {
-                            $Config.CheckProfitability = Read-HostBool -Prompt "Check for profitability and stop mining, if no longer profitable." -Default $Config.CheckProfitability | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.CheckProfitability = Read-HostBool -Prompt "Проверять прибыльность и останавливать майнинг при убытке." -Default $Config.CheckProfitability | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "profitabilitylevel" {
-                            $Config.ProfitabilityLevel = Read-HostDouble -Prompt "Enter profitability level in BTC in case CheckProfitability is set to 1 (e.g. -0.00002) " -Default $Config.ProfitabilityLevel | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ProfitabilityLevel = Read-HostDouble -Prompt "Уровень прибыльности в BTC при CheckProfitability=1 (напр. -0.00002) " -Default $Config.ProfitabilityLevel | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
 
                         "quickstart" {
-                            $Config.Quickstart = Read-HostBool -Prompt "Read all pool data from cache, instead of live upon start of RainbowMiner (useful with many coins in setup)" -Default $Config.Quickstart | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Quickstart = Read-HostBool -Prompt "Читать данные пулов из кэша при запуске (полезно при многих монетах)" -Default $Config.Quickstart | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "startpaused" {
-                            $Config.StartPaused = Read-HostBool -Prompt "Start RainbowMiner in pause mode (you will have to press P to start mining)" -Default $Config.StartPaused | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.StartPaused = Read-HostBool -Prompt "Запускать RainbowMiner на паузе (нажмите P для старта майнинга)" -Default $Config.StartPaused | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableupdateduringpause" {
-                            $Config.EnableUpdateDuringPause = Read-HostBool -Prompt "Allow automatic updates when RainbowMiner is paused" -Default $Config.EnableUpdateDuringPause | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableUpdateDuringPause = Read-HostBool -Prompt "Разрешить автообновление на паузе" -Default $Config.EnableUpdateDuringPause | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableupdatewhenscheduled" {
-                            $Config.EnableUpdateWhenScheduled = Read-HostBool -Prompt "Do scheduled automatic updates, only (if EnableUpdate is set to 1, in scheduler.config.txt)" -Default $Config.EnableUpdateWhenScheduled | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableUpdateWhenScheduled = Read-HostBool -Prompt "Автообновление только по расписанию (если EnableUpdate=1 в scheduler.config.txt)" -Default $Config.EnableUpdateWhenScheduled | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablepauseonactivity" {
-                            $Config.EnablePauseOnActivity = Read-HostBool -Prompt "Send RainbowMiner into pause mode, if user input is detected" -Default $Config.EnablePauseOnActivity | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnablePauseOnActivity = Read-HostBool -Prompt "Ставить на паузу при активности пользователя" -Default $Config.EnablePauseOnActivity | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "resumeoninactivityseconds" {
-                            $Config.ResumeOnInactivitySeconds = Read-HostInt -Prompt "Enter seconds of no user input, until RainbowMiner leaves pause mode (0 = never)" -Default $Config.ResumeOnInactivitySeconds -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.ResumeOnInactivitySeconds = Read-HostInt -Prompt "Секунд без ввода до выхода из паузы (0=никогда)" -Default $Config.ResumeOnInactivitySeconds -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablepauseonbattery" {
-                            $Config.EnablePauseOnBattery = Read-HostBool -Prompt "Send RainbowMiner into pause mode, if notebook runs on battery" -Default $Config.EnablePauseOnBattery | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnablePauseOnBattery = Read-HostBool -Prompt "Ставить на паузу при работе от батареи" -Default $Config.EnablePauseOnBattery | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "loglevel" {
-                            $Config.LogLevel = Read-HostString -Prompt "Enter logging level" -Default $Config.LogLevel -Valid @("Debug","Info","Warn","Error","Silent") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.LogLevel = Read-HostString -Prompt "Уровень логирования" -Default $Config.LogLevel -Valid @("Debug","Info","Warn","Error","Silent") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "maxlogfiledays" {
-                            $Config.MaxLogfileDays = Read-HostInt -Prompt "Max. days to keep logfiles in Logs folder" -Default $Config.MaxLogfileDays -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxLogfileDays = Read-HostInt -Prompt "Макс. дней хранения логов в папке Logs" -Default $Config.MaxLogfileDays -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "maxdownloadfiledays" {
-                            $Config.MaxDownloadfileDays = Read-HostInt -Prompt "Max. days to keep downloaded files in Downloads folder" -Default $Config.MaxDownloadfileDays -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxDownloadfileDays = Read-HostInt -Prompt "Макс. дней хранения загрузок в папке Downloads" -Default $Config.MaxDownloadfileDays -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "maxcachefiledays" {
-                            $Config.MaxCachefileDays = Read-HostInt -Prompt "Max. days to keep cache files in Cache folder" -Default $Config.MaxCachefileDays -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.MaxCachefileDays = Read-HostInt -Prompt "Макс. дней хранения кэша в папке Cache" -Default $Config.MaxCachefileDays -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableminerbackups" {
-                            $Config.EnableMinerBackups = Read-HostBool -Prompt "Keep backups of updated miners in Bin folder" -Default $Config.EnableMinerBackups | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableMinerBackups = Read-HostBool -Prompt "Сохранять резервные копии обновлённых майнеров в Bin" -Default $Config.EnableMinerBackups | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablekeepdownloads" {
-                            $Config.EnableKeepDownloads = Read-HostBool -Prompt "Keep downloaded miners in Downloads folder" -Default $Config.EnableKeepDownloads | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableKeepDownloads = Read-HostBool -Prompt "Сохранять загруженные майнеры в Downloads" -Default $Config.EnableKeepDownloads | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enablerestartcomputer" {
-                            $Config.EnableRestartComputer = Read-HostBool -Prompt "Enable automatic computer restart, in case one of the restart conditions is met" -Default $Config.EnableRestartComputer | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableRestartComputer = Read-HostBool -Prompt "Автоматически перезагружать компьютер при выполнении условий" -Default $Config.EnableRestartComputer | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "restartcomputerhours" {
-                            $Config.RestartComputerHours = Read-HostDouble -Prompt "Restart computer after specific script runtime in hours (if automatic computer restart is enabled)" -Default $Config.RestartComputerHours -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.RestartComputerHours = Read-HostDouble -Prompt "Перезагрузка после указанного времени работы в часах" -Default $Config.RestartComputerHours -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "restartrbmtimespan" {
-                            $Config.RestartRBMTimespan = Read-HostString -Prompt "Restart RainbowMiner after a timespan (units allowed: m=minutes, h=hours, d=days, w=weeks, default is s=seconds, $(if ($Config.RestartRBMMemory) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.RestartRBMTimespan -Characters "0-9.,mhdw" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.RestartRBMTimespan = Read-HostString -Prompt "Перезапуск RainbowMiner через интервал (m=мин, h=ч, d=д, w=нед, по умолчанию s=сек, $(if ($Config.RestartRBMMemory) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.RestartRBMTimespan -Characters "0-9.,mhdw" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "restartrbmmemory" {
-                            $Config.RestartRBMMemory = Read-HostString -Prompt "Restart RainbowMiner after memory usage exceeds this value (units allowed e.g. 1.2GB = 1.2 Gigabytes, ($(if ($Config.RestartRBMMemory) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.RestartRBMMemory -Characters "0-9.,kMGHTPEZY" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.RestartRBMMemory = Read-HostString -Prompt "Перезапуск RainbowMiner при превышении памяти (напр. 1.2GB, ($(if ($Config.RestartRBMMemory) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.RestartRBMMemory -Characters "0-9.,kMGHTPEZY" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enabledebugmode" {
-                            $Config.EnableDebugMode = Read-HostBool -Prompt "Enable debug mode (only do that, when told)" -Default $Config.EnableDebugMode | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableDebugMode = Read-HostBool -Prompt "Режим отладки (только по указанию)" -Default $Config.EnableDebugMode | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "enableverboseasyncloader" {
-                            $Config.EnableVerboseAsyncloader = Read-HostBool -Prompt "Enable verbose logs for Asyncloader (only do that, when told)" -Default $Config.EnableVerboseAsyncloader | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.EnableVerboseAsyncloader = Read-HostBool -Prompt "Подробные логи Asyncloader (только по указанию)" -Default $Config.EnableVerboseAsyncloader | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "covalentapikey" {
-                            $Config.CovalentAPIKey = Read-HostString -Prompt "Enter Covalent API key, if needed ($(if ($Config.CovalentAPIKey) {"enter 'clear'"} else {"leave empty"}) to disable)" -Default $Config.CovalentAPIKey -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.CovalentAPIKey = Read-HostString -Prompt "Ключ Covalent API, если нужен ($(if ($Config.CovalentAPIKey) {"введите 'clear'"} else {"оставьте пустым"}) для отключения)" -Default $Config.CovalentAPIKey -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "donate" {
-                            $Config.Donate = [int]($(Read-HostDouble -Prompt "Enter the developer donation fee in %" -Default ([Math]::Round($Config.Donate/0.1440)/100) -Mandatory -Min 0.69 -Max 100)*14.40) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.Donate = [int]($(Read-HostDouble -Prompt "Комиссия разработчику в %" -Default ([Math]::Round($Config.Donate/0.1440)/100) -Mandatory -Min 0.69 -Max 100)*14.40) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "ssl" {
-                            $Config.SSL = Read-HostInt -Prompt "Configure SSL usage: 0=prefer non-SSL over SSL, 1=prefel SSL over non-SSL, 2=use SSL pools only" -Default $Config.SSL -Min 0 -Max 2 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $Config.SSL = Read-HostInt -Prompt "Настройка SSL: 0=предпочитать non-SSL, 1=предпочитать SSL, 2=только SSL-пулы" -Default $Config.SSL -Min 0 -Max 2 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         }
                         "save" {
                             Write-Host " "
                             if (-not $DownloadServerNow) {
-                                $ConfigSave = Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $ConfigSave = Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if (-not $ConfigSave) {throw "cancel"}
                             }
 
@@ -2146,19 +2155,19 @@ function Start-Setup {
                             $PoolsActual  | ConvertTo-Json -Depth 10 | Out-File $ConfigFiles["Pools"].Path -Encoding utf8
 
                             if ($IsInitialSetup) {
-                                [void]$SetupMessage.Add("Well done! You made it through the setup wizard - an initial configuration has been created ")
+                                [void]$SetupMessage.Add("Отлично! Мастер настройки завершён — создана начальная конфигурация ")
                                 if (-not $SetupOnly) {
-                                    [void]$SetupMessage.Add("If you want to start mining, please select to exit the configuration at the following prompt. After this, in the next few minutes, RainbowMiner will download all miner programs. Please be patient and let it run. There will be some popup windows, from time to time. If you happen to click into one of those black popup windows, they will hang: press return in this window to resume operation")
+                                    [void]$SetupMessage.Add("Чтобы начать майнинг, выйдите из настройки в следующем запросе. RainbowMiner загрузит все майнеры — подождите. Периодически появятся окна; если кликнете в чёрное окно и оно зависнет — нажмите Enter в этом окне")
                                 }
                             } else {
-                                [void]$SetupMessage.Add("Changes written to configuration. ")
+                                [void]$SetupMessage.Add("Изменения сохранены в конфигурации. ")
                             }
 
                             $IsInitialSetup = $false
                             $GlobalSetupDone = $true
                         }
                         default {
-                            Write-Log -Level Error "Unknown setup command `"$($GlobalSetupSteps[$GlobalSetupStep])`". You should never reach here. Please open an issue on github.com"
+                            Write-Log -Level Error "Неизвестная команда настройки `"$($GlobalSetupSteps[$GlobalSetupStep])`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                         }
                     }
                     if ($GlobalSetupStepStore) {[void]$GlobalSetupStepBack.Add($GlobalSetupStep)}
@@ -2170,7 +2179,7 @@ function Start-Setup {
                     }
                     elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                         Write-Host " "
-                        Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                        Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                         Write-Host " "
                         $GlobalSetupDone = $true
                         $ReReadConfig = -not $SetupOnly -or -not $IsInitialSetup
@@ -2184,7 +2193,7 @@ function Start-Setup {
                                         }
                         $GlobalSetupStep = $GlobalSetupSteps.IndexOf($NextSetupStep)
                         if ($GlobalSetupStep -lt 0) {
-                            Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                            Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                             $GlobalSetupStep = $GlobalSetupStepBack[$GlobalSetupStepBack.Count-1];$GlobalSetupStepBack.RemoveAt($GlobalSetupStepBack.Count-1)
                         }
                     }
@@ -2196,7 +2205,7 @@ function Start-Setup {
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Miner Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка майнеров ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -2219,15 +2228,15 @@ function Start-Setup {
                         $MinerSetupStepStore = $true
                         Switch ($MinerSetupSteps[$MinerSetupStep]) {
                             "minername" {                                                    
-                                $Miner_Name = Read-HostString -Prompt "Which miner do you want to configure? (leave empty to end miner config)" -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $Miner_Name = Read-HostString -Prompt "Какой майнер настроить? (оставьте пустым для выхода)" -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if ($Miner_Name -eq '') {throw "cancel"}
                             }
                             "devices" {
                                 if ($Config.MiningMode -eq "Legacy") {
-                                    $EditDeviceName = Read-HostString -Prompt ".. running on which devices (amd/intel/nvidia/cpu)? (enter `"*`" for all or leave empty to end miner config)" -Characters "A-Z\*" -Valid $AvailDeviceName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditDeviceName = Read-HostString -Prompt ".. на каких устройствах (amd/intel/nvidia/cpu)? (введите `"*`" для всех или оставьте пустым для выхода)" -Characters "A-Z\*" -Valid $AvailDeviceName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     if ($EditDeviceName -eq '') {throw "cancel"}
                                 } else {
-                                    [String[]]$EditDeviceName_Array = Read-HostArray -Prompt ".. running on which device(s)? (enter `"*`" for all or leave empty to end miner config)" -Characters "A-Z0-9#\*" -Valid $AvailDeviceName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    [String[]]$EditDeviceName_Array = Read-HostArray -Prompt ".. на каких устройствах? (введите `"*`" для всех или оставьте пустым для выхода)" -Characters "A-Z0-9#\*" -Valid $AvailDeviceName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     ForEach ($EditDevice0 in @("amd","intel","nvidia","cpu")) {
                                         if ($EditDeviceName_Array -icontains $EditDevice0) {
                                             $EditDeviceName_Array = @($SetupDevices | Where-Object {$_.Vendor -eq $EditDevice0 -and $_.Type -eq "gpu" -or $_.Type -eq $EditDevice0} | Select-Object -ExpandProperty Model -Unique | Sort-Object)
@@ -2239,18 +2248,18 @@ function Start-Setup {
                                 }
                             }
                             "algorithm" {
-                                $EditAlgorithm = Read-HostString -Prompt ".. calculating which main algorithm? (enter `"*`" for all or leave empty to end miner config)" -Characters "A-Z0-9\*" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditAlgorithm = Read-HostString -Prompt ".. основной алгоритм? (введите `"*`" для всех или оставьте пустым для выхода)" -Characters "A-Z0-9\*" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if ($EditAlgorithm -eq '') {throw "cancel"}
                                 elseif ($EditAlgorithm -ne "*") {$EditAlgorithm = Get-Algorithm $EditAlgorithm}
                             }
                             "secondaryalgorithm" {
-                                $EditSecondaryAlgorithm = Read-HostString -Prompt ".. calculating which secondary algorithm?" -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditSecondaryAlgorithm = Read-HostString -Prompt ".. вторичный алгоритм?" -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $EditSecondaryAlgorithm = Get-Algorithm $EditSecondaryAlgorithm
                             }
                             "configure" {
                                 $EditMinerName = "${Miner_Name}$(if ($EditDeviceName -ne '*'){"-$EditDeviceName"})"                
                                 Write-Host " "
-                                Write-Host "Configuration for $EditMinerName, $(if ($EditAlgorithm -eq '*'){"all algorithms"}else{$EditAlgorithm})$(if($EditSecondaryAlgorithm -ne ''){"+"+$EditSecondaryAlgorithm})" -BackgroundColor Yellow -ForegroundColor Black
+                                Write-Host "Конфигурация для $EditMinerName, $(if ($EditAlgorithm -eq '*'){"все алгоритмы"}else{$EditAlgorithm})$(if($EditSecondaryAlgorithm -ne ''){"+"+$EditSecondaryAlgorithm})" -BackgroundColor Yellow -ForegroundColor Black
                                 Write-Host " "
 
                                 $EditMinerConfig = [PSCustomObject]@{
@@ -2281,44 +2290,44 @@ function Start-Setup {
                                 $MinerSetupStepStore = $false
                             }
                             "params" {
-                                $EditMinerConfig.Params = Read-HostString -Prompt "Additional command line parameters" -Default $EditMinerConfig.Params -Characters " -~" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.Params = Read-HostString -Prompt "Дополнительные параметры командной строки" -Default $EditMinerConfig.Params -Characters " -~" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             }
                             "ocprofile" {
                                 $MinerSetupStepStore = $false
                                 if (Get-Yes $Config.EnableOCProfiles) {
-                                    $EditMinerConfig.OCprofile = Read-HostString -Prompt "Custom overclocking profile ($(if ($EditMinerConfig.OCprofile) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $EditMinerConfig.OCprofile -Valid @($OCProfilesActual.PSObject.Properties.Name) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.OCprofile = Read-HostString -Prompt "Профиль разгона ($(if ($EditMinerConfig.OCprofile) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $EditMinerConfig.OCprofile -Valid @($OCProfilesActual.PSObject.Properties.Name) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $MinerSetupStepStore = $true
                                 }
                             }
                             "msiaprofile" {
                                 $MinerSetupStepStore = $false
                                 if (-not (Get-Yes $Config.EnableOCProfiles)) {
-                                    $EditMinerConfig.MSIAprofile = Read-HostString -Prompt "MSI Afterburner Profile" -Default $EditMinerConfig.MSIAprofile -Characters "012345" -Length 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.MSIAprofile = Read-HostString -Prompt "Профиль MSI Afterburner" -Default $EditMinerConfig.MSIAprofile -Characters "012345" -Length 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     if ($EditMinerConfig.MSIAprofile -eq "0") {$EditMinerConfig.MSIAprofile = ""}
                                     $MinerSetupStepStore = $true
                                 }
                             }
                             "difficulty" {
-                                $EditMinerConfig.Difficulty = Read-HostDouble -Prompt "Set static difficulty ($(if ($EditMinerConfig.Difficulty) {"enter 'clear'"} else {"leave empty"}) or set to 0 for automatic)" -Default $EditMinerConfig.Difficulty | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.Difficulty = Read-HostDouble -Prompt "Статическая сложность ($(if ($EditMinerConfig.Difficulty) {"введите 'clear'"} else {"оставьте пустым"}) или 0 для автоматического определения)" -Default $EditMinerConfig.Difficulty | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $EditMinerConfig.Difficulty = $EditMinerConfig.Difficulty -replace ",","." -replace "[^\d\.]+"
                             }
                             "extendinterval" {
-                                $EditMinerConfig.ExtendInterval = Read-HostInt -Prompt "Extend interval for X times" -Default ([int]$EditMinerConfig.ExtendInterval) -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.ExtendInterval = Read-HostInt -Prompt "Увеличить интервал в X раз" -Default ([int]$EditMinerConfig.ExtendInterval) -Min 0 -Max 10 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             }
                             "faulttolerance" {
-                                $EditMinerConfig.FaultTolerance = Read-HostDouble -Prompt "Use fault tolerance in %" -Default ([double]$EditMinerConfig.FaultTolerance) -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.FaultTolerance = Read-HostDouble -Prompt "Допуск сбоев в %" -Default ([double]$EditMinerConfig.FaultTolerance) -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             }
                             "penalty" {
-                                $EditMinerConfig.Penalty = Read-HostDouble -Prompt "Use a penalty in % (enter -1 to not change penalty)" -Default $(if ($EditMinerConfig.Penalty -eq ''){-1}else{$EditMinerConfig.Penalty}) -Min -1 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.Penalty = Read-HostDouble -Prompt "Штраф в % (введите -1 — не менять)" -Default $(if ($EditMinerConfig.Penalty -eq ''){-1}else{$EditMinerConfig.Penalty}) -Min -1 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 if ($EditMinerConfig.Penalty -lt 0) {$EditMinerConfig.Penalty=""}
                             }
                             "hashadjust" {
-                                $EditMinerConfig.HashAdjust = Read-HostString -Prompt "Adjust primary hashrate by % ($(if ($EditMinerConfig.HashAdjust) {"enter 'clear'"} else {"leave empty"}) for no adjust)" -Default $EditMinerConfig.HashAdjust | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.HashAdjust = Read-HostString -Prompt "Корректировка основного хешрейта в % ($(if ($EditMinerConfig.HashAdjust) {"введите 'clear'"} else {"оставьте пустым"}) без корректировки)" -Default $EditMinerConfig.HashAdjust | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $EditMinerConfig.HashAdjust = $EditMinerConfig.HashAdjust -replace ",","." -replace "[^\d\.\-]+"
                             }
                             "hash2adjust" {
                                 if ($EditSecondaryAlgorithm) {
-                                    $EditMinerConfig.Hash2Adjust = Read-HostString -Prompt "Adjust secondary hashrate by % ($(if ($EditMinerConfig.Hash2Adjust) {"enter 'clear'"} else {"leave empty"}) for no adjust)" -Default $EditMinerConfig.Hash2Adjust | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.Hash2Adjust = Read-HostString -Prompt "Корректировка вторичного хешрейта в % ($(if ($EditMinerConfig.Hash2Adjust) {"введите 'clear'"} else {"оставьте пустым"}) без корректировки)" -Default $EditMinerConfig.Hash2Adjust | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $EditMinerConfig.Hash2Adjust = $EditMinerConfig.Hash2Adjust -replace ",","." -replace "[^\d\.\-]+"
                                 } else {
                                     $MinerSetupStepStore = $false
@@ -2327,7 +2336,7 @@ function Start-Setup {
                             "disable" {
                                 $MinerSetupStepStore = $false
                                 if ($EditAlgorithm -ne '*') {
-                                    $EditMinerConfig.Disable = Read-HostBool -Prompt "Disable $EditAlgorithm$(if ($EditSecondaryAlgorithm) {"-$EditSecondaryAlgorithm"}) on $EditMinerName" -Default $EditMinerConfig.Disable | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.Disable = Read-HostBool -Prompt "Отключить $EditAlgorithm$(if ($EditSecondaryAlgorithm) {"-$EditSecondaryAlgorithm"}) on $EditMinerName" -Default $EditMinerConfig.Disable | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $MinerSetupStepStore = $true
                                 }
                                 $EditMinerConfig.Disable = if (Get-Yes $EditMinerConfig.Disable) {"1"} else {"0"}
@@ -2336,9 +2345,9 @@ function Start-Setup {
                                 $MinerSetupStepStore = $false
                                 if ($EditAlgorithm -ne '*' -and $Miner_Name -in @("CpuminerWyvern")) {
                                     Write-Host " "
-                                    Write-Host "*** Attention: enabling this feature will cause $EditMinerName to run a tuning operation for 1-4 hours, depending on your CPU ***" -ForegroundColor Yellow
+                                    Write-Host "*** Внимание: включение запустит настройку $EditMinerName на 1–4 часа в зависимости от CPU ***" -ForegroundColor Yellow
                                     Write-Host " "
-                                    $EditMinerConfig.Tuning = Read-HostBool -Prompt "Enable tuning for $EditAlgorithm$(if ($EditSecondaryAlgorithm) {"-$EditSecondaryAlgorithm"}) on $EditMinerName (if applicable)" -Default $EditMinerConfig.Tuning | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.Tuning = Read-HostBool -Prompt "Включить tuning для $EditAlgorithm$(if ($EditSecondaryAlgorithm) {"-$EditSecondaryAlgorithm"}) на $EditMinerName (если применимо)" -Default $EditMinerConfig.Tuning | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $MinerSetupStepStore = $true
                                 }
                                 $EditMinerConfig.Tuning = if (Get-Yes $EditMinerConfig.Tuning) {"1"} else {"0"}
@@ -2353,7 +2362,7 @@ function Start-Setup {
                                         "Teamred" {"0.01, 0.02, ... 1.00"}
                                     }
                                     if ($Valid_Values) {
-                                        $EditMinerConfig.Intensity = Read-HostArray -Prompt "Enter intensities to benchmark, as comma list (${Valid_Values}, $(if ($EditMinerConfig.Intensity) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $EditMinerConfig.Intensity -Characters "0-9\._" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $EditMinerConfig.Intensity = Read-HostArray -Prompt "Интенсивности для бенчмарка через запятую (${Valid_Values}, $(if ($EditMinerConfig.Intensity) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $EditMinerConfig.Intensity -Characters "0-9\._" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $EditMinerConfig.Intensity = "$($EditMinerConfig.Intensity -join ",")"
                                         $MinerSetupStepStore = $true
                                     }
@@ -2361,26 +2370,26 @@ function Start-Setup {
                             }
                             "affinity" {
                                 if ($EditDeviceName -match "^CPU") {
-                                    $EditMinerConfig.Affinity = Read-HostString -Prompt "Enter individual miner CPU affinity ($(if ($EditMinerConfig.Difficulty) {"enter clear"} else {"leave empty"}) to use global default)" -Default $EditMinerConfig.Affinity -Characters "A-F0-9x"  | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.Affinity = Read-HostString -Prompt "Привязка CPU для майнера ($(if ($EditMinerConfig.Difficulty) {"введите clear"} else {"оставьте пустым"}) — глобальное значение)" -Default $EditMinerConfig.Affinity -Characters "A-F0-9x"  | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 } else {
                                     $MinerSetupStepStore = $false
                                 }
                             }
                             "threads" {
                                 if ($EditDeviceName -match "^CPU") {
-                                    $EditMinerConfig.Threads = Read-HostInt -Prompt "Enter individual miner CPU threads (or 0 for global default)" -Default ([int]$EditMinerConfig.Threads) -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $EditMinerConfig.Threads = Read-HostInt -Prompt "Потоки CPU для майнера (или 0 — глобально)" -Default ([int]$EditMinerConfig.Threads) -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $EditMinerConfig.Threads = "$(if ($EditMinerConfig.Threads -gt 0) {$EditMinerConfig.Threads})"
                                 } else {
                                     $MinerSetupStepStore = $false
                                 }
                             }
                             "sharecheck" {
-                                $EditMinerConfig.ShareCheck = Read-HostString "If set, the miner will restart, if the last found share is older than that (units allowed, e.h. 1h=one hour, default unit is s=seconds)" -Default $EditMinerConfig.ShareCheck -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                $EditMinerConfig.ShareCheck = Read-HostString "При превышении времени с последней доли майнер перезапустится (единицы: 1h=час, по умолчанию s=секунды)" -Default $EditMinerConfig.ShareCheck -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 $EditMinerConfig.ShareCheck = $EditMinerConfig.ShareCheck -replace "([A-Z])[A-Z]+","`$1"
                             }
                             "save" {
                                 Write-Host " "
-                                if (-not (Read-HostBool "Really write entered values to $($ConfigFiles["Miners"].Path)?" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                if (-not (Read-HostBool "Действительно записать значения в $($ConfigFiles["Miners"].Path)?" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                 $MinersActual | Add-Member $EditMinerName -Force (@($MinersActual.$EditMinerName | Where-Object {$_.MainAlgorithm -ne $EditAlgorithm -or $_.SecondaryAlgorithm -ne $EditSecondaryAlgorithm} | Select-Object)+@($EditMinerConfig))
 
                                 $MinersActualSave = [PSCustomObject]@{}
@@ -2388,7 +2397,7 @@ function Start-Setup {
                                 Set-ContentJson -PathToFile $ConfigFiles["Miners"].Path -Data $MinersActualSave > $null
 
                                 Write-Host " "
-                                Write-Host "Changes written to Miner configuration. " -ForegroundColor Cyan
+                                Write-Host "Изменения сохранены в конфигурации майнеров. " -ForegroundColor Cyan
                                                     
                                 $MinerSetupStepsDone = $true                                                  
                             }
@@ -2402,7 +2411,7 @@ function Start-Setup {
                         }
                         elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                             Write-Host " "
-                            Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                            Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                             Write-Host " "
                             $MinerSetupStepsDone = $true                                               
                         }
@@ -2415,21 +2424,21 @@ function Start-Setup {
                                             }
                             $MinerSetupStep = $MinerSetupSteps.IndexOf($NextSetupStep)
                             if ($MinerSetupStep -lt 0) {
-                                Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                 $MinerSetupStep = $MinerSetupStepBack[$MinerSetupStepBack.Count-1];$MinerSetupStepBack.RemoveAt($MinerSetupStepBack.Count-1)
                             }
                         }
                     }
                 } until ($MinerSetupStepsDone)                               
                         
-            } until (-not (Read-HostBool "Edit another miner?"))
+            } until (-not (Read-HostBool "Настроить ещё один майнер?"))
         }
         elseif ($SetupType -eq "P") {
 
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Pool Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка пулов ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -2440,7 +2449,7 @@ function Start-Setup {
                 try {
                     $PoolsActual = Get-Content $ConfigFiles["Pools"].Path | ConvertFrom-Json
                     $CoinsActual = Get-Content $ConfigFiles["Coins"].Path | ConvertFrom-Json
-                    $Pool_Name = Read-HostString -Prompt "Which pool do you want to configure? (leave empty to end pool config)" -Characters "A-Z0-9" -Valid $Session.AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                    $Pool_Name = Read-HostString -Prompt "Какой пул настроить? (оставьте пустым для выхода)" -Characters "A-Z0-9" -Valid $Session.AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                     if ($Pool_Name -eq '') {throw}
 
                     if (-not $PoolsActual.$Pool_Name) {
@@ -2500,13 +2509,13 @@ function Start-Setup {
                                 Switch ($PoolSetupSteps[$PoolSetupStep]) {
                                     "basictitle" {
                                         Write-Host " "
-                                        Write-Host "*** Edit pool's basic settings ***" -ForegroundColor Green
+                                        Write-Host "*** Основные параметры пула ***" -ForegroundColor Green
                                         Write-Host " "
                                         $PoolSetupStepStore = $false
                                     }
                                     "algorithmtitle" {
                                         Write-Host " "
-                                        Write-Host "*** Edit pool's algorithms, coins and miners ***" -ForegroundColor Green
+                                        Write-Host "*** Алгоритмы, монеты и майнеры пула ***" -ForegroundColor Green
                                         Write-Host " "
                                         $PoolSetupStepStore = $false
                                     }
@@ -2515,10 +2524,10 @@ function Start-Setup {
                                         if ($PoolConfig.AECurrency.Trim() -eq '') {$PoolConfig.AECurrency = $PoolsSetup.$Pool_Name.Fields.AECurrency}
                                     }
                                     "algorithm" {
-                                        $PoolConfig.Algorithm = Read-HostArray -Prompt "Enter algorithms you want to mine ($(if ($PoolConfig.Algorithm) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $PoolConfig.Algorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.Algorithm = Read-HostArray -Prompt "Алгоритмы для майнинга ($(if ($PoolConfig.Algorithm) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $PoolConfig.Algorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "allowzero" {                                                    
-                                        $PoolConfig.AllowZero = Read-HostBool -Prompt "Allow mining an alogorithm, even if the pool hashrate equals 0 (not recommended, except for solo or coin mining)" -Default $PoolConfig.AllowZero | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.AllowZero = Read-HostBool -Prompt "Разрешить майнинг при нулевом хешрейте пула (не рекомендуется, кроме solo)" -Default $PoolConfig.AllowZero | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.AllowZero = if ($PoolConfig.AllowZero) {"1"} else {"0"}
                                     }
                                     "apiid" {
@@ -2534,26 +2543,26 @@ function Start-Setup {
                                         if ($PoolConfig.API_Secret.Trim() -eq '') {$PoolConfig.API_Secret = $PoolsSetup.$Pool_Name.Fields.API_Secret}
                                     }
                                     "balanceskeepalive" {
-                                        $PoolConfig.BalancesKeepAlive = Read-HostString -Prompt "Enter maximum time of mining inactivity until an account is purged (units allowed, e.h. 1h=one hour, default unit is s=seconds, empty=never)" -Default $PoolConfig.BalancesKeepAlive -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.BalancesKeepAlive = Read-HostString -Prompt "Макс. время неактивности до удаления аккаунта (единицы: 1h=час, пусто=никогда)" -Default $PoolConfig.BalancesKeepAlive -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.BalancesKeepAlive = $PoolConfig.BalancesKeepAlive -replace "([A-Z])[A-Z]+","`$1"
                                     }
                                     "coinname" {
                                         if ($Pool_Avail_CoinName) {
-                                            $PoolConfig.CoinName = Read-HostArray -Prompt "Enter coins by name, you want to mine ($(if ($PoolConfig.CoinName) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $PoolConfig.CoinName -Characters "`$A-Z0-9. " -Valid $Pool_Avail_CoinName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $PoolConfig.CoinName = Read-HostArray -Prompt "Монеты по имени для майнинга ($(if ($PoolConfig.CoinName) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $PoolConfig.CoinName -Characters "`$A-Z0-9. " -Valid $Pool_Avail_CoinName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         } else {
                                             $PoolSetupStepStore = $false
                                         }
                                     }
                                     "coinsymbol" {
                                         if ($Pool_Avail_CoinSymbol) {
-                                            $PoolConfig.CoinSymbol = Read-HostArray -Prompt "Enter coins by currency-symbol, you want to mine ($(if ($PoolConfig.CoinSymbol) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $PoolConfig.CoinSymbol -Characters "`$A-Z0-9" -Valid $Pool_Avail_CoinSymbol | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $PoolConfig.CoinSymbol = Read-HostArray -Prompt "Монеты по символу для майнинга ($(if ($PoolConfig.CoinSymbol) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $PoolConfig.CoinSymbol -Characters "`$A-Z0-9" -Valid $Pool_Avail_CoinSymbol | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         } else {
                                             $PoolSetupStepStore = $false
                                         }
                                     }
                                     "coinsymbolpbm" {
                                         if ($Pool_Avail_CoinSymbol) {
-                                            $PoolConfig.CoinSymbolPBM = Read-HostArray -Prompt "Enter coins by currency-symbol, to be included if Postblockmining, only " -Default $PoolConfig.CoinSymbolPBM -Characters "`$A-Z0-9" -Valid $Pool_Avail_CoinSymbol | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $PoolConfig.CoinSymbolPBM = Read-HostArray -Prompt "Монеты по символу только для Postblockmining " -Default $PoolConfig.CoinSymbolPBM -Characters "`$A-Z0-9" -Valid $Pool_Avail_CoinSymbol | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         } else {
                                             $PoolSetupStepStore = $false
                                         }
@@ -2561,23 +2570,23 @@ function Start-Setup {
                                     "currency" {
                                         $PoolEditCurrencyDone = $false
                                         Write-Host " "
-                                        Write-Host "*** Define your wallets and password params for this pool ***" -ForegroundColor Green
+                                        Write-Host "*** Кошельки и пароли для этого пула ***" -ForegroundColor Green
                                         do {
                                             $Pool_Actual_Currency = @((Get-PoolPayoutCurrencies $PoolConfig).PSObject.Properties.Name | Sort-Object)
                                             Write-Host " "
                                             if ($Pool_Actual_Currency.Count -gt 0) {
-                                                Write-Host "Currently defined wallets:" -ForegroundColor Cyan
+                                                Write-Host "Текущие кошельки:" -ForegroundColor Cyan
                                                 foreach ($p in $Pool_Actual_Currency) {
                                                     $v = $PoolConfig.$p
-                                                    if ($v -eq "`$Wallet") {$v = "default (wallet $($Config.Wallet) from your config.txt)"}
-                                                    elseif ($v -eq "`$$p") {$v = "default (wallet $($CoinsActual.$p.Wallet) from your coins.config.txt)"}
+                                                    if ($v -eq "`$Wallet") {$v = "по умолчанию (кошелёк $($Config.Wallet) из config.txt)"}
+                                                    elseif ($v -eq "`$$p") {$v = "по умолчанию (кошелёк $($CoinsActual.$p.Wallet) из coins.config.txt)"}
                                                     Write-Host "$p = $v" -ForegroundColor Cyan
                                                 }
                                             } else {
-                                                Write-Host "No wallets defined!" -ForegroundColor Yellow
+                                                Write-Host "Кошельки не заданы!" -ForegroundColor Yellow
                                             }
                                             Write-Host " "
-                                            $PoolEditCurrency = Read-HostString -Prompt "Enter the currency you want to edit, add or remove (leave empty to end wallet configuration)" -Characters "A-Z0-9" -Valid $Pool_Avail_Currency | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $PoolEditCurrency = Read-HostString -Prompt "Монета для изменения/добавления/удаления (оставьте пустым для завершения)" -Characters "A-Z0-9" -Valid $Pool_Avail_Currency | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                             $PoolEditCurrency = $PoolEditCurrency.Trim()
                                             if ($PoolEditCurrency -ne "") {
                                                 do {
@@ -2586,7 +2595,7 @@ function Start-Setup {
                                                     $params = $PoolConfig."${PoolEditCurrency}-Params"
                                                     if ($v -eq "`$Wallet" -or (-not $v -and $PoolEditCurrency -eq "BTC") -or $v -eq "`$$PoolEditCurrency") {$v = "default"}
                                                     elseif ($v -eq "`$$PoolEditCurrency") {$v = "default";$t = "coins.config.txt"}
-                                                    $v = Read-HostString -Prompt "Enter your wallet address for $PoolEditCurrency (enter `"remove`" to remove this currency, `"default`" to always use current default wallet from your $(if ($PoolEditCurrency -ne "BTC") {"coins."})config.txt)" -Default $v -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if (@("cancel","exit") -icontains $_) {throw $_};$_}
+                                                    $v = Read-HostString -Prompt "Адрес кошелька $PoolEditCurrency (введите `"remove`" для удаления, `"default`" для кошелька по умолчанию из $(if ($PoolEditCurrency -ne "BTC") {"coins."})config.txt)" -Default $v -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if (@("cancel","exit") -icontains $_) {throw $_};$_}
                                                     $v = $v.Trim()
                                                     if (@("back","<") -inotcontains $v) {
                                                         if (@("del","delete","remove","clear","rem") -icontains $v) {
@@ -2595,7 +2604,7 @@ function Start-Setup {
                                                         } else {
                                                             if (@("def","default","wallet","standard") -icontains $v) {$v = "`$$(if ($PoolEditCurrency -eq "BTC") {"Wallet"} else {$PoolEditCurrency})"}
                                                             $PoolConfig | Add-Member $PoolEditCurrency $v -Force
-                                                            $params = Read-HostString -Prompt "Enter additional password parameters for $PoolEditCurrency" -Default $params -Characters $false | Foreach-Object {if (@("cancel","exit") -icontains $_) {throw $_};$_}
+                                                            $params = Read-HostString -Prompt "Дополнительные параметры пароля для $PoolEditCurrency" -Default $params -Characters $false | Foreach-Object {if (@("cancel","exit") -icontains $_) {throw $_};$_}
                                                             if (@("back","<") -inotcontains $params) {
                                                                 $PoolConfig | Add-Member "${PoolEditCurrency}-Params" "$params" -Force
                                                             } else {
@@ -2612,10 +2621,10 @@ function Start-Setup {
                                     }
                                     "datawindow" {
                                         Write-Host " "
-                                        Write-Host "*** Define the pool's datawindow ***" -ForegroundColor Green
+                                        Write-Host "*** Окно данных пула ***" -ForegroundColor Green
 
                                         Write-HostSetupDataWindowHints
-                                        $PoolConfig.DataWindow = Read-HostString -Prompt "Enter which datawindow is to be used for this pool ($(if ($PoolConfig.DataWindow) {"enter 'clear'"} else {"leave empty"}) for default)" -Default $PoolConfig.DataWindow -Characters "A-Z0-9_-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}                                        
+                                        $PoolConfig.DataWindow = Read-HostString -Prompt "Окно данных для этого пула ($(if ($PoolConfig.DataWindow) {"введите 'clear'"} else {"оставьте пустым"}) по умолчанию)" -Default $PoolConfig.DataWindow -Characters "A-Z0-9_-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}                                        
                                     }
                                     "description" {
                                         $PoolConfig.Description = Read-HostString -Prompt $PoolsSetup.$Pool_Name.SetupFields.Description -Default $PoolConfig.Description -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
@@ -2624,7 +2633,7 @@ function Start-Setup {
                                         $PoolConfig.Email = Read-HostString -Prompt $PoolsSetup.$Pool_Name.SetupFields.Email -Default $PoolConfig.Email -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "enableautocoin" {
-                                        $PoolConfig.EnableAutoCoin = Read-HostBool -Prompt "Automatically add currencies that are activated in coins.config.txt with EnableAutoPool=`"1`"" -Default $PoolConfig.EnableAutoCoin | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.EnableAutoCoin = Read-HostBool -Prompt "Автоматически добавлять монеты с EnableAutoPool=`"1`" в coins.config.txt" -Default $PoolConfig.EnableAutoCoin | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.EnableAutoCoin = if ($PoolConfig.EnableAutoCoin) {"1"} else {"0"}
                                     }
                                     "enableautocreate" {
@@ -2644,7 +2653,7 @@ function Start-Setup {
                                         $PoolConfig.EnableMining = if ($PoolConfig.EnableMining) {"1"} else {"0"}
                                     }
                                     "enablepostblockmining" {
-                                        $PoolConfig.EnablePostBlockMining = Read-HostBool -Prompt "Enable forced mining of a currency for a timespan after a block has been found (activate in coins.config.txt with PostBlockMining > 0)" -Default $PoolConfig.EnablePostBlockMining | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.EnablePostBlockMining = Read-HostBool -Prompt "Принудительный майнинг монеты после найденного блока (PostBlockMining > 0 в coins.config.txt)" -Default $PoolConfig.EnablePostBlockMining | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.EnablePostBlockMining = if ($PoolConfig.EnablePostBlockMining) {"1"} else {"0"}
                                     }
                                     "enablepriceupdates" {
@@ -2652,48 +2661,48 @@ function Start-Setup {
                                         $PoolConfig.EnablePriceUpdates = if ($PoolConfig.EnablePriceUpdates) {"1"} else {"0"}
                                     }
                                     "excludealgorithm" {
-                                        $PoolConfig.ExcludeAlgorithm = Read-HostArray -Prompt "Enter algorithms you do want to exclude " -Default $PoolConfig.ExcludeAlgorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.ExcludeAlgorithm = Read-HostArray -Prompt "Алгоритмы для исключения " -Default $PoolConfig.ExcludeAlgorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "excludecoin" {
                                         if ($Pool_Avail_CoinName) {
-                                            $PoolConfig.ExcludeCoin = Read-HostArray -Prompt "Enter coins by name, you do want to exclude " -Default $PoolConfig.ExcludeCoin -Characters "`$A-Z0-9. " -Valid $Pool_Avail_CoinName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $PoolConfig.ExcludeCoin = Read-HostArray -Prompt "Монеты по имени для исключения " -Default $PoolConfig.ExcludeCoin -Characters "`$A-Z0-9. " -Valid $Pool_Avail_CoinName | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         } else {
                                             $PoolSetupStepStore = $false
                                         }
                                     }
                                     "excludecoinsymbol" {
                                         if ($Pool_Avail_CoinSymbol) {
-                                            $PoolConfig.ExcludeCoinSymbol = Read-HostArray -Prompt "Enter coins by currency-symbol, you do want to exclude " -Default $PoolConfig.ExcludeCoinSymbol -Characters "`$A-Z0-9" -Valid $Pool_Avail_CoinSymbol | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $PoolConfig.ExcludeCoinSymbol = Read-HostArray -Prompt "Монеты по символу для исключения " -Default $PoolConfig.ExcludeCoinSymbol -Characters "`$A-Z0-9" -Valid $Pool_Avail_CoinSymbol | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         } else {
                                             $PoolSetupStepStore = $false
                                         }
                                     }
                                     "excludeminername" {
-                                        $PoolConfig.ExcludeMinerName = Read-HostArray -Prompt "Enter the miners you do want to exclude" -Default $PoolConfig.ExcludeMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.ExcludeMinerName = Read-HostArray -Prompt "Майнеры для исключения" -Default $PoolConfig.ExcludeMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "focuswallet" {
                                         $Pool_Actual_Currency = @((Get-PoolPayoutCurrencies $PoolConfig).PSObject.Properties.Name | Sort-Object)
-                                        $PoolConfig.FocusWallet = Read-HostArray -Prompt "Force mining for one or more of this pool's wallets" -Default $PoolConfig.FocusWallet -Characters "A-Z0-9" -Valid $Pool_Avail_Currency | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.FocusWallet = Read-HostArray -Prompt "Принудительный майнинг для кошельков этого пула" -Default $PoolConfig.FocusWallet -Characters "A-Z0-9" -Valid $Pool_Avail_Currency | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "maxallowedluck" {
                                         $Pool_Actual_MaxAllowedLuck = if ($PoolConfig.MaxAllowedLuck -ne "") {$PoolConfig.MaxAllowedLuck*100} else {-1}
-                                        $Pool_Actual_MaxAllowedLuck = Read-HostDouble -Prompt "Maximum pool luck in % (0=allow any luck, -1=use value in config.txt)" -Default $Pool_Actual_MaxAllowedLuck -Min -1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $Pool_Actual_MaxAllowedLuck = Read-HostDouble -Prompt "Макс. удача пула в % (0=любая, -1=из config.txt)" -Default $Pool_Actual_MaxAllowedLuck -Min -1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.MaxAllowedLuck = "$(if ($Config.MaxAllowedLuck -ne -1) {$Pool_Actual_MaxAllowedLuck / 100})"
                                     }
                                     "maxtimesincelastblock" {
-                                        $PoolConfig.MaxTimeSinceLastBlock = Read-HostString -Prompt "Enter allowed maximum time since last found block (units allowed, e.h. 1h=one hour, default unit is s=seconds, $(if ($PoolConfig.MaxTimeSinceLastBlock) {"enter 'clear'"} else {"leave empty"}) to use value in config.txt)" -Default $PoolConfig.MaxTimeSinceLastBlock -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.MaxTimeSinceLastBlock = Read-HostString -Prompt "Макс. время с момента последнего найденного блока (единицы: 1h=час, по умолчанию s=секунды, $(if ($PoolConfig.MaxTimeSinceLastBlock) {"введите 'clear'"} else {"оставьте пустым"}) — значение из config.txt)" -Default $PoolConfig.MaxTimeSinceLastBlock -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.MaxTimeSinceLastBlock = "$($PoolConfig.MaxTimeSinceLastBlock -replace "([A-Z])[A-Z]+","`$1")"
                                     }
                                     "maxtimetofind" {
-                                        $PoolConfig.MaxTimeToFind = Read-HostString -Prompt "Enter maximum average time to find a block (units allowed, e.h. 1h=one hour, default unit is s=seconds, $(if ($PoolConfig.MaxTimeToFind) {"enter 'clear'"} else {"leave empty"})" -Default $PoolConfig.MaxTimeToFind -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.MaxTimeToFind = Read-HostString -Prompt "Макс. среднее время нахождения блока (единицы: 1h=час, $(if ($PoolConfig.MaxTimeToFind) {"введите 'clear'"} else {"оставьте пустым"})" -Default $PoolConfig.MaxTimeToFind -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.MaxTimeToFind = "$($PoolConfig.MaxTimeToFind -replace "([A-Z])[A-Z]+","`$1")"
                                     }
                                     "maxmarginoferror" {
-                                        $PoolConfig.MaxMarginOfError = Read-HostDouble -Prompt "Enter the maximum allowed fluctuation of pool prices in percent" -Default $PoolConfig.MaxMarginOfError -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.MaxMarginOfError = Read-HostDouble -Prompt "Макс. допустимое колебание цен пула в процентах" -Default $PoolConfig.MaxMarginOfError -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.MaxMarginOfError = "$($PoolConfig.MaxMarginOfError)"
                                     }
                                     "minername" {
-                                        $PoolConfig.MinerName = Read-HostArray -Prompt "Enter the miners you want to use ($(if ($PoolConfig.MinerName) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $PoolConfig.MinerName -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.MinerName = Read-HostArray -Prompt "Майнеры для использования ($(if ($PoolConfig.MinerName) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $PoolConfig.MinerName -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "organizationid" {
                                         $PoolConfig.OrganizationID = Read-HostString -Prompt $PoolsSetup.$Pool_Name.SetupFields.OrganizationID -Default ($PoolConfig.OrganizationID -replace "^\`$.+") -Characters "A-Z0-9-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_} 
@@ -2706,7 +2715,7 @@ function Start-Setup {
                                         $PoolConfig.Password = Read-HostString -Prompt $PoolsSetup.$Pool_Name.SetupFields.Password -Default $PoolConfig.Password -Characters $false | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "penalty" {
-                                        $PoolConfig.Penalty = Read-HostDouble -Prompt "Enter penalty in percent. This value will decrease all reported values." -Default $PoolConfig.Penalty -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.Penalty = Read-HostDouble -Prompt "Штраф в процентах. Уменьшает все отображаемые значения." -Default $PoolConfig.Penalty -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.Penalty = "$($PoolConfig.Penalty)"
                                     }
                                     "platform" {
@@ -2727,30 +2736,30 @@ function Start-Setup {
                                     }
                                     "region" {
                                         $Regions = Get-Regions -AsHash
-                                        $PoolConfig.Region = Read-HostString -Prompt "Enter the stratum server's home region ($(if ($PoolConfig.Region) {"enter 'clear'"} else {"leave empty"}) to use value in config.txt)" -Default $PoolConfig.Region -Characters "A-Z" -Valid ($Regions.Keys + $Regions.Values | Foreach-Object {$_.ToLower()} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.Region = Read-HostString -Prompt "Домашний регион stratum-сервера ($(if ($PoolConfig.Region) {"введите 'clear'"} else {"оставьте пустым"}) — значение из config.txt)" -Default $PoolConfig.Region -Characters "A-Z" -Valid ($Regions.Keys + $Regions.Values | Foreach-Object {$_.ToLower()} | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "ssl" {
                                         $Pool_Actual_SSL = if ($PoolConfig.SSL -ne "") {$PoolConfig.SSL} else {-1}
-                                        $Pool_Actual_SSL = Read-HostInt -Prompt "Enable use SSL stratum connection, if available (-1=use value in config.txt)" -Default $Pool_Actual_SSL -Min -1 -Max 2 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $Pool_Actual_SSL = Read-HostInt -Prompt "Использовать SSL stratum при наличии (-1=из config.txt)" -Default $Pool_Actual_SSL -Min -1 -Max 2 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.SSL = "$(if ($Pool_Actual_SSL -ne -1) {$Pool_Actual_SSL})"
                                     }
                                     "stataverage" {
                                         Write-Host " "
-                                        Write-Host "*** Define the pool's moving average live price trendline" -ForegroundColor Green
+                                        Write-Host "*** Скользящая средняя линия текущей цены пула ***" -ForegroundColor Green
 
                                         Write-HostSetupStatAverageHints
-                                        $PoolConfig.StatAverage = Read-HostString -Prompt "Enter which moving average is to be used ($(if ($PoolConfig.StatAverage) {"enter 'clear'"} else {"leave empty"}) for default)" -Default $PoolConfig.StatAverage -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.StatAverage = Read-HostString -Prompt "Какое скользящее среднее использовать ($(if ($PoolConfig.StatAverage) {"введите 'clear'"} else {"оставьте пустым"}) по умолчанию)" -Default $PoolConfig.StatAverage -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "stataveragestable" {
                                         Write-Host " "
-                                        Write-Host "*** Define the pool's moving average stable price trendline" -ForegroundColor Green
+                                        Write-Host "*** Скользящая средняя линия стабильной цены пула ***" -ForegroundColor Green
 
                                         Write-HostSetupStatAverageHints
-                                        $PoolConfig.StatAverageStable = Read-HostString -Prompt "Enter which moving average is to be used ($(if ($PoolConfig.StatAverageStable) {"enter 'clear'"} else {"leave empty"}) for default)" -Default $PoolConfig.StatAverageStable -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.StatAverageStable = Read-HostString -Prompt "Какое скользящее среднее использовать ($(if ($PoolConfig.StatAverageStable) {"введите 'clear'"} else {"оставьте пустым"}) по умолчанию)" -Default $PoolConfig.StatAverageStable -Valid @("Live","Minute_5","Minute_10","Hour","Day","ThreeDay","Week") -Characters "A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "switchinghysteresis" {
                                         if (-not "$($PoolConfig.SwitchingHysteresis)") {$PoolConfig.SwitchingHysteresis = -1}
-                                        $PoolConfig.SwitchingHysteresis = Read-HostDouble -Prompt "Prevention of pool-to-pool hopping: the higher, the less switching (in %, 0 to disable, -1 to use global PoolSwitchingHysteresis)" -Default $PoolConfig.SwitchingHysteresis -Min -1 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PoolConfig.SwitchingHysteresis = Read-HostDouble -Prompt "Защита от hopping между пулами (в %, 0=отключить, -1=глобальное PoolSwitchingHysteresis)" -Default $PoolConfig.SwitchingHysteresis -Min -1 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $PoolConfig.SwitchingHysteresis = "$(if ($PoolConfig.SwitchingHysteresis -ge 0) {$PoolConfig.SwitchingHysteresis})"
                                     }
                                     "title" {
@@ -2765,12 +2774,12 @@ function Start-Setup {
                                         if ($PoolConfig.UserName.Trim() -eq '') {$PoolConfig.UserName = $PoolsSetup.$Pool_Name.Fields.UserName}
                                     }
                                     "worker" {
-                                        $PoolConfig.Worker = Read-HostString -Prompt "Enter the worker name ($(if ($PoolConfig.Worker) {"enter 'clear'"} else {"leave empty"}) to use config.txt default)" -Default ($PoolConfig.Worker -replace "^\`$.+") -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_} 
+                                        $PoolConfig.Worker = Read-HostString -Prompt "Имя воркера ($(if ($PoolConfig.Worker) {"введите 'clear'"} else {"оставьте пустым"}) — значение по умолчанию из config.txt)" -Default ($PoolConfig.Worker -replace "^\`$.+") -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_} 
                                         if ($PoolConfig.Worker.Trim() -eq '') {$PoolConfig.Worker = "`$WorkerName"}
                                     }
                                     "save" {
                                         Write-Host " "
-                                        if (-not (Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                                         
                                         $PoolConfig | Add-Member Algorithm $($PoolConfig.Algorithm -join ",") -Force
                                         $PoolConfig | Add-Member ExcludeAlgorithm $($PoolConfig.ExcludeAlgorithm -join ",") -Force
@@ -2793,7 +2802,7 @@ function Start-Setup {
                                         Set-ContentJson -PathToFile $ConfigFiles["Pools"].Path -Data $PoolsActualSave > $null
 
                                         Write-Host " "
-                                        Write-Host "Changes written to pool configuration. " -ForegroundColor Cyan
+                                        Write-Host "Изменения сохранены в конфигурации пулов. " -ForegroundColor Cyan
                                                     
                                         $PoolSetupStepsDone = $true                                                  
                                     }
@@ -2808,7 +2817,7 @@ function Start-Setup {
                                 }
                                 elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                     Write-Host " "
-                                    Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                    Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                     Write-Host " "
                                     $PoolSetupStepsDone = $true                                               
                                 }
@@ -2821,7 +2830,7 @@ function Start-Setup {
                                                     }
                                     $PoolSetupStep = $PoolSetupSteps.IndexOf($NextSetupStep)
                                     if ($PoolSetupStep -lt 0) {
-                                        Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                        Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                         $PoolSetupStep = $PoolSetupStepBack[$PoolSetupStepBack.Count-1];$PoolSetupStepBack.RemoveAt($PoolSetupStepBack.Count-1)
                                     }
                                 }
@@ -2829,11 +2838,11 @@ function Start-Setup {
                         } until ($PoolSetupStepsDone)                                                                        
 
                     } else {
-                        Write-Host "Please try again later" -ForegroundColor Yellow
+                        Write-Host "Повторите попытку позже" -ForegroundColor Yellow
                     }
 
                     Write-Host " "
-                    if (-not (Read-HostBool "Edit another pool?")){throw}
+                    if (-not (Read-HostBool "Настроить ещё другой пул?")){throw}
                         
                 } catch {$PoolSetupDone = $true}
             } until ($PoolSetupDone)
@@ -2843,7 +2852,7 @@ function Start-Setup {
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Device Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка устройств ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -2851,7 +2860,7 @@ function Start-Setup {
             do {
                 try {
                     $DevicesActual = Get-Content $ConfigFiles["Devices"].Path | ConvertFrom-Json
-                    $Device_Name = Read-HostString -Prompt "Which device do you want to configure? (leave empty to end device config)" -Characters "A-Z0-9" -Valid @($SetupDevices.Model | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                    $Device_Name = Read-HostString -Prompt "Какое устройство настроить? (оставьте пустым для выхода)" -Characters "A-Z0-9" -Valid @($SetupDevices.Model | Select-Object -Unique | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                     if ($Device_Name -eq '') {throw}
 
                     if (-not $DevicesActual.$Device_Name) {
@@ -2875,32 +2884,32 @@ function Start-Setup {
                             try {
                                 Switch ($DeviceSetupSteps[$DeviceSetupStep]) {
                                     "algorithm" {
-                                        $DeviceConfig.Algorithm = Read-HostArray -Prompt "Enter algorithms you want to mine ($(if ($DeviceConfig.Algorithm) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $DeviceConfig.Algorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.Algorithm = Read-HostArray -Prompt "Алгоритмы для майнинга ($(if ($DeviceConfig.Algorithm) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $DeviceConfig.Algorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "excludealgorithm" {
-                                        $DeviceConfig.ExcludeAlgorithm = Read-HostArray -Prompt "Enter algorithms you do want to exclude " -Default $DeviceConfig.ExcludeAlgorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.ExcludeAlgorithm = Read-HostArray -Prompt "Алгоритмы для исключения " -Default $DeviceConfig.ExcludeAlgorithm -Characters "A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "minername" {
-                                        $DeviceConfig.MinerName = Read-HostArray -Prompt "Enter the miners you want to use ($(if ($DeviceConfig.MinerName) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $DeviceConfig.MinerName -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.MinerName = Read-HostArray -Prompt "Майнеры для использования ($(if ($DeviceConfig.MinerName) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $DeviceConfig.MinerName -Characters "A-Z0-9.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "excludeminername" {
-                                        $DeviceConfig.ExcludeMinerName = Read-HostArray -Prompt "Enter the miners you do want to exclude" -Default $DeviceConfig.ExcludeMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.ExcludeMinerName = Read-HostArray -Prompt "Майнеры для исключения" -Default $DeviceConfig.ExcludeMinerName -Characters "A-Z0-9\.-_" -Valid $Session.AvailMiners | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "disabledualmining" {
-                                        $DeviceConfig.DisableDualMining = Read-HostBool -Prompt "Disable all dual mining algorithm" -Default $DeviceConfig.DisableDualMining | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.DisableDualMining = Read-HostBool -Prompt "Отключить все алгоритмы dual mining" -Default $DeviceConfig.DisableDualMining | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "defaultocprofile" {                                                        
-                                        $DeviceConfig.DefaultOCprofile = Read-HostString -Prompt "Select the default overclocking profile for this device ($(if ($DeviceConfig.DefaultOCprofile) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $DeviceConfig.DefaultOCprofile -Characters "A-Z0-9" -Valid @($OCprofilesActual.PSObject.Properties.Name | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.DefaultOCprofile = Read-HostString -Prompt "Профиль разгона по умолчанию для этого устройства ($(if ($DeviceConfig.DefaultOCprofile) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $DeviceConfig.DefaultOCprofile -Characters "A-Z0-9" -Valid @($OCprofilesActual.PSObject.Properties.Name | Sort-Object) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "enablelhr" {
-                                        $DeviceConfig.EnableLHR = Read-HostString -Prompt "Explicitly instruct miners to use LHR magic: 1=use, 0=don't use, $(if ($DeviceConfig.EnableLHR -ne '') {"enter 'clear'"} else {"leave empty"})=automatically use" -Default $DeviceConfig.EnableLHR -Valid @("0","1") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.EnableLHR = Read-HostString -Prompt "Явно указать LHR: 1=вкл, 0=выкл, $(if ($DeviceConfig.EnableLHR -ne '') {"введите 'clear'"} else {"оставьте пустым"})=автоматически" -Default $DeviceConfig.EnableLHR -Valid @("0","1") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "poweradjust" {                                                        
-                                        $DeviceConfig.PowerAdjust = Read-HostDouble -Prompt "Adjust power consumption to this value in percent, e.g. 75 would result in Power x 0.75 (enter 100 for original value)" -Default $DeviceConfig.PowerAdjust -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $DeviceConfig.PowerAdjust = Read-HostDouble -Prompt "Энергопотребление в % (напр. 75 = Power × 0.75, 100 = исходное)" -Default $DeviceConfig.PowerAdjust -Min 0 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "save" {
                                         Write-Host " "
-                                        if (-not (Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                                         
                                         $DeviceConfig | Add-Member Algorithm $($DeviceConfig.Algorithm -join ",") -Force
                                         $DeviceConfig | Add-Member ExcludeAlgorithm $($DeviceConfig.ExcludeAlgorithm -join ",") -Force
@@ -2917,7 +2926,7 @@ function Start-Setup {
                                         Set-ContentJson -PathToFile $ConfigFiles["Devices"].Path -Data $DevicesActualSave > $null
 
                                         Write-Host " "
-                                        Write-Host "Changes written to device configuration. " -ForegroundColor Cyan
+                                        Write-Host "Изменения сохранены в конфигурации устройств. " -ForegroundColor Cyan
                                                     
                                         $DeviceSetupStepsDone = $true
                                     }
@@ -2931,7 +2940,7 @@ function Start-Setup {
                                 }
                                 elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                     Write-Host " "
-                                    Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                    Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                     Write-Host " "
                                     $DeviceSetupStepsDone = $true                                               
                                 }
@@ -2944,7 +2953,7 @@ function Start-Setup {
                                                     }
                                     $DeviceSetupStep = $DeviceSetupSteps.IndexOf($NextSetupStep)
                                     if ($DeviceSetupStep -lt 0) {
-                                        Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                        Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                         $DeviceSetupStep = $DeviceSetupStepBack[$DeviceSetupStepBack.Count-1];$DeviceSetupStepBack.RemoveAt($DeviceSetupStepBack.Count-1)
                                     }
                                 }
@@ -2952,11 +2961,11 @@ function Start-Setup {
                         } until ($DeviceSetupStepsDone)                                                                        
 
                     } else {
-                        Write-Host "Please try again later" -ForegroundColor Yellow
+                        Write-Host "Повторите попытку позже" -ForegroundColor Yellow
                     }
 
                     Write-Host " "
-                    if (-not (Read-HostBool "Edit another device?")){throw}
+                    if (-not (Read-HostBool "Настроить ещё одно устройство?")){throw}
                         
                 } catch {$DeviceSetupDone = $true}
             } until ($DeviceSetupDone)
@@ -2966,7 +2975,7 @@ function Start-Setup {
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Algorithm Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка алгоритмов ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -2975,7 +2984,7 @@ function Start-Setup {
                 try {
                     $AllAlgorithms = Get-Algorithms -Values
                     $AlgorithmsActual = Get-Content $ConfigFiles["Algorithms"].Path | ConvertFrom-Json
-                    $Algorithm_Name = Read-HostString -Prompt "Which algorithm do you want to configure? (leave empty to end algorithm config)" -Characters "A-Z0-9" -Valid $AllAlgorithms | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                    $Algorithm_Name = Read-HostString -Prompt "Какой алгоритм настроить? (оставьте пустым для выхода)" -Characters "A-Z0-9" -Valid $AllAlgorithms | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                     if ($Algorithm_Name -eq '') {throw}
 
                     if (-not $AlgorithmsActual.$Algorithm_Name) {
@@ -3000,37 +3009,37 @@ function Start-Setup {
                             try {
                                 Switch ($AlgorithmSetupSteps[$AlgorithmSetupStep]) {
                                     "penalty" {
-                                        $AlgorithmConfig.Penalty = Read-HostDouble -Prompt "Enter penalty in percent. This value will decrease all reported values." -Default $AlgorithmConfig.Penalty -Min -100 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $AlgorithmConfig.Penalty = Read-HostDouble -Prompt "Штраф в процентах. Уменьшает все отображаемые значения." -Default $AlgorithmConfig.Penalty -Min -100 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "minhashrate" {
-                                        $AlgorithmConfig.MinHashrate = Read-HostString -Prompt "Enter minimum hashrate at a pool (units allowed, e.g. 12GH)" -Default $AlgorithmConfig.MinHashrate -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $AlgorithmConfig.MinHashrate = Read-HostString -Prompt "Минимальный хешрейт на пуле (напр. 12GH)" -Default $AlgorithmConfig.MinHashrate -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $AlgorithmConfig.MinHashrate = $AlgorithmConfig.MinHashrate -replace "([A-Z]{2})[A-Z]+","`$1"
                                     }
                                     "minworkers" {
-                                        $AlgorithmConfig.MinWorkers = Read-HostString -Prompt "Enter minimum amount of workers at a pool (units allowed, e.g. 5k)" -Default $AlgorithmConfig.MinWorkers -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $AlgorithmConfig.MinWorkers = Read-HostString -Prompt "Минимальное число воркеров на пуле (напр. 5k)" -Default $AlgorithmConfig.MinWorkers -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $AlgorithmConfig.MinWorkers = $AlgorithmConfig.MinWorkers -replace "([A-Z])[A-Z]+","`$1"
                                     }
                                     "maxtimetofind" {
-                                        $AlgorithmConfig.MaxTimeToFind = Read-HostString -Prompt "Enter maximum average time to find a block (units allowed, e.h. 1h=one hour, default unit is s=seconds)" -Default $AlgorithmConfig.MaxTimeToFind -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $AlgorithmConfig.MaxTimeToFind = Read-HostString -Prompt "Макс. среднее время поиска блока (единицы: 1h=час, по умолчанию s=секунды)" -Default $AlgorithmConfig.MaxTimeToFind -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $AlgorithmConfig.MaxTimeToFind = $AlgorithmConfig.MaxTimeToFind -replace "([A-Z])[A-Z]+","`$1"
                                     }
                                     "ocprofile" {
                                         $AlgorithmSetupStepStore = $false
                                         if (Get-Yes $Config.EnableOCProfiles) {
-                                            $AlgorithmConfig.OCprofile = Read-HostString -Prompt "Custom overclocking profile ($(if ($AlgorithmConfig.OCprofile) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $AlgorithmConfig.OCprofile -Valid @($OCProfilesActual.PSObject.Properties.Name) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $AlgorithmConfig.OCprofile = Read-HostString -Prompt "Профиль разгона ($(if ($AlgorithmConfig.OCprofile) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $AlgorithmConfig.OCprofile -Valid @($OCProfilesActual.PSObject.Properties.Name) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                             $AlgorithmSetupStepStore = $true
                                         }
                                     }
                                     "msiaprofile" {
                                         $AlgorithmSetupStepStore = $false
                                         if (-not (Get-Yes $Config.EnableOCProfiles)) {
-                                            $AlgorithmConfig.MSIAprofile = Read-HostString -Prompt "MSI Afterburner Profile" -Default $AlgorithmConfig.MSIAprofile -Characters "012345" -Length 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                            $AlgorithmConfig.MSIAprofile = Read-HostString -Prompt "Профиль MSI Afterburner" -Default $AlgorithmConfig.MSIAprofile -Characters "012345" -Length 1 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                             $AlgorithmSetupStepStore = $true
                                         }
                                     }
                                     "save" {
                                         Write-Host " "
-                                        if (-not (Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                                         
                                         $AlgorithmConfig | Add-Member Penalty "$($AlgorithmConfig.Penalty)" -Force
                                         $AlgorithmConfig | Add-Member MinHashrate $AlgorithmConfig.MinHashrate -Force
@@ -3045,7 +3054,7 @@ function Start-Setup {
                                         Set-ContentJson -PathToFile $ConfigFiles["Algorithms"].Path -Data $AlgorithmsActualSave > $null
 
                                         Write-Host " "
-                                        Write-Host "Changes written to algorithm configuration. " -ForegroundColor Cyan
+                                        Write-Host "Изменения сохранены в конфигурации алгоритмов. " -ForegroundColor Cyan
                                                     
                                         $AlgorithmSetupStepsDone = $true
                                     }
@@ -3059,7 +3068,7 @@ function Start-Setup {
                                 }
                                 elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                     Write-Host " "
-                                    Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                    Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                     Write-Host " "
                                     $AlgorithmSetupStepsDone = $true                                               
                                 }
@@ -3072,7 +3081,7 @@ function Start-Setup {
                                                     }
                                     $AlgorithmSetupStep = $AlgorithmSetupSteps.IndexOf($NextSetupStep)
                                     if ($AlgorithmSetupStep -lt 0) {
-                                        Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                        Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                         $AlgorithmSetupStep = $AlgorithmSetupStepBack[$AlgorithmSetupStepBack.Count-1];$AlgorithmSetupStepBack.RemoveAt($AlgorithmSetupStepBack.Count-1)
                                     }
                                 }
@@ -3080,11 +3089,11 @@ function Start-Setup {
                         } until ($AlgorithmSetupStepsDone)                                                                        
 
                     } else {
-                        Write-Host "Please try again later" -ForegroundColor Yellow
+                        Write-Host "Повторите попытку позже" -ForegroundColor Yellow
                     }
 
                     Write-Host " "
-                    if (-not (Read-HostBool "Edit another algorithm?")){throw}
+                    if (-not (Read-HostBool "Настроить ещё один алгоритм?")){throw}
                         
                 } catch {$AlgorithmSetupDone = $true}
             } until ($AlgorithmSetupDone)
@@ -3094,7 +3103,7 @@ function Start-Setup {
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Coins Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка монет ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -3114,28 +3123,28 @@ function Start-Setup {
                         Write-Host " "
                         $p = [console]::ForegroundColor
                         [console]::ForegroundColor = "Cyan"
-                        Write-Host "Current Coins:"
+                        Write-Host "Текущие монеты:"
                         $CoinsActual.PSObject.Properties | Format-Table @(
-                            @{Label="Symbol"; Expression={"$($_.Name)"}}
-                            @{Label="Penalty"; Expression={"$($_.Value.Penalty)"}; Align="center"}
-                            @{Label="MinHashrate"; Expression={"$($_.Value.MinHashrate)"}; Align="center"}
-                            @{Label="MinWorkers"; Expression={"$($_.Value.MinWorkers)"}; Align="center"}
-                            @{Label="MaxTimeToFind"; Expression={"$($_.Value.MinWorkers)"}; Align="center"}
-                            @{Label="PostBlockMining"; Expression={"$($_.Value.PostBlockMining)"}; Align="center"}
-                            @{Label="MinProfit%"; Expression={"$($_.Value.MinProfitPercent)"}; Align="center"}
+                            @{Label="Символ"; Expression={"$($_.Name)"}}
+                            @{Label="Штраф"; Expression={"$($_.Value.Penalty)"}; Align="center"}
+                            @{Label="Мин.хешрейт"; Expression={"$($_.Value.MinHashrate)"}; Align="center"}
+                            @{Label="Мин.воркеры"; Expression={"$($_.Value.MinWorkers)"}; Align="center"}
+                            @{Label="Макс.время"; Expression={"$($_.Value.MinWorkers)"}; Align="center"}
+                            @{Label="PBM"; Expression={"$($_.Value.PostBlockMining)"}; Align="center"}
+                            @{Label="Мин.прибыль%"; Expression={"$($_.Value.MinProfitPercent)"}; Align="center"}
                             @{Label="EAP"; Expression={"$(if (Get-Yes $_.Value.EnableAutoPool) {"Y"} else {"N"})"}; Align="center"}
-                            @{Label="Wallet"; Expression={if ($_.Value.Wallet.Length -gt 12) {"$($_.Value.Wallet.SubString(0,5))..$($_.Value.Wallet.SubString($_.Value.Wallet.Length-5,5))"} else {"$($_.Value.Wallet)"}}}
-                            @{Label="Pools"; Expression={"$($CoinsToPools."$($_.Name)" -join ',')"}}
+                            @{Label="Кошелёк"; Expression={if ($_.Value.Wallet.Length -gt 12) {"$($_.Value.Wallet.SubString(0,5))..$($_.Value.Wallet.SubString($_.Value.Wallet.Length-5,5))"} else {"$($_.Value.Wallet)"}}}
+                            @{Label="Пулы"; Expression={"$($CoinsToPools."$($_.Name)" -join ',')"}}
                         ) | Out-Host
                         [console]::ForegroundColor = $p
 
-                        $Coin_Symbol = Read-HostString -Prompt "Which coinsymbol do you want to edit/create/delete? (leave empty to end coin config)" -Characters "`$A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                        $Coin_Symbol = Read-HostString -Prompt "Какой символ монеты изменить/создать/удалить? (оставьте пустым для выхода)" -Characters "`$A-Z0-9_" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         if ($Coin_Symbol -eq '') {throw}
 
                         $Coin_Symbol = $Coin_Symbol.ToUpper()
 
                         if (-not $CoinsActual.$Coin_Symbol) {
-                            if (Read-HostBool "Do you want to add a new coin `"$Coin_Symbol`"?" -Default $true) {
+                            if (Read-HostBool "Добавить новую монету `"$Coin_Symbol`"?" -Default $true) {
                                 $CoinsActual | Add-Member $Coin_Symbol ($CoinsDefault | ConvertTo-Json -Depth 10 | ConvertFrom-Json) -Force
                                 Set-ContentJson -PathToFile $ConfigFiles["Coins"].Path -Data $CoinsActual > $null
                             } else {
@@ -3143,7 +3152,7 @@ function Start-Setup {
                             }
                         } else {
                             $Coin_Symbol = $CoinsActual.PSObject.Properties.Name | Where-Object {$_ -eq $Coin_Symbol}
-                            $What = Read-HostString "Do you want to [e]dit or [d]elete `"$Coin_Symbol`"? (or enter [b]ack, to choose another)" -Characters "edb" -Mandatory -Default "e"                                            
+                            $What = Read-HostString "Что сделать с `"$Coin_Symbol`"? [e]изменить, [d]удалить (или [b]ack — выбрать другую)" -Characters "edb" -Mandatory -Default "e"                                            
                             if ($What -ne "e") {                                                
                                 if ($What -eq "d") {
                                     $CoinsSave = [PSCustomObject]@{}
@@ -3179,36 +3188,36 @@ function Start-Setup {
                             try {
                                 Switch ($CoinSetupSteps[$CoinSetupStep]) {
                                     "penalty" {
-                                        $CoinConfig.Penalty = Read-HostDouble -Prompt "Enter penalty in percent. This value will decrease all reported values." -Default $CoinConfig.Penalty -Min -100 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.Penalty = Read-HostDouble -Prompt "Штраф в процентах. Уменьшает все отображаемые значения." -Default $CoinConfig.Penalty -Min -100 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "minhashrate" {
-                                        $CoinConfig.MinHashrate = Read-HostString -Prompt "Enter minimum hashrate at a pool (units allowed, e.g. 12GH)" -Default $CoinConfig.MinHashrate -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.MinHashrate = Read-HostString -Prompt "Минимальный хешрейт на пуле (напр. 12GH)" -Default $CoinConfig.MinHashrate -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $CoinConfig.MinHashrate = $CoinConfig.MinHashrate -replace "([A-Z]{2})[A-Z]+","`$1"
                                     }
                                     "minworkers" {
-                                        $CoinConfig.MinWorkers = Read-HostString -Prompt "Enter minimum amount of workers at a pool (units allowed, e.g. 5k)" -Default $CoinConfig.MinWorkers -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.MinWorkers = Read-HostString -Prompt "Минимальное число воркеров на пуле (напр. 5k)" -Default $CoinConfig.MinWorkers -Characters "0-9kMGTPH`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $CoinConfig.MinWorkers = $CoinConfig.MinWorkers -replace "([A-Z])[A-Z]+","`$1"
                                     }
                                     "maxtimetofind" {
-                                        $CoinConfig.MaxTimeToFind = Read-HostString -Prompt "Enter maximum average time to find a block (units allowed, e.h. 1h=one hour, default unit is s=seconds)" -Default $CoinConfig.MaxTimeToFind -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.MaxTimeToFind = Read-HostString -Prompt "Макс. среднее время поиска блока (единицы: 1h=час, по умолчанию s=секунды)" -Default $CoinConfig.MaxTimeToFind -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $CoinConfig.MaxTimeToFind = $CoinConfig.MaxTimeToFind -replace "([A-Z])[A-Z]+","`$1"
                                     }
                                     "postblockmining" {
-                                        $CoinConfig.PostBlockMining = Read-HostString -Prompt "Enter timespan to force mining, after a block has been found at enabled pools (units allowed, e.h. 1h=one hour, default unit is s=seconds)" -Default $CoinConfig.PostBlockMining -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.PostBlockMining = Read-HostString -Prompt "Время принудительного майнинга после блока (единицы: 1h=час)" -Default $CoinConfig.PostBlockMining -Characters "0-9smhdw`." | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $CoinConfig.PostBlockMining = $CoinConfig.PostBlockMining -replace "([A-Z])[A-Z]+","`$1"
                                     }
                                     "minprofitpercent" {
-                                        $CoinConfig.MinProfitPercent = Read-HostDouble -Prompt "Enter allowed minimum profit for post block mining (in percent of best miner's profit)" -Default $CoinConfig.MinProfitPercent -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.MinProfitPercent = Read-HostDouble -Prompt "Мин. прибыль для post block mining (% от лучшего майнера)" -Default $CoinConfig.MinProfitPercent -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "wallet" {
-                                        $CoinConfig.Wallet = Read-HostString -Prompt "Enter global wallet address (optional, will substitute string `"`$$Coin_Symbol`" in pools.config.txt)" -Default $CoinConfig.Wallet -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.Wallet = Read-HostString -Prompt "Глобальный адрес кошелька (заменит `"`$$Coin_Symbol`" в pools.config.txt)" -Default $CoinConfig.Wallet -Characters "A-Z0-9-\._~:/\?#\[\]@!\$&'\(\)\*\+,;=" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $CoinConfig.Wallet = $CoinConfig.Wallet -replace "\s+"
                                     }
                                     "enableautopool" {
-                                        $CoinConfig.EnableAutoPool = Read-HostBool -Prompt "Automatically enable `"$Coin_Symbol`" for pools activated in pools.config.txt with EnableAutoCoin=`"1`"" -Default $CoinConfig.EnableAutoPool | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.EnableAutoPool = Read-HostBool -Prompt "Автоматически включить `"$Coin_Symbol`" для пулов с EnableAutoCoin=`"1`"" -Default $CoinConfig.EnableAutoPool | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "comment" {
-                                        $CoinConfig.Comment = Read-HostString -Prompt "Optionally enter a comment (e.g. name of exchange)" -Default $CoinConfig.Comment -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $CoinConfig.Comment = Read-HostString -Prompt "Комментарий (напр. название биржи)" -Default $CoinConfig.Comment -Characters "" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "pools" {
                                         $CoinsPoolsNotInUse = @($CoinsPools | Where-Object {$CoinsPoolsInUse -inotcontains $_} | Select-Object)
@@ -3216,11 +3225,11 @@ function Start-Setup {
                                         [console]::ForegroundColor = "Cyan"
                                         [PSCustomObject]@{"Pools using $Coin_Symbol"=$($CoinsPoolsInUse -join ', ');"Pools not using $Coin_Symbol"=$($CoinsPoolsNotInUse -join ', ')} | Format-Table -Wrap | Out-Host
                                         [console]::ForegroundColor = $p
-                                        $CoinsPoolsInUse = Read-HostArray -Prompt "Select pools for $Coin_Symbol" -Default $CoinsPoolsInUse -Valid $CoinsPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_} 
+                                        $CoinsPoolsInUse = Read-HostArray -Prompt "Выберите пулы для $Coin_Symbol" -Default $CoinsPoolsInUse -Valid $CoinsPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_} 
                                     }
                                     "save" {
                                         Write-Host " "
-                                        if (-not (Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
 
                                         $CoinConfig | Add-Member EnableAutoPool $(if (Get-Yes $CoinConfig.EnableAutoPool){"1"}else{"0"}) -Force
 
@@ -3231,7 +3240,7 @@ function Start-Setup {
                                         Set-ContentJson -PathToFile $ConfigFiles["Coins"].Path -Data $CoinsActualSave > $null
 
                                         Write-Host " "
-                                        Write-Host "Changes written to coins configuration. " -ForegroundColor Cyan
+                                        Write-Host "Изменения сохранены в конфигурации монет. " -ForegroundColor Cyan
 
                                         $PoolsActualSave = [PSCustomObject]@{}
                                         $PoolsActual.PSObject.Properties.Name | Sort-Object | Foreach-Object {
@@ -3249,7 +3258,7 @@ function Start-Setup {
                                             }
                                         }
                                         Set-ContentJson -PathToFile $ConfigFiles["Pools"].Path -Data $PoolsActualSave > $null
-                                        Write-Host "Changes written to pools configuration. " -ForegroundColor Cyan
+                                        Write-Host "Изменения сохранены в конфигурации пулов. " -ForegroundColor Cyan
 
                                         $CoinSetupStepsDone = $true
                                     }
@@ -3263,7 +3272,7 @@ function Start-Setup {
                                 }
                                 elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                     Write-Host " "
-                                    Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                    Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                     Write-Host " "
                                     $CoinSetupStepsDone = $true                                               
                                 }
@@ -3276,7 +3285,7 @@ function Start-Setup {
                                                     }
                                     $CoinSetupStep = $CoinSetupSteps.IndexOf($NextSetupStep)
                                     if ($CoinSetupStep -lt 0) {
-                                        Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                        Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                         $CoinSetupStep = $CoinSetupStepBack[$CoinSetupStepBack.Count-1];$CoinSetupStepBack.RemoveAt($CoinSetupStepBack.Count-1)
                                     }
                                 }
@@ -3284,11 +3293,11 @@ function Start-Setup {
                         } until ($CoinSetupStepsDone)                                                                        
 
                     } else {
-                        Write-Host "Please try again later" -ForegroundColor Yellow
+                        Write-Host "Повторите попытку позже" -ForegroundColor Yellow
                     }
 
                     Write-Host " "
-                    if (-not (Read-HostBool "Edit another coin?")){throw}
+                    if (-not (Read-HostBool "Настроить ещё одну монету?")){throw}
                         
                 } catch {$CoinSetupDone = $true}
             } until ($CoinSetupDone)
@@ -3298,7 +3307,7 @@ function Start-Setup {
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Overclocking Profile Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка профилей разгона ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -3311,24 +3320,24 @@ function Start-Setup {
                         Write-Host " "
                         $p = [console]::ForegroundColor
                         [console]::ForegroundColor = "Cyan"
-                        Write-Host "Current profiles:"
+                        Write-Host "Текущие профили:"
                         $OCProfilesActual.PSObject.Properties | Format-Table @(
-                            @{Label="Name"; Expression={"$($_.Name -replace '-.+$')"}}
-                            @{Label="Device"; Expression={"$($_.Name -replace '^.+-')"}}
-                            @{Label="Power Limit"; Expression={"$(if ($_.Value.PowerLimit -eq '0'){'*'}else{"$($_.Value.PowerLimit) %"})"}; Align="center"}
-                            @{Label="Thermal Limit"; Expression={"$(if ($_.Value.ThermalLimit -eq '0'){'*'}else{"$($_.Value.ThermalLimit) °C"})"}; Align="center"}
+                            @{Label="Имя"; Expression={"$($_.Name -replace '-.+$')"}}
+                            @{Label="Устройство"; Expression={"$($_.Name -replace '^.+-')"}}
+                            @{Label="Лимит мощн."; Expression={"$(if ($_.Value.PowerLimit -eq '0'){'*'}else{"$($_.Value.PowerLimit) %"})"}; Align="center"}
+                            @{Label="Лимит темп."; Expression={"$(if ($_.Value.ThermalLimit -eq '0'){'*'}else{"$($_.Value.ThermalLimit) °C"})"}; Align="center"}
                             @{Label="Prio TL"; Expression={"$($_.Value.PriorizeThermalLimit)"}; Align="center"}
-                            @{Label="Core Clock"; Expression={"$(if ($_.Value.CoreClockBoost -eq '*'){'*'}else{"$(if ([Convert]::ToInt32($_.Value.CoreClockBoost) -gt 0){'+'})$($_.Value.CoreClockBoost)"})"}; Align="center"}
-                            @{Label="Memory Clock"; Expression={"$(if ($_.Value.MemoryClockBoost -eq '*'){'*'}else{"$(if ([Convert]::ToInt32($_.Value.MemoryClockBoost) -gt 0){'+'})$($_.Value.MemoryClockBoost)"})"}; Align="center"}
-                            @{Label="Lock Core Clock"; Expression={"$($_.Value.LockCoreClock)"}; Align="center"}
-                            @{Label="Lock Memory Clock"; Expression={"$($_.Value.LockMemoryClock)"}; Align="center"}
+                            @{Label="Частота ядра"; Expression={"$(if ($_.Value.CoreClockBoost -eq '*'){'*'}else{"$(if ([Convert]::ToInt32($_.Value.CoreClockBoost) -gt 0){'+'})$($_.Value.CoreClockBoost)"})"}; Align="center"}
+                            @{Label="Частота памяти"; Expression={"$(if ($_.Value.MemoryClockBoost -eq '*'){'*'}else{"$(if ([Convert]::ToInt32($_.Value.MemoryClockBoost) -gt 0){'+'})$($_.Value.MemoryClockBoost)"})"}; Align="center"}
+                            @{Label="Фикс. ядро"; Expression={"$($_.Value.LockCoreClock)"}; Align="center"}
+                            @{Label="Фикс. память"; Expression={"$($_.Value.LockMemoryClock)"}; Align="center"}
                         ) | Out-Host
 
-                        Write-Host "Available devices:"
+                        Write-Host "Доступные устройства:"
 
                         $SetupDevices | Where-Object Type -eq "gpu" | Sort-Object Index | Format-Table @(
                             @{Label="Name"; Expression={$_.Name}}
-                            @{Label="Model"; Expression={$_.Model}}
+                            @{Label="Модель"; Expression={$_.Model}}
                             @{Label="PCIBusId"; Expression={$_.OpenCL.PCIBusId}}
                         ) | Out-Host
 
@@ -3338,10 +3347,10 @@ function Start-Setup {
 
                         $OCProfile_Name = $OCProfile_Device = ""
                         do {
-                            $OCProfile_Name = Read-HostString -Prompt "Which profile do you want to edit/create/delete? (leave empty to end profile config)" -Characters "A-Z0-9" -Default $OCProfile_Name | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                            $OCProfile_Name = Read-HostString -Prompt "Какой профиль изменить/создать/удалить? (оставьте пустым для выхода)" -Characters "A-Z0-9" -Default $OCProfile_Name | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                             if ($OCProfile_Name -eq '') {throw}
                             if (($SetupDevices | Where-Object Type -eq "gpu" | Measure-Object).Count) {
-                                $OCProfile_Device = Read-HostString -Prompt "Assign this profile to a device? (choose Model, PCIBusId or Name - leave empty for none)" -Characters "A-Z0-9\:#" -Valid $ValidDeviceDescriptors | Foreach-Object {if (@("cancel","exit") -icontains $_) {throw $_};$_}
+                                $OCProfile_Device = Read-HostString -Prompt "Привязать этот профиль к устройству? (выберите Model, PCIBusId или Name — оставьте пустым, чтобы пропустить)" -Characters "A-Z0-9\:#" -Valid $ValidDeviceDescriptors | Foreach-Object {if (@("cancel","exit") -icontains $_) {throw $_};$_}
                                 if ($OCProfile_Device -match "^\d+$") {$OCProfile_Device = "GPU#{0:d2}" -f [int]$OCProfile_Device}
                             }
                         } until (@("back","<") -inotcontains $OCProfile_Device)
@@ -3349,7 +3358,7 @@ function Start-Setup {
                         if ($OCProfile_Device) {$OCProfile_Name += "-$OCProfile_Device"}
 
                         if (-not $OCProfilesActual.$OCProfile_Name) {
-                            if (Read-HostBool "Do you want to create new profile `"$OCProfile_Name`"?" -Default $true) {
+                            if (Read-HostBool "Создать профиль `"$OCProfile_Name`"?" -Default $true) {
                                 $OCProfilesActual | Add-Member $OCProfile_Name ([PSCustomObject]@{}) -Force
                                 Set-ContentJson -PathToFile $ConfigFiles["OCProfiles"].Path -Data $OCProfilesActual > $null
                             } else {
@@ -3357,7 +3366,7 @@ function Start-Setup {
                             }
                         } else {
                             $OCProfile_Name = $OCProfilesActual.PSObject.Properties.Name | Where-Object {$_ -eq $OCProfile_Name}
-                            $What = Read-HostString "Do you want to [e]dit or [d]elete `"$OCProfile_Name`"? (or enter [b]ack, to choose another)" -Characters "edb" -Mandatory -Default "e"                                            
+                            $What = Read-HostString "Что сделать с `"$OCProfile_Name`"? [e]изменить, [d]удалить (или [b]ack)" -Characters "edb" -Mandatory -Default "e"                                            
                             if ($What -ne "e") {                                                
                                 if ($What -eq "d") {
                                     $OCProfilesSave = [PSCustomObject]@{}
@@ -3399,59 +3408,59 @@ function Start-Setup {
                             try {
                                 Switch ($OCProfileSetupSteps[$OCProfileSetupStep]) {
                                     "powerlimit" {
-                                        $OCProfileConfig.PowerLimit = Read-HostInt -Prompt "Enter the power limit in % (input 0 to never set)" -Default $OCProfileConfig.PowerLimit -Min 0 -Max 150 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $OCProfileConfig.PowerLimit = Read-HostInt -Prompt "Лимит мощности в % (0 — не задавать)" -Default $OCProfileConfig.PowerLimit -Min 0 -Max 150 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "thermallimit" {
-                                        $OCProfileConfig.ThermalLimit = Read-HostInt -Prompt "Enter the thermal limit in °C (input 0 to never set)" -Default $OCProfileConfig.ThermalLimit -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $OCProfileConfig.ThermalLimit = Read-HostInt -Prompt "Температурный лимит в °C (0 — не задавать)" -Default $OCProfileConfig.ThermalLimit -Min 0 -Max 100 | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     }
                                     "priorizethermallimit" {
                                         $PriorizeThermalLimit = Get-Yes $OCProfileConfig.PriorizeThermalLimit
-                                        $PriorizeThermalLimit = Read-HostBool -Prompt "Prioritize thermal limit over power limit?" -Default $PriorizeThermalLimit | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $PriorizeThermalLimit = Read-HostBool -Prompt "Приоритет температуры над мощностью?" -Default $PriorizeThermalLimit | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         $OCProfileConfig.PriorizeThermalLimit = if ($PriorizeThermalLimit) {"1"} else {"0"}
                                     }
                                     "memoryclockboost" {
-                                        $p = Read-HostString -Prompt "Enter a value for memory clock boost or `"*`" to never set" -Default $OCProfileConfig.MemoryClockBoost -Characters "0-9*+-" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $p = Read-HostString -Prompt "Смещение частоты памяти или `"*`" — не задавать" -Default $OCProfileConfig.MemoryClockBoost -Characters "0-9*+-" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         if ($p -ne '*') {
                                             $p = $p -replace '\+'
-                                            if ($p -match '^.+-' -or $p -eq '') {Write-Host "This is not a correct number" -ForegroundColor Yellow; throw "goto powerlimit"}
+                                            if ($p -match '^.+-' -or $p -eq '') {Write-Host "Некорректное число" -ForegroundColor Yellow; throw "goto powerlimit"}
                                         }
                                         $OCProfileConfig.MemoryClockBoost = $p                                                            
                                     }
                                     "coreclockboost" {
-                                        $p = Read-HostString -Prompt "Enter a value for core clock boost or `"*`" to never set" -Default $OCProfileConfig.CoreClockBoost -Characters "0-9*+-" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $p = Read-HostString -Prompt "Смещение частоты ядра или `"*`" — не задавать" -Default $OCProfileConfig.CoreClockBoost -Characters "0-9*+-" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         if ($p -ne '*') {
                                             $p = $p -replace '\+'
-                                            if ($p -match '^.+-' -or $p -eq '') {Write-Host "This is not a correct number" -ForegroundColor Yellow; throw "goto coreclockboost"}
+                                            if ($p -match '^.+-' -or $p -eq '') {Write-Host "Некорректное число" -ForegroundColor Yellow; throw "goto coreclockboost"}
                                         }
                                         $OCProfileConfig.CoreClockBoost = $p                                                            
                                     }
                                     "lockvoltagepoint" {
-                                        $p = Read-HostString -Prompt "Enter a value in µV to lock voltage or `"0`" to unlock, `"*`" to never set" -Default $OCProfileConfig.LockVoltagePoint -Characters "0-9*+-" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $p = Read-HostString -Prompt "Напряжение в µV или `"0`" — разблокировать, `"*`" — не задавать" -Default $OCProfileConfig.LockVoltagePoint -Characters "0-9*+-" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         if ($p -ne '*') {
                                             $p = $p -replace '[^0-9]+'
-                                            if ($p -eq '') {Write-Host "This is not a correct number" -ForegroundColor Yellow; throw "goto lockvoltagepoint"}
+                                            if ($p -eq '') {Write-Host "Некорректное число" -ForegroundColor Yellow; throw "goto lockvoltagepoint"}
                                         }
                                         $OCProfileConfig.LockVoltagePoint = $p                                                            
                                     }
                                     "lockcoreclock" {
-                                        $p = Read-HostString -Prompt "Enter a value in MHz to lock Core clock or `"0`" to unlock, `"*`" to never set" -Default $OCProfileConfig.LockCoreClock -Characters "0-9*" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $p = Read-HostString -Prompt "Частота ядра в МГц или `"0`" — разблокировать, `"*`" — не задавать" -Default $OCProfileConfig.LockCoreClock -Characters "0-9*" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         if ($p -ne '*') {
                                             $p = $p -replace '[^0-9]+'
-                                            if ($p -eq '') {Write-Host "This is not a correct number" -ForegroundColor Yellow; throw "goto lockcoreclock"}
+                                            if ($p -eq '') {Write-Host "Некорректное число" -ForegroundColor Yellow; throw "goto lockcoreclock"}
                                         }
                                         $OCProfileConfig.LockCoreClock = $p                                                            
                                     }
                                     "lockmemoryclock" {
-                                        $p = Read-HostString -Prompt "Enter a value in MHz to lock Memory or `"0`" to unlock, `"*`" to never set" -Default $OCProfileConfig.LockMemoryClock -Characters "0-9*" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $p = Read-HostString -Prompt "Частота памяти в МГц или `"0`" — разблокировать, `"*`" — не задавать" -Default $OCProfileConfig.LockMemoryClock -Characters "0-9*" -Mandatory | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         if ($p -ne '*') {
                                             $p = $p -replace '[^0-9]+'
-                                            if ($p -eq '') {Write-Host "This is not a correct number" -ForegroundColor Yellow; throw "goto lockmemoryclock"}
+                                            if ($p -eq '') {Write-Host "Некорректное число" -ForegroundColor Yellow; throw "goto lockmemoryclock"}
                                         }
                                         $OCProfileConfig.LockMemoryClock = $p                                                            
                                     }
                                     "save" {
                                         Write-Host " "
-                                        if (-not (Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                                         
                                         $OCProfilesActual | Add-Member $OCProfile_Name $OCProfileConfig -Force
                                         $OCProfilesActualSave = [PSCustomObject]@{}
@@ -3460,7 +3469,7 @@ function Start-Setup {
                                         Set-ContentJson -PathToFile $ConfigFiles["OCProfiles"].Path -Data $OCProfilesActualSave > $null
 
                                         Write-Host " "
-                                        Write-Host "Changes written to profiles configuration. " -ForegroundColor Cyan
+                                        Write-Host "Изменения сохранены в профилях разгона. " -ForegroundColor Cyan
                                                     
                                         $OCProfileSetupStepsDone = $true
                                     }
@@ -3474,7 +3483,7 @@ function Start-Setup {
                                 }
                                 elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                     Write-Host " "
-                                    Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                    Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                     Write-Host " "
                                     $OCProfileSetupStepsDone = $true                                               
                                 }
@@ -3487,7 +3496,7 @@ function Start-Setup {
                                                     }
                                     $OCProfileSetupStep = $OCProfileSetupSteps.IndexOf($NextSetupStep)
                                     if ($OCProfileSetupStep -lt 0) {
-                                        Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                        Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                         $OCProfileSetupStep = $OCProfileSetupStepBack[$OCProfileSetupStepBack.Count-1];$OCProfileSetupStepBack.RemoveAt($OCProfileSetupStepBack.Count-1)
                                     }
                                 }
@@ -3495,11 +3504,11 @@ function Start-Setup {
                         } until ($OCProfileSetupStepsDone)                                                                        
 
                     } else {
-                        Write-Host "Please try again later" -ForegroundColor Yellow
+                        Write-Host "Повторите попытку позже" -ForegroundColor Yellow
                     }
 
                     Write-Host " "
-                    if (-not (Read-HostBool "Edit another profile?")){throw}
+                    if (-not (Read-HostBool "Настроить ещё один профиль?")){throw}
                         
                 } catch {$OCProfileSetupDone = $true}
             } until ($OCProfileSetupDone)
@@ -3509,7 +3518,7 @@ function Start-Setup {
             Clear-Host
 
             Write-Host " "
-            Write-Host "*** Scheduler Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка планировщика ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
             Write-Host " "
 
@@ -3521,31 +3530,31 @@ function Start-Setup {
                     Write-Host " "
                     $p = [console]::ForegroundColor
                     [console]::ForegroundColor = "Cyan"
-                    Write-Host "Current schedules:"
+                    Write-Host "Текущие расписания:"
 
                     $SchedulerActual | Format-Table @(
-                        @{Label="No"; Expression={$_.Index}}
+                        @{Label="№"; Expression={$_.Index}}
                         @{Label="Name"; Expression={"$($_.Name)"}}
-                        @{Label="DayOfWeek"; Expression={"$(if ($_.DayOfWeek -eq "*") {"*"} else {$_.DayOfWeek})"};align="center"}
-                        @{Label="From"; Expression={"$((Get-HourMinStr $_.From).SubString(0,5))"}}
-                        @{Label="To"; Expression={"$((Get-HourMinStr $_.To -To).SubString(0,5))"}}
-                        @{Label="Pause"; Expression={"$(if (Get-Yes $_.Pause) {"1"} else {"0"})"};align="center"}
-                        @{Label="Enable"; Expression={"$(if (Get-Yes $_.Enable) {"1"} else {"0"})"};align="center"}
-                        @{Label="Update"; Expression={"$(if (Get-Yes $_.Update) {"1"} else {"0"})"};align="center"}
+                        @{Label="День"; Expression={"$(if ($_.DayOfWeek -eq "*") {"*"} else {$_.DayOfWeek})"};align="center"}
+                        @{Label="С"; Expression={"$((Get-HourMinStr $_.From).SubString(0,5))"}}
+                        @{Label="По"; Expression={"$((Get-HourMinStr $_.To -To).SubString(0,5))"}}
+                        @{Label="Пауза"; Expression={"$(if (Get-Yes $_.Pause) {"1"} else {"0"})"};align="center"}
+                        @{Label="Вкл."; Expression={"$(if (Get-Yes $_.Enable) {"1"} else {"0"})"};align="center"}
+                        @{Label="Обновл."; Expression={"$(if (Get-Yes $_.Update) {"1"} else {"0"})"};align="center"}
                         @{Label="EnableMHC"; Expression={"$(if ($_.EnableMiningHeatControl -eq '') {'*'} elseif (Get-Yes $_.EnableMiningHeatControl) {"1"} else {"0"})"};align="center"}
                         @{Label="MHC"; Expression={"$(if ($_.MiningHeatControl -eq '') {'*'} else {$_.MiningHeatControl})"};align="right"}
                         @{Label="PauseRentals"; Expression={"$(if (Get-Yes $_.PauseRentals) {"1"} else {"0"})"};align="center"}
                         @{Label="MRR-PF"; Expression={"$(if ($_.MRRPriceFactor -eq '') {'*'} else {$_.MRRPriceFactor})"};align="right"}
                     ) | Out-Host
-                    Write-Host "DayofWeek: *=all $(((0..6) | %{"$($_)=$([DayOfWeek]$_)"}) -join ' ')"
-                    Write-Host "EnableMHC = EnableMiningHeatControl, *=default, 0=disable, 1=enable"
-                    Write-Host "MHC = MiningHeatControl value 0..5"
-                    Write-Host "MRR-PF = MRRPriceFactor, *=default"
+                    Write-Host "День недели: *=все $(((0..6) | %{"$($_)=$([DayOfWeek]$_)"}) -join ' ')"
+                    Write-Host "EnableMHC = управление теплом, *=по умолчанию, 0=выкл, 1=вкл"
+                    Write-Host "MHC = значение MiningHeatControl 0..5"
+                    Write-Host "MRR-PF = MRRPriceFactor, *=по умолчанию"
                     Write-Host " "
                     [console]::ForegroundColor = $p
 
                     $Index = -1                    
-                    $Scheduler_Action = Read-HostString "Please choose: [a]dd, [e]dit, [d]elete (enter exit to end scheduler config)" -Valid @("a","e","d") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                    $Scheduler_Action = Read-HostString "Выберите: [a]добавить, [e]изменить, [d]удалить (введите exit для выхода)" -Valid @("a","e","d") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                     if ($Scheduler_Action -eq "x") {throw "exit"}
 
                     $ScheduleDefault = [PSCustomObject]@{
@@ -3572,7 +3581,7 @@ function Start-Setup {
                     if ($Scheduler_Action -eq "a") {
                         $Schedule = $ScheduleDefault.PSObject.Copy()
                     } else {
-                        $Index = Read-HostInt "Enter the schedule-number to $(if ($Scheduler_Action -eq "e") {"edit"} else {"delete"})" -Min 0 -Max (($SchedulerActual | Measure-Object).Count-1) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                        $Index = Read-HostInt "Номер расписания для $(if ($Scheduler_Action -eq "e") {"изменения"} else {"удаления"})" -Min 0 -Max (($SchedulerActual | Measure-Object).Count-1) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                         $Schedule = ($SchedulerActual | Select-Object -Index $Index).PSObject.Copy()
                         foreach($SetupName in $ScheduleDefault.PSObject.Properties.Name) {if ($Schedule.$SetupName -eq $null){$Schedule | Add-Member $SetupName $ScheduleDefault.$SetupName -Force}}
                     }
@@ -3592,7 +3601,7 @@ function Start-Setup {
                         try {
                             Switch ($SchedulerSetupSteps[$SchedulerSetupStep]) {
                                 "dayofweek" {
-                                    $Schedule.DayOfWeek = Read-HostString -Prompt "Enter on which day of week this schedule activates" -Default $Schedule.DayOfWeek -Valid @("all","*","0","1","2","3","4","5","6") -Mandatory -Characters "0-9\*" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.DayOfWeek = Read-HostString -Prompt "День недели для активации расписания" -Default $Schedule.DayOfWeek -Valid @("all","*","0","1","2","3","4","5","6") -Mandatory -Characters "0-9\*" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     if ($Schedule.DayOfWeek -eq "all") {$Schedule.DayOfWeek = "*"}
                                 }
                                 "name" {
@@ -3600,78 +3609,78 @@ function Start-Setup {
                                     if (-not $Default) {
                                         $NameDefault = "$(if ($Schedule.DayOfWeek -eq "*") {"All"} else {[DayOfWeek]$Schedule.DayOfWeek})"
                                     }
-                                    $Schedule.Name = Read-HostString -Prompt "Enter a title for this schedule" -Default $NameDefault | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.Name = Read-HostString -Prompt "Название расписания" -Default $NameDefault | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "from" {
-                                    $Schedule.From = Read-HostString -Prompt "Enter when this schedule starts" -Default $Schedule.From -Characters "0-9amp: " | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.From = Read-HostString -Prompt "Время начала расписания" -Default $Schedule.From -Characters "0-9amp: " | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $Schedule.From = Get-HourMinStr $Schedule.From
                                 }
                                 "to" {
-                                    $Schedule.To = Read-HostString -Prompt "Enter when this schedule ends" -Default $Schedule.To -Characters "0-9amp: " | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.To = Read-HostString -Prompt "Время окончания расписания" -Default $Schedule.To -Characters "0-9amp: " | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $Schedule.To = Get-HourMinStr $Schedule.To -To
                                 }
                                 "powerprice" {
-                                    $Schedule.PowerPrice = Read-HostString -Prompt "Enter this schedule's powerprice (leave empty for global default)" -Default $Schedule.PowerPrice -Characters "0-9,\.-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.PowerPrice = Read-HostString -Prompt "Тариф на электроэнергию для расписания (пусто — глобальный)" -Default $Schedule.PowerPrice -Characters "0-9,\.-" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     $Schedule.PowerPrice = $Schedule.PowerPrice -replace ",","." -replace "[^0-9\.-]+"
                                 }
                                 "pause" {
-                                    $Schedule.Pause = Read-HostBool -Prompt "Pause miners during this schedule?" -Default $Schedule.Pause | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.Pause = Read-HostBool -Prompt "Ставить майнеры на паузу в это расписание?" -Default $Schedule.Pause | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "enable" {
-                                    $Schedule.Enable = Read-HostBool -Prompt "Enable this schedule?" -Default $Schedule.Enable | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.Enable = Read-HostBool -Prompt "Включить это расписание?" -Default $Schedule.Enable | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "enableupdate" {
-                                    $Schedule.EnableUpdate = Read-HostBool -Prompt "Enable automatic updates? (if EnableUpdateWhenScheduled is set to 1 in config.txt)" -Default $Schedule.EnableUpdate | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.EnableUpdate = Read-HostBool -Prompt "Разрешить автообновление? (если EnableUpdateWhenScheduled=1 в config.txt)" -Default $Schedule.EnableUpdate | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "enableminingheatcontrol" {
-                                    $Schedule.EnableMiningHeatControl = Read-HostString -Prompt "Enable mining heat control (0=off, 1=on, $(if ($Schedule.EnableMiningHeatControl -ne '') {"enter 'clear'"} else {"leave empty"}) for global default)" -Default $Schedule.EnableMiningHeatControl -Valid @("0","1") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.EnableMiningHeatControl = Read-HostString -Prompt "Управление теплом (0=выкл, 1=вкл, $(if ($Schedule.EnableMiningHeatControl -ne '') {"введите 'clear'"} else {"оставьте пустым"}) — глобальное значение)" -Default $Schedule.EnableMiningHeatControl -Valid @("0","1") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "miningheatcontrol" {
                                     $mhc = $null
                                     while ($mhc -eq $null) {
-                                        $Schedule.MiningHeatControl = Read-HostString -Prompt "Adjust heat vs. profit (0=min.heat, 2=max.profit, 3=max.revenue, 5=max.heat, $(if ($Schedule.MiningHeatControl -ne '') {"enter 'clear'"} else {"leave empty"}) for global default)" -Default $Schedule.MiningHeatControl | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                        $Schedule.MiningHeatControl = Read-HostString -Prompt "Баланс тепло/прибыль (0=мин.тепло, 2=макс.прибыль, 3=макс.доход, 5=макс.тепло, $(if ($Schedule.MiningHeatControl -ne '') {"введите 'clear'"} else {"оставьте пустым"}) — глобальное значение)" -Default $Schedule.MiningHeatControl | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                         if ($Schedule.MiningHeatControl -ne "") {
                                             $Schedule.MiningHeatControl = $Schedule.MiningHeatControl -replace ",","."
                                             try {$mhc = [double]$Schedule.MiningHeatControl} catch {}
-                                            if ($mhc -eq $null -or $mhc -lt 0 -or $mhc -gt 5) {Write-Host "Invalid value, please enter a number between 0..5 in steps of 0.1 or leave empty" -ForegroundColor Red;$mhc = $null}
+                                            if ($mhc -eq $null -or $mhc -lt 0 -or $mhc -gt 5) {Write-Host "Неверное значение. Введите число от 0 до 5 с шагом 0.1 или оставьте пустым" -ForegroundColor Red;$mhc = $null}
                                             else {$Schedule.MiningHeatControl = "$([Math]::Round($mhc,1))"}
                                         } else {$mhc = ""}
                                     }
                                 }
                                 "pauserentals" {
-                                    $Schedule.PauseRentals = Read-HostBool -Prompt "Disable all unrented rigs during this schedule?" -Default $Schedule.PauseRentals | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.PauseRentals = Read-HostBool -Prompt "Отключить все неарендованные риги в это расписание?" -Default $Schedule.PauseRentals | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "mrrpricefactor" {
-                                    $Schedule.MRRPriceFactor = Read-HostString -Prompt "Enter a specific price factor for MiningRigRentals during this schedule, $(if ($Schedule.MRRPriceFactor -ne '') {"enter 'clear'"} else {"leave empty"}) for global default)" -Default $Schedule.MRRPriceFactor -Characters "0-9\.," | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.MRRPriceFactor = Read-HostString -Prompt "Коэффициент цены MiningRigRentals для расписания, $(if ($Schedule.MRRPriceFactor -ne '') {"введите 'clear'"} else {"оставьте пустым"}) — глобальное значение)" -Default $Schedule.MRRPriceFactor -Characters "0-9\.," | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                     if ($Schedule.MRRPriceFactor -ne "") {
                                         $Schedule.MRRPriceFactor = $Schedule.MRRPriceFactor -replace ",","."
                                     }
                                 }
                                 "algorithm" {
-                                    $Schedule.Algorithm = Read-HostArray -Prompt "Enter the algorithm you want to mine during this schedule ($(if ($Schedule.Algorithm) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $Schedule.Algorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.Algorithm = Read-HostArray -Prompt "Алгоритмы для майнинга в это расписание ($(if ($Schedule.Algorithm) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $Schedule.Algorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "excludealgorithm" {
-                                    $Schedule.ExcludeAlgorithm = Read-HostArray -Prompt "Enter the algorithm you do want to exclude from this schedule ($(if ($Schedule.ExcludeAlgorithm) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $Schedule.ExcludeAlgorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.ExcludeAlgorithm = Read-HostArray -Prompt "Алгоритмы для исключения из этого расписания ($(if ($Schedule.ExcludeAlgorithm) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $Schedule.ExcludeAlgorithm -Characters "A-Z0-9" -Valid (Get-Algorithms) | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "coinsymbol" {
-                                    $Schedule.CoinSymbol = Read-HostArray -Prompt "Enter the coin symbol you want to mine during this schedule ($(if ($Schedule.CoinSymbol) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $Schedule.CoinSymbol -Characters "\`$A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.CoinSymbol = Read-HostArray -Prompt "Символы монет для майнинга в расписании ($(if ($Schedule.CoinSymbol) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $Schedule.CoinSymbol -Characters "\`$A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "excludecoinsymbol" {
-                                    $Schedule.ExcludeCoinSymbol = Read-HostArray -Prompt "Enter the coin symbol you want to exclude from this schedule ($(if ($Schedule.ExcludeCoinSymbol) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $Schedule.ExcludeCoinSymbol -Characters "\`$A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.ExcludeCoinSymbol = Read-HostArray -Prompt "Символы монет для исключения из расписания ($(if ($Schedule.ExcludeCoinSymbol) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $Schedule.ExcludeCoinSymbol -Characters "\`$A-Z0-9" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "poolname" {
-                                    $Schedule.PoolName = Read-HostArray -Prompt "Enter the pools you want to mine during this schedule ($(if ($Schedule.PoolName) {"enter 'clear'"} else {"leave empty"}) for all)" -Default $Schedule.PoolName -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.PoolName = Read-HostArray -Prompt "Введите пулы для майнинга в этом расписании ($(if ($Schedule.PoolName) {"введите 'clear'"} else {"оставьте пустым"}) для всех)" -Default $Schedule.PoolName -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "excludepoolname" {
-                                    $Schedule.ExcludePoolName = Read-HostArray -Prompt "Enter the pools you do want to exclude from this schedule ($(if ($Schedule.ExcludePoolName) {"enter 'clear'"} else {"leave empty"}) for none)" -Default $Schedule.ExcludePoolName -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $Schedule.ExcludePoolName = Read-HostArray -Prompt "Пулы для исключения из расписания ($(if ($Schedule.ExcludePoolName) {"введите 'clear'"} else {"оставьте пустым, чтобы пропустить"})" -Default $Schedule.ExcludePoolName -Characters "A-Z0-9" -Valid $AvailPools | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "save" {
                                     Write-Host " "
                                     if ($Scheduler_Action -eq "d") {
-                                        if (-not (Read-HostBool -Prompt "Do you really want to delete schedule number ${Index}?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Действительно удалить расписание №${Index}?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                         $SchedulerActual = $SchedulerActual | Where Index -ne $Index
                                     } else {
-                                        if (-not (Read-HostBool -Prompt "Done! Do you want to save the changed values?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Готово! Сохранить изменения?" -Default $True | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                         if ($Index -eq -1) {$SchedulerActual += $Schedule} else {$SchedulerActual[$Index] = $Schedule}
                                     }
 
@@ -3701,7 +3710,7 @@ function Start-Setup {
                                     Set-ContentJson -PathToFile $ConfigFiles["Scheduler"].Path -Data $SchedulerSave > $null
 
                                     Write-Host " "
-                                    Write-Host "Changes written to schedule configuration. " -ForegroundColor Cyan
+                                    Write-Host "Изменения сохранены в планировщике. " -ForegroundColor Cyan
                                                     
                                     $SchedulerSetupStepsDone = $true
                                 }
@@ -3715,7 +3724,7 @@ function Start-Setup {
                             }
                             elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                 Write-Host " "
-                                Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                 Write-Host " "
                                 $SchedulerSetupStepsDone = $true                                               
                             }
@@ -3728,7 +3737,7 @@ function Start-Setup {
                                                 }
                                 $SchedulerSetupStep = $SchedulerSetupSteps.IndexOf($NextSetupStep)
                                 if ($SchedulerSetupStep -lt 0) {
-                                    Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                    Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                     $SchedulerSetupStep = $SchedulerSetupStepBack[$SchedulerSetupStepBack.Count-1];$SchedulerSetupStepBack.RemoveAt($SchedulerSetupStepBack.Count-1)
                                 }
                             }
@@ -3749,7 +3758,7 @@ function Start-Setup {
             $Pool_Name = "MiningRigRentals"
 
             Write-Host " "
-            Write-Host "*** $Pool_Name Configuration ***" -BackgroundColor Green -ForegroundColor Black
+            Write-Host "*** Bitcoin One Hour — Настройка $Pool_Name ***" -BackgroundColor Green -ForegroundColor Black
             Write-HostSetupHints
 
             $MRRSetupDone = $false
@@ -3761,15 +3770,15 @@ function Start-Setup {
 
                 $Run_MRRConfig = $true
                 if (-not $Pool_Config -or -not $Pool_Config.API_Key -or -not $Pool_Config.API_Secret) {
-                    Write-Host "MiningRigRental pool is not configured yet." -ForegroundColor Red
+                    Write-Host "Пул MiningRigRentals ещё не настроен." -ForegroundColor Red
                     Write-Host " "
-                    Write-Host "Please go to pool configuration and make sure that you enter your API-Key and API-Secret." -ForegroundColor Yellow
+                    Write-Host "Перейдите в настройку пулов и укажите API-Key и API-Secret." -ForegroundColor Yellow
                     $Run_MRRConfig = $false
                 }
 
                 if (-not $Run_MRRConfig) {
                     Write-Host " "
-                    Read-HostKey "Press any key to exit MRR config " > $null
+                    Read-HostKey "Нажмите любую клавишу для выхода из настройки MRR " > $null
                     break
                 }
                 
@@ -3785,14 +3794,14 @@ function Start-Setup {
 
                 $p = [console]::ForegroundColor
                 [console]::ForegroundColor = "Cyan"
-                Write-Host "The following rigs are currently created:"
+                Write-Host "Созданы следующие риги:"
                 Write-Host " "
 
                 $Pool_Rigs | Sort-Object -Property name | Format-Table (
-                    @{Label = "Id"; Expression = {$_.id}},
+                    @{Label = "ID"; Expression = {$_.id}},
                     @{Label = "Name"; Expression = {$_.name}},
                     @{Label = "Algorithm"; Expression = {Get-MiningRigRentalAlgorithm $_.type}},
-                    @{Label = "Worker"; Expression = {(([regex]'(?smi)\[([^\]]+)\]').Matches($_.description) | Foreach-Object {$_.Groups[1].Value}) -join ","}},
+                    @{Label = "Воркер"; Expression = {(([regex]'(?smi)\[([^\]]+)\]').Matches($_.description) | Foreach-Object {$_.Groups[1].Value}) -join ","}},
                     @{Label = "X"; Expression = {if (Compare-Object @(([regex]'(?smi)\[([^\]]+)\]').Matches($_.description) | Foreach-Object {$_.Groups[1].Value} | Select-Object -Unique | Sort-Object) $Pool_Workers_Local -IncludeEqual -ExcludeDifferent) {"X"} else {""}}}
                 ) | Out-Host
                 Write-Host " "
@@ -3800,7 +3809,7 @@ function Start-Setup {
                 [console]::ForegroundColor = $p
 
                 try {
-                    $MRR_Action = Read-HostString "Please choose: [d]elete some rigs (enter exit to end MRR config)" -Valid @("d") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                    $MRR_Action = Read-HostString "Выберите: [d] удалить риги (введите exit для выхода)" -Valid @("d") | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                     if ($MRR_Action -eq "x") {throw "exit"}
 
                     [System.Collections.ArrayList]$MRRSetupSteps = @()
@@ -3810,7 +3819,7 @@ function Start-Setup {
 
                     if ($MRR_Action -eq "d") {
                         Write-Host " "
-                        Write-Host "Narrow down your selection:"
+                        Write-Host "Уточните выбор:"
                         Write-Host " "
                         $MRRSetupSteps.AddRange(@("workername","algorithm","rigid")) > $null
                     }
@@ -3825,38 +3834,38 @@ function Start-Setup {
                         try {
                             Switch ($MRRSetupSteps[$MRRSetupStep]) {
                                 "workername" {
-                                    $MRR_Delete_WorkerName = Read-HostArray -Prompt "Select workernames for deletion ($(if ($MRR_Delete_WorkerName.Count) {"enter clear"} else {"leave empty"}) for all, wildcards allowed)" -Valid $Pool_Workers -Default $MRR_Delete_WorkerName -Characters "A-Z0-9\-_" -AllowWildcards | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $MRR_Delete_WorkerName = Read-HostArray -Prompt "Имена воркеров для удаления ($(if ($MRR_Delete_WorkerName.Count) {"введите 'clear'"} else {"оставьте пустым"}) для всех, допускаются подстановочные символы)" -Valid $Pool_Workers -Default $MRR_Delete_WorkerName -Characters "A-Z0-9\-_" -AllowWildcards | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "algorithm" {
                                     $Valid_Rigs = @($Pool_Rigs | Where-Object {-not $MRR_Delete_WorkerName.Count -or $_.description -match "\[($($MRR_Delete_WorkerName -join "|"))\]"} | Select-Object)
                                     $Valid_Algorithms = @($Valid_Rigs | Foreach-Object {Get-Algorithm $_.type} | Select-Object -Unique)
                                     $MRR_Delete_Algorithms = @($MRR_Delete_Algorithms | Where-Object {$Valid_Algorithms -contains "$(Get-Algorithm $_)"} | Select-Object)
-                                    $MRR_Delete_Algorithms = Read-HostArray -Prompt "Select algorithms for deletion ($(if ($MRR_Delete_Algorithms.Count) {"enter clear"} else {"leave empty"}) for all, wildcards allowed)" -Valid $Valid_Algorithms -Default $MRR_Delete_Algorithms -AllowWildcards | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $MRR_Delete_Algorithms = Read-HostArray -Prompt "Алгоритмы для удаления ($(if ($MRR_Delete_Algorithms.Count) {"введите 'clear'"} else {"оставьте пустым"}) для всех, допускаются подстановочные символы)" -Valid $Valid_Algorithms -Default $MRR_Delete_Algorithms -AllowWildcards | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "rigid" {
                                     $Valid_Rigs = @($Pool_Rigs | Where-Object {(-not $MRR_Delete_WorkerName.Count -or $_.description -match "\[($($MRR_Delete_WorkerName -join "|"))\]") -and (-not $MRR_Delete_Algorithms.Count -or $MRR_Delete_Algorithms -contains "$(Get-Algorithm $_.type)")} | Select-Object)
                                     $Valid_RigIds = @($Valid_Rigs | Select-Object -ExpandProperty id -Unique)
                                     $MRR_Delete_RigIds = @($MRR_Delete_RigIds | Where-Object {$Valid_RigIds -contains $_} | Select-Object)
-                                    $MRR_Delete_RigIds = Read-HostArray -Prompt "Select rig ids for deletion ($(if ($MRR_Delete_RigIds.Count) {"enter clear"} else {"leave empty"}) for all)" -Valid $Valid_RigIds -Default $MRR_Delete_RigIds | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
+                                    $MRR_Delete_RigIds = Read-HostArray -Prompt "ID ригов для удаления ($(if ($MRR_Delete_RigIds.Count) {"введите clear"} else {"оставьте пустым"}) для всех)" -Valid $Valid_RigIds -Default $MRR_Delete_RigIds | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_}
                                 }
                                 "save" {
                                     Write-Host " "
                                     if ($MRR_Action -eq "d") {
                                         $Valid_Rigs = @($Pool_Rigs | Where-Object {(-not $MRR_Delete_WorkerName.Count -or $_.description -match "\[($($MRR_Delete_WorkerName -join "|"))\]") -and (-not $MRR_Delete_Algorithms.Count -or $MRR_Delete_Algorithms -contains "$(Get-Algorithm $_.type)") -and (-not $MRR_Delete_RigIds.Count -or $MRR_Delete_RigIds -contains $_.id)} | Select-Object)
-                                        Write-Host "You have selected the following rig ids for deletion:"
-                                        Write-Host "$(if ($Valid_Rigs.Count) {($Valid_Rigs | Select-Object -ExpandProperty id | Sort-Object) -join ","} else {"-- none --"})"
+                                        Write-Host "Выбраны следующие ID ригов для удаления:"
+                                        Write-Host "$(if ($Valid_Rigs.Count) {($Valid_Rigs | Select-Object -ExpandProperty id | Sort-Object) -join ","} else {"-- нет --"})"
                                         Write-Host " "
 
                                         if (-not $Valid_Rigs.Count) {throw "cancel"}
 
-                                        if (-not (Read-HostBool -Prompt "Do you really want to delete these rigs?" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
+                                        if (-not (Read-HostBool -Prompt "Действительно удалить эти риги?" | Foreach-Object {if ($Controls -icontains $_) {throw $_};$_})) {throw "cancel"}
                                         try {
                                             $Result = Invoke-MiningRigRentalRequest "/rig/$(($Valid_Rigs | Select-Object -ExpandProperty id | Sort-Object) -join ";")" $Pool_Config.API_Key $Pool_Config.API_Secret -method "DELETE" -Timeout 60
                                         } catch {
-                                            Write-Log -Level Warn "Unable to delete MRR: $($_.Exception.Message)"
+                                            Write-Log -Level Warn "Не удалось удалить MRR: $($_.Exception.Message)"
                                         }
                                         Write-Host " "
-                                        Write-Host "Rigs deleted. " -ForegroundColor Cyan
+                                        Write-Host "Риги удалены. " -ForegroundColor Cyan
                                     }
                                                     
                                     $MRRSetupStepsDone = $true
@@ -3871,7 +3880,7 @@ function Start-Setup {
                             }
                             elseif (@("exit","cancel") -icontains $_.Exception.Message) {
                                 Write-Host " "
-                                Write-Host "Cancelled without changing the configuration" -ForegroundColor Red
+                                Write-Host "Отменено. Конфигурация не изменена." -ForegroundColor Red
                                 Write-Host " "
                                 $MRRSetupStepsDone = $true                                               
                             }
@@ -3884,7 +3893,7 @@ function Start-Setup {
                                                 }
                                 $MRRSetupStep = $MRRSetupSteps.IndexOf($NextSetupStep)
                                 if ($MRRSetupStep -lt 0) {
-                                    Write-Log -Level Error "Unknown goto command `"$NextSetupStep`". You should never reach here. Please open an issue on github.com"
+                                    Write-Log -Level Error "Неизвестная команда goto `"$NextSetupStep`". Вы не должны были сюда попасть. Сообщите об ошибке на github.com"
                                     $MRRSetupStep = $MRRSetupStepBack[$MRRSetupStepBack.Count-1];$MRRSetupStepBack.RemoveAt($MRRSetupStepBack.Count-1)
                                 }
                             }

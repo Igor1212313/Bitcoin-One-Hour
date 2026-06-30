@@ -1,9 +1,9 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 id="title" data-navbaractive="navdashboard" class="h2">Dashboard</h1><span id="country--data"></span><span id="country--flag"></span>
+    <h1 id="title" data-navbaractive="navdashboard" class="h2">Панель</h1><span id="country--data"></span><span id="country--flag"></span>
 </div>
 
-<h3 id="h-miners" class="h-selector">Running Miners on <span class="workername"></span> <a href="#" id="pauseminers" class="btn btn-primary">Pause / Restart</a> <a href="#" id="lockminers" class="btn btn-primary">Lock / Unlock</a> <a href="#" id="reboot" class="btn btn-danger">Reboot</a></h3>
+<h3 id="h-miners" class="h-selector">Работающие майнеры на <span class="workername"></span> <a href="#" id="pauseminers" class="btn btn-primary">Пауза / Продолжить</a> <a href="#" id="lockminers" class="btn btn-primary">Блокировка / Разблокировка</a> <a href="#" id="reboot" class="btn btn-danger">Reboot</a></h3>
 <table id="miners" class="bootstrap-table-init table mb-4"
        data-url="/runningminers"
        data-response-handler="formatRunningMiners"
@@ -27,7 +27,7 @@
             <th data-field="tPrimaryAlgorithm" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Algo</th>
             <th data-field="tPrimaryHashRateLive" data-sortable="true" data-formatter="formatHashRateValue">Speed</th>
             <th data-field="tPrimaryHashRate" data-sortable="true" data-formatter="formatHashRateValue" data-filter-stric-search="true">Benched</th>
-            <th data-field="tPrimaryShares" data-align="right">A/R/S</th>
+            <th data-field="tPrimaryShares" data-align="right">П/О/Д</th>
             <th data-field="tPrimaryBLK" data-sortable="true" data-formatter="formatBLK" data-align="right">TTF</th>
             <th data-field="tActive" data-align="right" data-sortable="true" data-sorter="sortRunningMinersByActive">Active</th>
             <th data-field="tDonator" data-sortable="true">Mines</th>
@@ -36,7 +36,7 @@
 </table>
 
 <div id="remoteworkersandminers">
-    <h3 class="mt-4 h-selector" id="h-remoteworkers">Remote Workers <a href="#" id="resetworkers" class="btn btn-primary">Delete Offline Workers</a></h3>
+    <h3 class="mt-4 h-selector" id="h-remoteworkers">Удалённые воркеры <a href="#" id="resetworkers" class="btn btn-primary">Удалить офлайн-воркеры</a></h3>
     <table id="remoteworkers" class="bootstrap-table-init table mb-4"
            data-url="/remoteminers"
            data-response-handler="formatRemoteWorkers"
@@ -53,17 +53,17 @@
                 <th data-field="worker" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Name</th>
                 <th data-field="status" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Status</th>
                 <th data-field="tMachine" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Machine</th>
-                <th data-field="tLastSeen" data-sortable="true" data-sorter="sortRemoteWorkersByLastSeen">Last seen</th>
+                <th data-field="tLastSeen" data-sortable="true" data-sorter="sortRemoteWorkersByLastSeen">Последний раз</th>
                 <th data-field="tUptime" data-sortable="true" data-sorter="sortRemoteWorkersByUptime">Uptime</th>
                 <th data-field="tVersion" data-sortable="true">Version</th>
                 <th data-field="tProfit" data-align="right" data-sortable="true" data-formatter="formatProfit">Profit</th>
                 <th data-field="tPowerDraw" data-align="right" data-sortable="true" data-formatter="formatPower">Power</th>
-                <th data-field="tMaxTemp" data-align="right" data-sortable="true " data-title-tooltip="Maximum temperature in °C">max °C</th>
+                <th data-field="tMaxTemp" data-align="right" data-sortable="true " data-title-tooltip="Максимальная температура в °C">макс. °C</th>
             </tr>
         </thead>
     </table>
 
-    <h3 id="h-remoteminers" class="mt-4 h-selector">Remote Miners</h3>
+    <h3 id="h-remoteminers" class="mt-4 h-selector">Удалённые майнеры</h3>
     <table id="remoteminers" class="bootstrap-table-init table mb-4"
            data-url="/remoteminers?mode=miners"
            data-response-handler="formatRemoteMiners"
@@ -88,7 +88,7 @@
                 <th data-field="tPrimaryAlgorithm" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Algo</th>
                 <th data-field="tPrimaryHashRateLive" data-sortable="true" data-formatter="formatHashRateValue">Speed</th>
                 <th data-field="tPrimaryHashRate" data-sortable="true" data-formatter="formatHashRateValue" data-filter-stric-search="true">Benched</th>
-                <th data-field="tPrimaryShares" data-align="right">Acc/Rej</th>
+                <th data-field="tPrimaryShares" data-align="right">Прин/Откл</th>
                 <th data-field="tPrimaryBLK" data-sortable="true" data-formatter="formatBLK" data-align="right">TTF</th>
                 <th data-field="tActive" data-align="right" data-sortable="true" data-sorter="sortRemoteMinersByActive">Active</th>
                 <th data-field="tDonator" data-sortable="true">Mines</th>
@@ -99,7 +99,7 @@
 </div>
 
 <div id="devicestatus">
-    <h3 class="mt-4 h-selector" id="h-devices">Device Status</h3>
+    <h3 class="mt-4 h-selector" id="h-devices">Состояние устройств</h3>
     <table id="devices" class="bootstrap-table-init table"
            data-url="/devices"
            data-response-handler="formatDevices"
@@ -110,29 +110,29 @@
            data-detail-formatter="detailFormatter">
         <thead>
             <tr>
-                <th data-field="Name" data-sortable="true" data-title-tooltip="The name, Rainbowminer uses to identify this device">Name</th>
-                <th data-field="Vendor" data-sortable="true" data-title-tooltip="Vendor of the device">Vendor</th>
-                <th data-field="Model" data-sortable="true" data-title-tooltip="Modelname of the device">Model</th>
-                <th data-field="tMemory" data-sortable="true" data-title-tooltip="Memory on the device in GB" data-formatter="formatDevicesMemory">Mem</th>
-                <th data-field="tTemperature" data-sortable="true" data-title-tooltip="Current temperature in °C" data-formatter="formatDevicesTemperature">°C</th>
-                <th data-field="tTemperatureMax" data-sortable="true" data-title-tooltip="Maximum temperature in °C" data-formatter="formatDevicesTemperature">max °C</th>
-                <th data-field="tFanSpeed" data-sortable="true" data-title-tooltip="Current fan speed in %" data-formatter="formatDevicesPercent">Fan</th>
-                <th data-field="tPowerDraw" data-sortable="true" data-title-tooltip="Current power draw in watt" data-formatter="formatPower">Power</th>
-                <th data-field="tClock" data-sortable="true" data-title-tooltip="Current GPU clock in MHz" data-formatter="formatDevicesClock">Clock</th>
-                <th data-field="tClockMem" data-sortable="true" data-title-tooltip="Current memory clock in MHz" data-formatter="formatDevicesClock">Memclk</th>
-                <th data-field="tPowerLimitPercent" data-sortable="true" data-title-tooltip="Current power limit in %" data-formatter="formatDevicesPercent">PL</th>
+                <th data-field="Name" data-sortable="true" data-title-tooltip="Имя, которое Bitcoin One Hour использует для идентификации устройства">Name</th>
+                <th data-field="Vendor" data-sortable="true" data-title-tooltip="Производитель устройства">Vendor</th>
+                <th data-field="Model" data-sortable="true" data-title-tooltip="Модель устройства">Model</th>
+                <th data-field="tMemory" data-sortable="true" data-title-tooltip="Память устройства в ГБ" data-formatter="formatDevicesMemory">Mem</th>
+                <th data-field="tTemperature" data-sortable="true" data-title-tooltip="Текущая температура в °C" data-formatter="formatDevicesTemperature">°C</th>
+                <th data-field="tTemperatureMax" data-sortable="true" data-title-tooltip="Максимальная температура в °C" data-formatter="formatDevicesTemperature">макс. °C</th>
+                <th data-field="tFanSpeed" data-sortable="true" data-title-tooltip="Текущая скорость вентилятора в %" data-formatter="formatDevicesPercent">Fan</th>
+                <th data-field="tPowerDraw" data-sortable="true" data-title-tooltip="Текущее энергопотребление в ваттах" data-formatter="formatPower">Power</th>
+                <th data-field="tClock" data-sortable="true" data-title-tooltip="Текущая частота GPU в МГц" data-formatter="formatDevicesClock">Clock</th>
+                <th data-field="tClockMem" data-sortable="true" data-title-tooltip="Текущая частота памяти в МГц" data-formatter="formatDevicesClock">Memclk</th>
+                <th data-field="tPowerLimitPercent" data-sortable="true" data-title-tooltip="Текущий лимит мощности в %" data-formatter="formatDevicesPercent">PL</th>
             </tr>
         </thead>
     </table>
 </div>
 
 <div id="sysinfo">
-    <h3 class="mt-4 h-selector" id="h-sysinfoboxes">System Information</h3>
+    <h3 class="mt-4 h-selector" id="h-sysinfoboxes">Системная информация</h3>
     <div id="sysinfoboxes" class="card-deck"></div>
 </div>
 
 <div id="balances">
-    <h3 class="mt-4 h-selector" id="h-balanceboxes">Balances <a href="#" id="updatebalance" class="btn btn-primary">Update</a></h3>
+    <h3 class="mt-4 h-selector" id="h-balanceboxes">Балансы <a href="#" id="updatebalance" class="btn btn-primary">Update</a></h3>
     <div id="balanceboxes">
         <div id="balanceboxes--pools" class="card-deck"></div>
         <div id="balanceboxes--wallets" class="card-deck"></div>
@@ -204,7 +204,7 @@ $(function () {
         $.ajax({
             url: '/resetworkers', success: function (result) {
                 document.querySelector('.modal-body').innerHTML = result;
-                document.querySelector('.modal-title').textContent = 'Reset Workers';
+                document.querySelector('.modal-title').textContent = 'Сброс воркеров';
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
             }
@@ -213,7 +213,7 @@ $(function () {
 
     $("#reboot").click(function (event) {
         event.stopPropagation()
-        if (confirm("Do you really want to reboot this machine?")) {
+        if (confirm("Действительно перезагрузить эту машину?")) {
             $.ajax({
                 url: '/reboot', success: function (result) {
                     document.querySelector('.modal-body').innerHTML = result;
@@ -229,8 +229,8 @@ $(function () {
         event.stopPropagation()
         $.ajax({
             url: '/updatebalance', success: function (result) {
-                document.querySelector('.modal-body').innerHTML = 'The balances will be updated as soon as possible';
-                document.querySelector('.modal-title').textContent = 'Update Balance';
+                document.querySelector('.modal-body').innerHTML = 'Балансы будут обновлены как можно скорее';
+                document.querySelector('.modal-title').textContent = 'Обновление баланса';
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
             }
@@ -272,7 +272,7 @@ $(function () {
             url: '/sysinfo', success: function (result) {
                 $("#sysinfoboxes").empty();
                 if (typeof result.CpuLoad !== "undefined") {
-                    $("#sysinfoboxes").append(sysinfo_template({name: "CPU-Load:", value: result.CpuLoad}));
+                    $("#sysinfoboxes").append(sysinfo_template({name: "Загрузка CPU:", value: result.CpuLoad}));
                 }
                 if (typeof result.Memory !== "undefined") {
                     $("#sysinfoboxes").append(sysinfo_template({name: "RAM:", value: result.Memory.UsedGB + '/' + result.Memory.TotalGB + ' GB (' + result.Memory.UsedPercent + '%)'}));
@@ -308,11 +308,11 @@ $(function () {
                         if (boxes_ix[item.Name] === undefined) {
                             boxes_ix[item.Name] = boxes.length;
                             if (item.BaseName == "Total") {
-                                boxes.push({ basename: item.BaseName, name: "Total Balance", balances: {}, invalues: {}, digits: {}, total: true, invalues_strings: [] });
+                                boxes.push({ basename: item.BaseName, name: "Общий баланс", balances: {}, invalues: {}, digits: {}, total: true, invalues_strings: [] });
                             } else if (item.BaseName == "TotalPools") {
-                                boxes.push({ basename: item.BaseName, name: "Total Balance From Pools", balances: {}, invalues: {}, digits: {}, total: true, invalues_strings: [] });
+                                boxes.push({ basename: item.BaseName, name: "Общий баланс с пулов", balances: {}, invalues: {}, digits: {}, total: true, invalues_strings: [] });
                             } else if (item.BaseName == "TotalWallets") {
-                                boxes.push({ basename: item.BaseName, name: "Total Balance From Wallets", balances: {}, invalues: {}, digits: {}, total: true, invalues_strings: [] });
+                                boxes.push({ basename: item.BaseName, name: "Общий баланс с кошельков", balances: {}, invalues: {}, digits: {}, total: true, invalues_strings: [] });
                             } else {
                                 boxes.push({ basename: item.BaseName, name: item.Name, balances: {}, invalues: {}, digits: {}, earnings: 0, invalues_strings: [] });
                             }
@@ -656,9 +656,9 @@ function detailFormatterRemoteWorkers(index, row) {
     var selcur = getSelectedCurrency()
     //console.log(row);
     var html = [];
-    html.push("<strong>Running Miners on "+row.worker+"</strong>");
+    html.push("<strong>Работающие майнеры на "+row.worker+"</strong>");
     html.push("<table class='table table-responsive table-details'>");
-    html.push("<thead><tr><th><div class='th-inner'>Name</div></th><th><div class='th-inner'>Algorithm</div></th><th><div class='th-inner'>Pool</div></th><th><div class='th-inner'>Coin</div></th><th><div class='th-inner'>Currency</div></th><th><div class='th-inner'>Device</div></th><th><div class='th-inner'>Profit</div></th><th><div class='th-inner'>Speed</div></th><th><div class='th-inner'>Benched</div></th><th><div class='th-inner'>Power</div></th><th><div class='th-inner'>Active</div></th><th><div class='th-inner'>Mines</div></th></tr></thead>");
+    html.push("<thead><tr><th><div class='th-inner'>Name</div></th><th><div class='th-inner'>Алгоритм</div></th><th><div class='th-inner'>Pool</div></th><th><div class='th-inner'>Coin</div></th><th><div class='th-inner'>Валюта</div></th><th><div class='th-inner'>Device</div></th><th><div class='th-inner'>Profit</div></th><th><div class='th-inner'>Speed</div></th><th><div class='th-inner'>Benched</div></th><th><div class='th-inner'>Power</div></th><th><div class='th-inner'>Active</div></th><th><div class='th-inner'>Mines</div></th></tr></thead>");
     jQuery.each(row.data, function (key, value) {
         html.push('<tr>');
         html.push('<td>' + value.Name + '</td>');

@@ -1,12 +1,12 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-  <h1 id="title" data-navbaractive="navocprofiles" class="h2">Overclocking Profiles</h1>
+  <h1 id="title" data-navbaractive="navocprofiles" class="h2">Профили разгона</h1>
 </div>
 <p>All overclocking profiles, defined in ocprofiles.config.txt</p>
 
 <div class="d-flex align-items-center">
     <div class="m-2">
-        <a href="#" id="applyoc" class="btn btn-primary"> Apply OC </a>
+        <a href="#" id="applyoc" class="btn btn-primary"> Применить разгон </a>
     </div>
 </div>
 
@@ -28,15 +28,15 @@
 >
   <thead>
       <tr>
-          <th data-field="Name" data-sortable="true" data-filter-control="select" data-filter-strict-search="true" data-title-tooltip="The name, Rainbowminer uses to identify this profile">Profile</th>
-          <th data-field="Device" data-sortable="true" data-filter-control="select" data-filter-strict-search="true" data-title-tooltip="Device (name, pcie, id) that profile applies to">Device</th>
-          <th data-field="tPowerLimit" data-sortable="true" data-align="right" data-title-tooltip="Powerlimit %" data-formatter="formatOCProfilesPowerLimit">Power</th>
-          <th data-field="tClockCore" data-sortable="true" data-align="right" data-title-tooltip="GPU core clock boost in MHz" data-sorter="sortOCProfilesStarsAndNumbers">Core</th>
-          <th data-field="tClockMem" data-sortable="true" data-align="right" data-title-tooltip="Memory clock boost in MHz" data-sorter="sortOCProfilesStarsAndNumbers">Memory</th>
-          <th data-field="tLockClockCore" data-sortable="true" data-align="right" data-title-tooltip="Lock GPU clock in MHz" data-sorter="sortOCProfilesStarsAndNumbers">LockCore</th>
-          <th data-field="tLockClockMem" data-sortable="true" data-align="right" data-title-tooltip="Lock Memory clock in MHz" data-sorter="sortOCProfilesStarsAndNumbers">LockMemory</th>
-          <th data-field="tLockVoltagePoint" data-sortable="true" data-align="right" data-title-tooltip="Lock voltage point" data-sorter="sortOCProfilesStarsAndNumbers">LockVoltage</th>
-          <th data-field="tThermalLimit" data-sortable="true" data-align="right" data-title-tooltip="Thermal limit temperature in °C" data-formatter="formatOCProfilesTemperature">Temp.</th>
+          <th data-field="Name" data-sortable="true" data-filter-control="select" data-filter-strict-search="true" data-title-tooltip="Имя, которое Bitcoin One Hour использует для идентификации профиля">Profile</th>
+          <th data-field="Device" data-sortable="true" data-filter-control="select" data-filter-strict-search="true" data-title-tooltip="Устройство (имя, pcie, id) для профиля">Device</th>
+          <th data-field="tPowerLimit" data-sortable="true" data-align="right" data-title-tooltip="Лимит мощности %" data-formatter="formatOCProfilesPowerLimit">Power</th>
+          <th data-field="tClockCore" data-sortable="true" data-align="right" data-title-tooltip="Разгон частоты ядра GPU в МГц" data-sorter="sortOCProfilesStarsAndNumbers">Core</th>
+          <th data-field="tClockMem" data-sortable="true" data-align="right" data-title-tooltip="Разгон частоты памяти в МГц" data-sorter="sortOCProfilesStarsAndNumbers">Memory</th>
+          <th data-field="tLockClockCore" data-sortable="true" data-align="right" data-title-tooltip="Фиксация частоты GPU в МГц" data-sorter="sortOCProfilesStarsAndNumbers">Фикс.ядро</th>
+          <th data-field="tLockClockMem" data-sortable="true" data-align="right" data-title-tooltip="Фиксация частоты памяти в МГц" data-sorter="sortOCProfilesStarsAndNumbers">Фикс.пам.</th>
+          <th data-field="tLockVoltagePoint" data-sortable="true" data-align="right" data-title-tooltip="Точка фиксации напряжения" data-sorter="sortOCProfilesStarsAndNumbers">Фикс.U</th>
+          <th data-field="tThermalLimit" data-sortable="true" data-align="right" data-title-tooltip="Предельная температура в °C" data-formatter="formatOCProfilesTemperature">Темп.</th>
       </tr>
   </thead>
 </table>
@@ -51,7 +51,7 @@ $(function() {
 
     $("#applyoc").click(function () {
         $('.modal-body').load('/applyoc', function () {
-            $('.modal-title').text('Overclocking Profiles will be applied');
+            $('.modal-title').text('Профили разгона will be applied');
             var myModal = new bootstrap.Modal(document.getElementById('myModal'));
             myModal.show();
         });

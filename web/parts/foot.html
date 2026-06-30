@@ -52,8 +52,8 @@ $(function () {
     $("#updatenow").click(function () {
         $.ajax({
             url: '/update', success: function (result) {
-                $('.modal-body').text('Rainbowminer will be updated to Version '+remoteversion+'. Please be patient!');
-                $('.modal-title').text('Update started');
+                $('.modal-body').text('Bitcoin One Hour будет обновлён до версии '+remoteversion+'. Подождите...');
+                $('.modal-title').text('Обновление запущено');
                 $('#myModal').modal({ show: true });
                 $('#updatemsg').hide();
             }
@@ -151,7 +151,7 @@ $(function () {
             remoteversion = formatVersion(cfg.RemoteVersion)
             $('#version').text('v' + version)
             if (version < remoteversion) {
-                $('#updatelink').attr({ "title": 'Show info about release v' + remoteversion, "href": cfg.ManualURI }).text('v' + remoteversion)
+                $('#updatelink').attr({ "title": 'Информация о выпуске v' + remoteversion, "href": cfg.ManualURI }).text('v' + remoteversion)
                 $('#updatemsg-inner').show()
             } else {
                 $('#updatemsg-inner').hide()

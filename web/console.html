@@ -15,7 +15,7 @@
 </div>
 
 <div id="miners">
-    <h3 class="mt-4 h-selector" id="h-minerboxes">Running Miners</a></h3>
+    <h3 class="mt-4 h-selector" id="h-minerboxes">Работающие майнеры</a></h3>
     <div id="minerboxes" class="card-deck"></div>
 </div>
 
@@ -77,7 +77,7 @@ $(function () {
                         cmdkey = $(this).attr('key')
                         var confirm_msg = "";
                         if (cmdkey == "CTRL-U") { confirm_msg = "Careful!\nUpdating to the latest pre-release is NOT without risk.\nDo you really want to proceed?" }
-                        else if (cmdkey == "X") { confirm_msg = "Really stop RainbowMiner now?" }
+                        else if (cmdkey == "X") { confirm_msg = "Действительно остановить Bitcoin One Hour сейчас?" }
                         if (confirm_msg != "") {
                             if (!confirm(confirm_msg))
                                 return false;

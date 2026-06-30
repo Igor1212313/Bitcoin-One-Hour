@@ -10,26 +10,26 @@ function timeSince(date) {
   var seconds = Math.max(Math.floor((new Date() - date) / 1000),0);
   var interval = Math.floor(seconds / 31536000);
   if (interval > 1) {
-    return interval + " years ago";
+    return interval + " лет назад";
   }
   interval = Math.floor(seconds / 2592000);
   if (interval > 1) {
-    return interval + " months ago";
+    return interval + " мес. назад";
   }
   interval = Math.floor(seconds / 86400);
   if (interval > 1) {
-    return interval + " days ago";
+    return interval + " дн. назад";
   }
   interval = Math.floor(seconds / 3600);
   if (interval > 1) {
-     return interval + " hours ago";
+     return interval + " ч. назад";
   }
 
   interval = Math.floor(seconds / 60);
   if (interval > 1) {
-    return interval + " minutes ago";
+    return interval + " мин. назад";
   }
-  return Math.floor(seconds) + " seconds ago";
+  return Math.floor(seconds) + " сек. назад";
 }
 
 function formatHashRateValue(value) {
@@ -80,7 +80,7 @@ function formatMinerHashRatesValues(value) {
 }
 
 function formatPower(value) {
-  if (typeof value == "undefined" || value < 0) return "N/A"
+  if (typeof value == "undefined" || value < 0) return "Н/Д"
   return value + " W"
 }
 
@@ -167,25 +167,25 @@ function formatBLK(data) {
     if (!data) return "&infin;"
     data = 86400 / data
     if (data >= 86400) {
-        if (data >= 31536000) {data = "&gt;1 y"}
-        else if (data >= 15768000) {data = "&gt;6 mo"}
-        else if (data >= 2628000) {data = "&gt;1 mo"}
-        else if (data >= 604800) {data = "&gt;1 w"}
+        if (data >= 31536000) {data = "&gt;1 г"}
+        else if (data >= 15768000) {data = "&gt;6 мес"}
+        else if (data >= 2628000) {data = "&gt;1 мес"}
+        else if (data >= 604800) {data = "&gt;1 нед"}
         else {
             data /= 86400
-            data = data.toFixed(1) + " d"
+            data = data.toFixed(1) + " д"
         }
     }
     else if (data >= 3600) {
         data /= 3600
-        data = data.toFixed(1) + " h"
+        data = data.toFixed(1) + " ч"
     }
     else if (data >= 60) {
         data /= 60
-        data = data.toFixed(1) + " m"
+        data = data.toFixed(1) + " м"
     }
     else {
-        data = data.toFixed(1) + " s"
+        data = data.toFixed(1) + " с"
     }
 
     return data.replace(".0 ","&nbsp;").replace(" ","&nbsp;")
@@ -212,10 +212,10 @@ function detailFormatter(index, row) {
 
 function formatBytes(bytes) {
   decimals = 2
-  if(bytes == 0) return '0 Bytes';
+  if(bytes == 0) return '0 байт';
   var k = 1024,
     dm = decimals || 2,
-    sizes = ['Bytes', 'KB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'],
+    sizes = ['байт', 'KB', 'MB', 'GB', 'TB', 'PB', 'EB', 'ZB', 'YB'],
     i = Math.floor(Math.log(bytes) / Math.log(k));
   return parseFloat((bytes / Math.pow(k, i)).toFixed(dm)) + ' ' + sizes[i];
 }

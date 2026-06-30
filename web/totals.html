@@ -1,12 +1,12 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 id="title" data-navbaractive="navtotals" class="h2">Pool Calculated Totals</h1>
+    <h1 id="title" data-navbaractive="navtotals" class="h2">Расчётные итоги пулов</h1>
 </div>
 <p>List of calculated totals - compare these values to real profits at pools and adjust penalties, accordingly</p>
 
 <div class="d-flex align-items-center">
     <div class="m-2">
-        <a href="/totalscsv" id="downloadtotals" class="btn btn-primary">Download as CSV</a>
+        <a href="/totalscsv" id="downloadtotals" class="btn btn-primary">Скачать CSV</a>
     </div>
     <div class="m-2">
         <a href="#" id="resettotals" class="btn btn-danger">Reset all totals</a>
@@ -32,7 +32,7 @@
        data-detail-formatter="detailFormatter">
     <thead>
         <tr>
-            <th data-field="Pool" data-sortable="true" data-filter-control="select" data-footer-formatter="formatTotalFooter">Poolname</th>
+            <th data-field="Pool" data-sortable="true" data-filter-control="select" data-footer-formatter="formatTotalFooter">Имя пула</th>
             <th data-field="Profit" data-align="right" data-sortable="true" data-formatter="formatPricesBTC" data-footer-formatter="formatEarningsFooter">Profit</th>
             <th data-field="Cost" data-align="right" data-sortable="true" data-formatter="formatPricesBTC" data-footer-formatter="formatEarningsFooter">Cost</th>
             <th data-field="tPower" data-align="right" data-sortable="true" data-formatter="formatPower" data-footer-formatter="formatPowerFooter">Power</th>

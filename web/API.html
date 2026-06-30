@@ -14,257 +14,257 @@
         }
     </style>
 
-    <h1>RainbowMiner API</h1>
+    <h1>API Bitcoin One Hour</h1>
 
     API data is available at <span id="res">http://localhost:4000/&lt;resource&gt;</span>
 
     <fieldset>
-        <legend>Common Resources</legend>
+        <legend>Общие ресурсы</legend>
 
         <h3>Version</h3>
         <a href="/version">/version</a>
-        <p>Returns the version number of RainbowMiner.</p>
+        <p>Возвращает номер версии Bitcoin One Hour.</p>
 
         <h3>Info</h3>
         <a href="/info">/info</a>
-        <p>Small configuration info for localhost display.</p>
+        <p>Краткая конфигурация для отображения на localhost.</p>
 
-        <h3>System Info</h3>
+        <h3>Системная информация</h3>
         <a href="/sysinfo">/sysinfo</a>
-        <p>Hardwareinformation summary: CPU load, memory and harddisk usage</p>
+        <p>Сводка по железу: загрузка CPU, память и диск</p>
 
-        <h3>CPU Info</h3>
+        <h3>Информация о CPU</h3>
         <a href="/cpuinfo">/cpuinfo</a>
-        <p>Information about the rig CPU</p>
+        <p>Информация о CPU рига</p>
 
-        <h3>Remote IP</h3>
+        <h3>Внешний IP</h3>
         <a href="/remoteip">/remoteip</a>
-        <p>Show information about your rigs external ip, country and continent.</p>
+        <p>Внешний IP рига, страна и континент.</p>
 
         <h3>Config</h3>
         <a href="/config">/config</a>
-        <p>Shows the full configuration for the running script, after all variable substitution and pool entries are added</p>
+        <p>Полная конфигурация работающего скрипта после подстановки переменных и добавления пулов</p>
 
-        <h3>Load Config</h3>
+        <h3>Загрузить конфиг</h3>
         <a href="/loadconfig">/loadconfig?ConfigName=&lt;nameprefix of config file&gt;</a>
-        <p>Returns the JSON encoded contents of a specific config file in folder .\Config (config, pools, devices, ...)</p>
+        <p>JSON-содержимое файла конфигурации из папки .\Config (config, pools, devices, ...)</p>
 
-        <h3>Save Config</h3>
+        <h3>Сохранить конфиг</h3>
         <a href="/saveconfig">/saveconfig</a>
-        <p>Save values into a specific config file. Send the data as POST request. Parameter ConfigFile needs to contain the nameprefix of the config file.</p>
+        <p>Сохранить значения в файл конфигурации. POST-запрос. ConfigFile — префикс имени файла.</p>
 
         <h3>setup.json</h3>
         <a href="/setup.json">/setup.json</a>
-        <p>Download a setup.json - put this file into the RainbowMiner root folder, before first start.</p>
+        <p>Скачать setup.json — поместите этот файл в корневую папку Bitcoin One Hour перед первым запуском.</p>
 
-        <h3>Computer Stats</h3>
+        <h3>Статистика компьютера</h3>
         <a href="/computerstats">/computerstats</a>
-        <p>Shows current computer stats</p>
+        <p>Текущая статистика компьютера</p>
 
-        <h3>System Uptime</h3>
+        <h3>Аптайм системы</h3>
         <a href="/systemuptime">/systemuptime</a>
-        <p>Shows Windows/Linux uptime since last boot</p>
+        <p>Аптайм Windows/Linux с последней загрузки</p>
 
-        <h3>RainbowMiner Uptime</h3>
+        <h3>Аптайм Bitcoin One Hour</h3>
         <a href="/uptime">/uptime</a>
-        <p>Shows RainbowMiner uptime since last start (restart and update are ignored)</p>
+        <p>Показывает аптайм Bitcoin One Hour с последнего запуска (перезапуск и обновление не учитываются)</p>
 
         <h3>Rates</h3>
         <a href="/rates">/rates</a>
-        <p>Shows current bitcoin exchange rates</p>
+        <p>Текущие курсы обмена Bitcoin</p>
 
     </fieldset><fieldset>
-        <legend>Miner Resources</legend>
+        <legend>Ресурсы майнеров</legend>
 
         <h3>Miner</h3>
         <a href="/miners">/miners</a>
-        <p>Dump of the $Miners variable</p>
+        <p>Дамп переменной $Miners</p>
 
-        <h3>Running Miners</h3>
+        <h3>Работающие майнеры</h3>
         <a href="/runningminers">/runningminers</a>
-        <p>Shows data about the miners that are currently running.</p>
+        <p>Данные о текущих работающих майнерах.</p>
 
-        <h3>Active Miners</h3>
+        <h3>Активные майнеры</h3>
         <a href="/activeminers">/activeminers</a>
-        <p>Shows data about all miners that are enabled.</p>
+        <p>Данные обо всех включённых майнерах.</p>
 
-        <h3>Fastest Miners</h3>
+        <h3>Самые быстрые майнеры</h3>
         <a href="/fastestminers">/fastestminers</a>
-        <p>Shows data about the fastest miners (requires 'UseFastestMinerPerAlgoOnly = $true', otherwise will be identical to 'Miners'; see readme).</p>
+        <p>Данные о самых быстрых майнерах (нужен UseFastestMinerPerAlgoOnly = $true, иначе как 'Miners'; см. readme).</p>
 
-        <h3>Failed Miners</h3>
+        <h3>Неудачные майнеры</h3>
         <a href="/failedminers">/failedminers</a>
-        <p>Shows data about all miners that are failed.</p>
+        <p>Данные обо всех неудачных майнерах.</p>
 
-        <h3>Miner Benchmark Stats</h3>
+        <h3>Статистика бенчмарков</h3>
         <a href="/minerstats">/minerstats</a>
-        <p>Shows the benchmark status of all miners</p>
+        <p>Статус бенчмарка всех майнеров</p>
 
-        <h3>Miner Information Record</h3>
+        <h3>Справочник майнеров</h3>
         <a href="/minerinfo">/minerinfo</a>
-        <p>Shows an overview of currently available miners</p>
+        <p>Обзор доступных майнеров</p>
 
-        <h3>Miner Speeds</h3>
+        <h3>Скорости майнеров</h3>
         <a href="/minerspeeds">/minerspeeds</a>
-        <p>Shows an index of all best algorithm vs. device speeds</p>
+        <p>Индекс лучших скоростей алгоритм vs устройство</p>
 
-        <h3>Current Profit</h3>
+        <h3>Текущая прибыль</h3>
         <a href="/currentprofit">/currentprofit</a>
-        <p>Shows the running miner's current profit.</p>
+        <p>Текущая прибыль работающих майнеров.</p>
 
-        <h3>Last Activity</h3>
+        <h3>Последняя активность</h3>
         <a href="/activity">/activity</a>
-        <p>Shows a list of all active miners over the past three days</p>
+        <p>Список активных майнеров за последние три дня</p>
 
     </fieldset><fieldset>
-        <legend>Pool Resources</legend>
+        <legend>Ресурсы пулов</legend>
 
         <h3>Pools</h3>
         <a href="/pools">/pools</a>
-        <p>Dump of the $Pools variable</p>
+        <p>Дамп переменной $Pools</p>
 
-        <h3>Pool Balances</h3>
+        <h3>Балансы пулов</h3>
         <a href="/balances">/balances</a> |
         <a href="/balances">/balances?as_csv=1</a>
-        <p>Shows the balances and earnings at the pools by currencies (add &amp;as_csv=1 to download CSV)</p>
+        <p>Балансы и доход пулов по валютам (добавьте &amp;as_csv=1 для CSV)</p>
 
         <a href="/balances">/balances?add_total=1</a> |
         <a href="/balances">/balances?add_total=1&as_csv=1</a>
-        <p>Shows the balances and earnings at the pools by currencies plus a *Totals* entry, that contains a sum of all currencies (add &amp;as_csv=1 to download CSV)</p>
+        <p>Балансы и доход пулов по валютам плюс *Totals* со суммой всех валют (&amp;as_csv=1 для CSV)</p>
 
         <a href="/balances?consolidate=1">/balances?consolidate=1</a> |
         <a href="/balances?consolidate=1&as_csv=1">/balances?consolidate=1&as_csv=1</a>
-        <p>Shows the balances and consolidated earnings at the pools by BTC (add &amp;as_csv=1 to download CSV)</p>
+        <p>Балансы и сводный доход пулов в BTC (&amp;as_csv=1 для CSV)</p>
 
-        <p>If wallet balances should be added, add parameter "add_wallets=1"</p>
+        <p>Для добавления балансов кошельков укажите параметр "add_wallets=1"</p>
 
-        <h3>Pool Earnings</h3>
+        <h3>Доход пулов</h3>
         <a href="/earnings">/earnings</a> |
         <a href="/earnings?as_csv=1">/earnings?as_csv=1</a>
-        <p>Lists all earning events, sorted by pool and currency (add &amp;as_csv=1 to download CSV)</p>
+        <p>Все события дохода, сортировка по пулу и валюте (&amp;as_csv=1 для CSV)</p>
 
-        <h3>Pool Payouts</h3>
+        <h3>Выплаты пулов</h3>
         <a href="/payouts">/payouts</a>
-        <p>Lists all payouts from supported pools</p>
+        <p>Все выплаты с поддерживаемых пулов</p>
 
-        <h3>NewPools</h3>
+        <h3>Новые пулы</h3>
         <a href="/newpools">/newpools</a>
-        <p>Dump of the $NewPools variable</p>
+        <p>Дамп переменной $Новые пулы</p>
 
-        <h3>AllPools</h3>
+        <h3>Все пулы</h3>
         <a href="/allpools">/allpools</a>
-        <p>Dump of the $AllPools variable</p>
+        <p>Дамп переменной $Все пулы</p>
 
         <h3>Totals</h3>
         <a href="/totals">/totals</a>
-        <p>Shows sum of all calculated profits per pool since last reset</p>
+        <p>Сумма расчётной прибыли по пулам с последнего сброса</p>
 
-        <h3>TotalsCsv</h3>
+        <h3>Итоги CSV</h3>
         <a href="/totalscsv">/totalscsv</a>
-        <p>Shows sum of all calculated profits per pool since last reset as csv</p>
+        <p>Та же сумма в формате CSV</p>
 
     </fieldset><fieldset>
-        <legend>Device Resources</legend>
+        <legend>Ресурсы устройств</legend>
 
-        <h3>Selected Devices</h3>
+        <h3>Выбранные устройства</h3>
         <a href="/devices">/devices</a>
-        <p>Dump of the $Devices variable, used only for debugging. Shows information about selected mining devices, used only for debugging.</p>
+        <p>Дамп $Devices, только отладка. Информация о выбранных устройствах майнинга.</p>
 
-        <h3>All Devices</h3>
+        <h3>Все устройства</h3>
         <a href="/alldevices">/devices</a>
-        <p>Dump of the $AllDevices variable, used only for debugging. Shows information about all found mining devices, used only for debugging.</p>
+        <p>Дамп $AllDevices, только отладка. Информация обо всех найденных устройствах.</p>
 
-        <h3>Device Groups</h3>
+        <h3>Группы устройств</h3>
         <a href="/devicecombos">/devicecombos</a>
-        <p>Show a list of possible device combinations</p>
+        <p>Список возможных комбинаций устройств</p>
 
     </fieldset><fieldset>
-        <legend>Algorithm Resources</legend>
+        <legend>Ресурсы алгоритмов</legend>
 
-        <h3>Algorithms</h3>
+        <h3>Алгоритмы</h3>
         <a href="/algorithms">/algorithms</a>
-        <p>Shows all algorithms that can be mined with at least one pool</p>
+        <p>Все алгоритмы, доступные хотя бы на одном пуле</p>
 
     </fieldset><fieldset>
-        <legend>MiningRigRental Resources</legend>
+        <legend>Ресурсы MiningRigRental</legend>
 
-        <h3>MRR Stats</h3>
+        <h3>Статистика MRR</h3>
         <a href="/mrrstats">/mrrstats</a>
-        <p>Shows public available MiningRigRentals statistics</p>
+        <p>Публичная статистика MiningRigRentals</p>
 
-        <h3>MRR Rigs</h3>
+        <h3>Риги MRR</h3>
         <a href="/mrrrigs">/mrrrigs</a>
-        <p>Shows private rigs informations</p>
+        <p>Информация о приватных ригах</p>
 
     </fieldset><fieldset>
-        <legend>Command Resources</legend>
+        <legend>Команды</legend>
 
         <h3>Pause</h3>
         <a href="/pause">/pause[?action=set|reset]</a>
-        <p>Pause and restart mining. Without parameter "action", the Pause will be toggled. "action=set" will start Pause, "action=reset" will end Pause</p>
+        <p>Пауза и возобновление майнинга. Без "action" — переключение. "action=set" — пауза, "action=reset" — снятие паузы</p>
 
         <h3>Status</h3>
         <a href="/status">/status</a>
-        <p>Shows the status of mining: true=running, false=paused</p>
+        <p>Статус майнинга: true = работает, false = на паузе</p>
 
         <h3>Update</h3>
         <a href="/update">/update</a>
-        <p>Update RainbowMiner to the newest release</p>
+        <p>Обновить Bitcoin One Hour до последней версии</p>
 
         <h3>Stop</h3>
         <a href="/stop">/stop</a>
-        <p>Exit RainbowMiner</p>
+        <p>Завершить Bitcoin One Hour</p>
 
-        <h3>Updatebalance</h3>
+        <h3>Обновить баланс</h3>
         <a href="/updatebalance">/update</a>
-        <p>Trigger immediate balance update</p>
+        <p>Немедленное обновление баланса</p>
 
-        <h3>UpdateMRR</h3>
+        <h3>Обновить MRR</h3>
         <a href="/updatemrr">/update</a>
-        <p>Trigger run of MiningRigRentals automatic routines in next round</p>
+        <p>Запуск автоматических процедур MiningRigRentals в следующем раунде</p>
 
     </fieldset><fieldset>
-    <legend>Debugging Resources</legend>
+    <legend>Отладка</legend>
 
     <h3>Debug</h3>
     <a href="/debug">/debug</a>
-    <p>Shows all data added to the $API hashtable, used only for debugging.</p>
+    <p>Все данные в $API, только для отладки.</p>
 
-    <h3>Session Vars</h3>
+    <h3>Переменные сессии</h3>
     <a href="/sessionvars">/sessionvars</a>
-    <p>Lists all relevant session variables.</p>
+    <p>Все релевантные переменные сессии.</p>
 
     <h3>Stats</h3>
     <a href="/stats">/stats</a>
-    <p>Dump of the $Stats variable, used only for debugging. Stats data is used for internal RainbowMiner calculations.</p>
+    <p>Дамп переменной $Stats, только для отладки. Данные Stats используются во внутренних расчётах Bitcoin One Hour.</p>
 
-    <h3>PoolStats</h3>
+    <h3>Статистика пулов</h3>
     <a href="/poolstats">/poolstats</a>
-    <p>Dump of the $PoolsStats variable, used only for debugging. PoolStats data is used for internal RainbowMiner calculations.</p>
+    <p>Дамп переменной $PoolsStats, только для отладки. Данные Статистика пулов используются во внутренних расчётах Bitcoin One Hour.</p>
 
-    <h3>WatchdogTimers</h3>
+    <h3>Таймеры Watchdog</h3>
     <a href="/watchdogtimers">/watchdogtimers</a>
-    <p>Dump of the $WatchdogTimers variable, used only for debugging. WatchdogTimers data is used for internal RainbowMiner calculations.</p>
+    <p>Дамп переменной $Таймеры Watchdog, только для отладки. Данные Таймеры Watchdog используются во внутренних расчётах Bitcoin One Hour.</p>
 
-    <h3>CrashCounter</h3>
+    <h3>Счётчик сбоев</h3>
     <a href="/crashcounter">/crashcounter</a>
-    <p>Dump of the $CrashCounter variable, used only for debugging. This array contains all crashes during the past hour.</p>
+    <p>Дамп $Счётчик сбоев, только отладка. Сбои за последний час.</p>
 
-    <h3>Asynchronous Loader Jobs</h3>
+    <h3>Фоновые задания AsyncLoader</h3>
     <a href="/asyncloaderjobs">/asyncloaderjobs</a>
-    <p>Dump of the $AsyncLoader.Jobs variable, used only for debugging. These are the jobs running in the background.</p>
+    <p>Дамп $AsyncLoader.Jobs, только отладка. Фоновые задания.</p>
 
-    <h3>Asynchronous Loader Errors</h3>
+    <h3>Ошибки AsyncLoader</h3>
     <a href="/asyncloadererrors">/asyncloadererrors</a>
-    <p>Dump of the $AsyncLoader.Errors variable, used only for debugging. These are the past 50 errors, the jobs running in the background have caused.</p>
+    <p>Дамп $AsyncLoader.Errors, только отладка. Последние 50 ошибок фоновых заданий.</p>
 
-    <h3>Miner Ports</h3>
+    <h3>Порты майнеров</h3>
     <a href="/minerports">/minerports</a>
-    <p>Lists all assigned localhost ports</p>
+    <p>Все назначенные порты localhost</p>
 
-    <h3>Download List</h3>
+    <h3>Список загрузок</h3>
     <a href="/downloadlist">/downloadlist</a>
-    <p>List of current miners downloading</p>
+    <p>Список текущих загрузок майнеров</p>
 
 </fieldset>
     <script>

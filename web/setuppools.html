@@ -1,6 +1,6 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 id="title" data-navbaractive="navsetuppools" class="h2">Setup Pools</h1>
+    <h1 id="title" data-navbaractive="navsetuppools" class="h2">Настройка пулов</h1>
 </div>
 
 <form id="formConfig">
@@ -9,7 +9,7 @@
     <!-- Dropdown -->
     <div class="mb-3">
         <select id="select--PoolName" name="PoolName" class="form-select">
-            <option>-- please select --</option>
+            <option>-- выберите --</option>
         </select>
     </div>
 
@@ -33,25 +33,25 @@
                     <!-- Add New Coin -->
                     <label for="inputAddNewCoin" class="col-sm-2 col-form-label">Add New Coin</label>
                     <div class="col-sm-10">
-                        <input type="text" class="form-control" id="inputAddNewCoin" name="AddNewCoin" placeholder="Symbol of new coin">
+                        <input type="text" class="form-control" id="inputAddNewCoin" name="AddNewCoin" placeholder="Символ новой монеты">
                     </div>
                     <label for="inputAddNewCoinWallet" class="col-sm-2 col-form-label">Add Wallet for New Coin</label>
                     <div class="col-sm-10">
-                        <input type="text" class="form-control" id="inputAddNewCoinWallet" name="AddNewCoinWallet" placeholder="Wallet address of new coin, use $ for coins in coins.config.txt">
+                        <input type="text" class="form-control" id="inputAddNewCoinWallet" name="AddNewCoinWallet" placeholder="Адрес кошелька новой монеты, $ для монет в coins.config.txt">
                     </div>
                     <label for="inputAddNewCoinParams" class="col-sm-2 col-form-label">Add Params for New Coin</label>
                     <div class="col-sm-10">
-                        <input type="text" class="form-control" id="inputAddNewCoinParams" name="AddNewCoinParams" placeholder="Additional password parameters of new coin">
+                        <input type="text" class="form-control" id="inputAddNewCoinParams" name="AddNewCoinParams" placeholder="Дополнительные параметры пароля новой монеты">
                     </div>
                     {{else}}
                     <!-- Existing Coin -->
                     <label for="input{{this.coin}}" class="col-sm-2 col-form-label">{{this.coin}}</label>
                     <div class="col-sm-10">
-                        <input type="text" class="form-control" id="input{{this.coin}}" name="{{this.coin}}" placeholder="{{this.coin}} Wallet address" value="{{this.wallet}}">
+                        <input type="text" class="form-control" id="input{{this.coin}}" name="{{this.coin}}" placeholder="{{this.coin}} Адрес кошелька" value="{{this.wallet}}">
                     </div>
                     <label for="input{{this.coin}}-Params" class="col-sm-2 col-form-label">{{this.coin}}-Params</label>
                     <div class="col-sm-10">
-                        <input type="text" class="form-control" id="input{{this.coin}}-Params" name="{{this.coin}}-Params" placeholder="Additional password field parameters for {{this.coin}}" value="{{this.params}}">
+                        <input type="text" class="form-control" id="input{{this.coin}}-Params" name="{{this.coin}}-Params" placeholder="Дополнительные параметры поля пароля для {{this.coin}}" value="{{this.params}}">
                     </div>
                     {{/if}}
                 </div>
@@ -182,12 +182,12 @@ $(function() {
                     var opt = '<option value="'+name+'">'+name+aesym+'</option>';
                     if (sel) add1 += opt; else add2 += opt;
                 })
-                $("#select--PoolName").append(add1 + '<option>--------</option>' + add2);
+                $("#select--Имя пула").append(add1 + '<option>--------</option>' + add2);
             }
         });
 
-        $("#select--PoolName").change(function (event) {
-            var name = $("#select--PoolName").val()
+        $("#select--Имя пула").change(function (event) {
+            var name = $("#select--Имя пула").val()
             if (name.slice(-1)=='-') {
                 $("#accordion").empty()
             }
@@ -219,31 +219,31 @@ $(function() {
                             SwitchingHysteresis: {min:0, max:100, step:0.001, append:"%"}
                         }
                         var common = {
-                            Worker: "Enter the worker name (enter $WorkerName to use config.txt default)",
-                            Penalty: "Enter penalty in percent. This value will decrease all reported values.",
-                            FocusWallet: "Force mining for one or more of this pool's wallets (comma separated)",
-                            SSL: "Enable use SSL stratum connection, if available",
-                            AllowZero: "Allow mining an alogorithm, even if the pool hashrate equals 0 (not recommended, except for solo or coin mining)",
+                            Worker: "Введите имя воркера (введите $WorkerName для значения по умолчанию из config.txt)",
+                            Penalty: "Введите штраф в процентах. Это значение уменьшит все отображаемые показатели.",
+                            FocusWallet: "Принудительный майнинг для одного или нескольких кошельков пула (через запятую)",
+                            SSL: "Использовать SSL stratum, если доступно",
+                            AllowZero: "Разрешить майнинг алгоритма при нулевом хешрейте пула (не рекомендуется, кроме solo/монет)",
                             EnableAutoCoin: "Automatically add currencies that are activated in coins.config.txt with EnableAutoPool=\"1\"",
-                            EnablePostBlockMining: "Enable to allow forced mining a specific currency for a timespan (defined in coins.config.txt), after a block has been found.",
-                            Algorithm: "Enter algorithms you want to mine (leave empty for all)",
-                            ExcludeAlgorithm: "Enter algorithms you do want to exclude",
+                            EnablePostBlockMining: "Разрешить принудительный майнинг валюты на период (в coins.config.txt) после нахождения блока.",
+                            Algorithm: "Алгоритмы для майнинга (пусто = все)",
+                            ExcludeAlgorithm: "Алгоритмы для исключения",
                             CoinSymbol: "Enter coins by currency-symbol, you want to mine (leave empty for all). Better alternative to \"CoinName\"",
                             ExcludeCoinSymbol: "Enter coins by currency-symbol, you do want to exclude. Better alternative to \"ExcludeCoin\"",
-                            CoinSymbolPBM: "If EnablePostBlockMining is enabled, specify which currency is taken into account for post block mining (leave empty for all)",
-                            CoinName: "Enter coins by name, you want to mine (leave empty for all). The coin's name must be spelled exactly like it is used at the corresponding pool. It applies to the pools, that transmit the coin names, only.",
-                            ExcludeCoin: "Enter coins by name, you do want to exclude. The coin's name must be spelled exactly like it is used at the corresponding pool. It applies to the pools, that transmit the coin names, only.",
-                            MinerName: "Enter the miners you want to use (leave empty for all)",
-                            ExcludeMinerName: "Enter the miners you do want to exclude",
-                            MaxAllowedLuck: "If luck (= time_since_last_block / time_to_find_one_block) is greater than that number, increase the penalty up to 100% (0=allow any luck, leave empty to use value in config.txt)",
-                            MaxMarginOfError: "Enter the maximum allowed fluctuation of pool prices in percent",
-                            MaxTimeSinceLastBlock: "Enter allowed maximum time since last found block (units allowed, e.g. 1h=one hour, default unit is s=seconds, leave empty to use value in config.txt)",
-                            MaxTimeToFind: "Enter maximum average time to find a block (units allowed, e.g. 1h=one hour, default unit is s=seconds, leave empty for no pool limit)",
-                            Region: "Enter the stratum server's home region (leave empty to use value in config.txt)",
-                            StatAverage: "Enter which moving average is to be used for the live trendline",
-                            StatAverageStable: "Enter which moving average is to be used for the stable trendline",
-                            SwitchingHysteresis: "Prevention of pool-to-pool hopping: the higher, the less switching (in %, 0 to disable, leave empty to use global PoolSwitchingHysteresis)",
-                            DataWindow: "Enter which datawindow is to be used for this pool (leave empty for default)",
+                            CoinSymbolPBM: "При EnablePostBlockMining укажите валюту для post block mining (пусто = все)",
+                            CoinName: "Монеты по имени для майнинга (пусто = все). Имя должно совпадать с пулом. Только для пулов, передающих имена монет.",
+                            ExcludeCoin: "Монеты по имени для исключения. Имя должно совпадать с пулом. Только для пулов, передающих имена монет.",
+                            MinerName: "Введите используемых майнеров (пусто = все)",
+                            ExcludeMinerName: "Введите майнеров для исключения",
+                            MaxAllowedLuck: "Если luck (= time_since_last_block / time_to_find_one_block) больше этого числа, штраф до 100% (0 = любой luck, пусто = из config.txt)",
+                            MaxMarginOfError: "Максимально допустимое колебание цен пула в процентах",
+                            MaxTimeSinceLastBlock: "Максимальное время с последнего блока (единицы: 1h = час, по умолчанию с, пусто = из config.txt)",
+                            MaxTimeToFind: "Максимальное среднее время нахождения блока (1h = час, по умолчанию с, пусто = без лимита)",
+                            Region: "Регион stratum-сервера (пусто = из config.txt)",
+                            StatAverage: "Скользящее среднее для живой трендовой линии",
+                            StatAverageStable: "Скользящее среднее для стабильной трендовой линии",
+                            SwitchingHysteresis: "Предотвращение скачков между пулами: чем выше, тем меньше переключений (в %, 0 = отключить, пусто = глобальный PoolSwitchingHysteresis)",
+                            DataWindow: "Окно данных для этого пула (пусто = по умолчанию)",
                             BalancesKeepAlive: ""
                         }
                         if (result.PoolName == name) {
@@ -257,7 +257,7 @@ $(function() {
     
                             $.each(common,function(key,val) {
                                 var isYiimp = typeof result.Setup !== "undefined" && result.Setup != null && result.Setup.Yiimp
-                                if (typeof result.Config[key] === "undefined" || (key == "DataWindow" && isYiimp) || key == "BalancesKeepAlive") return
+                                if (typeof result.Config[key] === "undefined" || (key == "DataWindow" && isYiimp) || key == "БалансыKeepAlive") return
 
                                 var rec = {
                                     key:key,
@@ -356,21 +356,21 @@ $(function() {
             // Stop form from submitting normally
             event.preventDefault();
             if (cfg.IsLocked) {
-                document.querySelector('.modal-body').innerHTML = 'To be able to save, manually set parameter "APIlockConfig" to "0" in config.txt';
-                document.querySelector('.modal-title').textContent = 'Warning: config lock is enabled';
+                document.querySelector('.modal-body').innerHTML = 'Для сохранения вручную установите параметр "APIlockConfig" в "0" в config.txt';
+                document.querySelector('.modal-title').textContent = 'Внимание: блокировка конфигурации включена';
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
                 return false;
             }
             $.post("/saveconfig", $(this).serialize()).done(function (data) {
                 var mbody, mtitle;
-                $("#select--PoolName").trigger("change");
+                $("#select--Имя пула").trigger("change");
                 if (data.Success) {
-                    mbody = 'RainbowMiner will pick up the new configuration after the current round has ended.';
-                    mtitle = 'Configuration saved!';
+                    mbody = 'Bitcoin One Hour подхватит новую конфигурацию после завершения текущего раунда.';
+                    mtitle = 'Конфигурация сохранена!';
                 } else {
-                    mbody = 'Something went wrong or the configuration is locked via APILockConfig in config.txt';
-                    mtitle = 'Configuration NOT saved!';
+                    mbody = 'Что-то пошло не так или конфигурация заблокирована через APILockConfig в config.txt';
+                    mtitle = 'Конфигурация НЕ сохранена!';
                 }
                 document.querySelector('.modal-body').innerHTML = mbody;
                 document.querySelector('.modal-title').textContent = mtitle;

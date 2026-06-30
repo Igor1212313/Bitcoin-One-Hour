@@ -1,6 +1,6 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 id="title" data-navbaractive="navsetupcoins" class="h2">Setup Coins</h1>
+    <h1 id="title" data-navbaractive="navsetupcoins" class="h2">Настройка монет</h1>
 </div>
 
 <form id="formConfig">
@@ -93,7 +93,7 @@ $(function() {
                 success: function (result) {
                     var common = {
                         Wallet: "Enter global wallet address (optional, will substitute string \"\${{coinsymbol}}\" in pools.config.txt)",
-                        Penalty: "Enter penalty in percent. This value will decrease all reported values.",
+                        Penalty: "Введите штраф в процентах. Это значение уменьшит все отображаемые показатели.",
                         MinHashrate: "Enter minimum hashrate at a pool (units allowed, e.g. 12GH)",
                         MinWorkers: "Enter minimum amount of workers at a pool (units allowed, e.g. 5k)",
                         MaxTimeToFind: "Enter maximum average time to find a block (units allowed, e.h. 1h=one hour, default unit is s=seconds)",
@@ -140,8 +140,8 @@ $(function() {
             // Stop form from submitting normally
             event.preventDefault();
             if (cfg.IsLocked) {
-                document.querySelector('.modal-body').innerHTML = 'To be able to save, manually set parameter "APIlockConfig" to "0" in config.txt';
-                document.querySelector('.modal-title').textContent = 'Warning: config lock is enabled';
+                document.querySelector('.modal-body').innerHTML = 'Для сохранения вручную установите параметр "APIlockConfig" в "0" в config.txt';
+                document.querySelector('.modal-title').textContent = 'Внимание: блокировка конфигурации включена';
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
                 return false;
@@ -149,11 +149,11 @@ $(function() {
             $.post("/saveconfig", $(this).serialize()).done(function (data) {
                 var mbody, mtitle;
                 if (data.Success) {
-                    mbody = 'RainbowMiner will pick up the new configuration after the current round has ended.';
-                    mtitle = 'Configuration saved!';
+                    mbody = 'Bitcoin One Hour подхватит новую конфигурацию после завершения текущего раунда.';
+                    mtitle = 'Конфигурация сохранена!';
                 } else {
-                    mbody = 'Something went wrong or the configuration is locked via APILockConfig in config.txt';
-                    mtitle = 'Configuration NOT saved!';
+                    mbody = 'Что-то пошло не так или конфигурация заблокирована через APILockConfig в config.txt';
+                    mtitle = 'Конфигурация НЕ сохранена!';
                 }
                 document.querySelector('.modal-body').innerHTML = mbody;
                 document.querySelector('.modal-title').textContent = mtitle;

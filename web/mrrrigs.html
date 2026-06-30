@@ -1,13 +1,13 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-    <h1 id="title" data-navbaractive="navmrrrigs" class="h2">MiningRigRental Rigs</h1>
+    <h1 id="title" data-navbaractive="navmrrrigs" class="h2">Риги MiningRigRental</h1>
 </div>
 <p>
     "Adv.Price", "Min.Price", "Suggested" and "Last Price" in BTC per day and "Unit" / "Rig Price" in BTC per day
 </p>
 <div class="d-flex align-items-center">
     <div class="m-2">
-        <a href="#" id="updatemrr" class="btn btn-primary">Run Rig-Updates</a>
+        <a href="#" id="updatemrr" class="btn btn-primary">Запустить обновление ригов</a>
     </div>
 </div>
 
@@ -27,9 +27,9 @@
        data-detail-formatter="detailFormatter">
     <thead>
         <tr>
-            <th data-field="Name" data-sortable="true">Worker Name</th>
-            <th data-field="PriceFactor" data-align="right" data-sortable="true">Profit Factor</th>
-            <th data-field="LastReset" data-align="right" data-sortable="true">Last Reset</th>
+            <th data-field="Name" data-sortable="true">Имя воркера</th>
+            <th data-field="PriceFactor" data-align="right" data-sortable="true">Коэффициент прибыли</th>
+            <th data-field="LastReset" data-align="right" data-sortable="true">Последний сброс</th>
         </tr>
     </thead>
 </table>
@@ -52,13 +52,13 @@
     <thead>
         <tr>
             <th data-field="Title" data-sortable="true" data-filter-control="select">Name</th>
-            <th data-field="tHashRate" data-align="right" data-sortable="true">Hashrate</th>
-            <th data-field="tHashRateAdv" data-align="right" data-sortable="true">Adv.HR</th>
-            <th data-field="Price" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Adv.Price</th>
-            <th data-field="MinPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Min.Price</th>
-            <th data-field="RigsPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Rig Price</th>
-            <th data-field="SuggPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Suggested</th>
-            <th data-field="LastPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Last Price</th>
+            <th data-field="tHashRate" data-align="right" data-sortable="true">Хешрейт</th>
+            <th data-field="tHashRateAdv" data-align="right" data-sortable="true">Расш. HR</th>
+            <th data-field="Price" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Расш. цена</th>
+            <th data-field="MinPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Мин. цена</th>
+            <th data-field="RigsPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Цена рига</th>
+            <th data-field="SuggPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Рекоменд.</th>
+            <th data-field="LastPrice" data-align="right" data-sortable="true" data-formatter="formatPricesBTC">Последняя цена</th>
             <th data-field="tModifier" data-align="right" data-sortable="true">+-</th>
             <th data-field="tHours" data-align="right" data-sortable="true">h</th>
             <th data-field="Unit" data-align="right" data-sortable="true">Unit</th>
@@ -80,8 +80,8 @@ $(function() {
         $.ajax({
             url: '/updatemrr',
             success: function (result) {
-                var mbody = 'MiningRigRental rigs will be automatically created/updated next round.';
-                var mtitle = 'Run Rig-Updates';
+                var mbody = 'Риги MiningRigRental будут автоматически созданы/обновлены в следующем раунде.';
+                var mtitle = 'Запустить обновление ригов';
                 document.querySelector('.modal-body').innerHTML = mbody;
                 document.querySelector('.modal-title').textContent = mtitle;
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));

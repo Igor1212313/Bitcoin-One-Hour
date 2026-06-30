@@ -1,37 +1,37 @@
 ﻿<!--#include file="/parts/head.html" -->
 <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
-  <h1 id="title" data-navbaractive="navminerstats" class="h2">Manage Miner Benchmarks</h1>
+  <h1 id="title" data-navbaractive="navminerstats" class="h2">Управление бенчмарками майнеров</h1>
 </div>
 
 <div class="card-group mb-4">
     <div class="card m-2">
         <div class="card-header">
-            <h5>Benchmark Updated Miners</h5>
+            <h5>Бенчмарк обновлённых</h5>
         </div>
         <div class="card-body">
-            <p>Reset the stats for all miners/algorithms, that have been updated lately and need a new benchmark.</p>
-            <p>These miners have been updated lately, but have not been executed since then. Therefor their benchmarks might be incorrect.</p>
-            <a href="#" id="resetneededbenchmarks" class="btn btn-primary">Benchmark Updated Miners</a>
+            <p>Сбросить статистику всех майнеров/алгоритмов, обновлённых недавно и требующих нового бенчмарка.</p>
+            <p>Эти майнеры обновлены недавно, но не запускались с тех пор. Бенчмарки могут быть неточными.</p>
+            <a href="#" id="resetneededbenchmarks" class="btn btn-primary">Бенчмарк обновлённых</a>
         </div>
     </div>
     <div class="card m-2">
         <div class="card-header">
-            <h5>Benchmark Failed Miners</h5>
+            <h5>Бенчмарк неудачных</h5>
         </div>
         <div class="card-body">
-            <p>Clear the stats for miners that have a benchmarked hashrate of 0H/s.</p>
-            <p>These miners may have failed to benchmark properly, clearing their stats allows them to try benchmarking again.  You should watch closely for failed miners after doing this.</p>
-            <a href="#" id="resetzerohashrateminers" class="btn btn-primary">Benchmark Failed Miners</a>
+            <p>Очистить статистику майнеров с бенчмарк-хешрейтом 0 H/s.</p>
+            <p>Эти майнеры могли не пройти бенчмарк. Очистка статистики позволит повторить попытку. Следите за неудачными майнерами.</p>
+            <a href="#" id="resetzerohashrateminers" class="btn btn-primary">Бенчмарк неудачных</a>
         </div>
     </div>
     <div class="card m-2">
         <div class="card-header">
-            <h5>Reset All Benchmarks</h5>
+            <h5>Сброс всех бенчмарков</h5>
         </div>
         <div class="card-body">
-            <p>Reset the stats for all miners.</p>
-            <p>To ensure your benchmarks are accurate, you should do this after hardware changes, changing overclock settings, driver updates, and miner updates. This will force benchmarking to start fresh.</p>
-            <a href="#" id="resetallbenchmarks" class="btn btn-danger">Benchmark All Miners</a>
+            <p>Сбросить статистику всех майнеров.</p>
+            <p>Для точных бенчмарков делайте это после смены железа, разгона, обновления драйверов и майнеров. Бенчмарк начнётся заново.</p>
+            <a href="#" id="resetallbenchmarks" class="btn btn-danger">Бенчмарк всех майнеров</a>
         </div>
     </div>
 </div>
@@ -39,7 +39,7 @@
 <div class="card-group mb-4">
   <div class="card">
       <div class="card-header">
-          <h5>Benchmark Status <button class="btn btn-primary" id="benchmarkselected">Benchmark selected</button></h5>
+          <h5>Статус бенчмарка <button class="btn btn-primary" id="benchmarkselected">Бенчмарк выбранных</button></h5>
       </div>
       <div class="card-body">
           <table id="minerstats" class="bootstrap-table-init table"
@@ -61,11 +61,11 @@
                   <tr>
                       <th data-field="state" data-checkbox="true"></th>
                       <th data-field="Name" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Name</th>
-                      <th data-field="tAlgorithm" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Algorithm</th>
+                      <th data-field="tAlgorithm" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Алгоритм</th>
                       <th data-field="Devices" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Device</th>
                       <th data-field="tOC" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">OC</th>
                       <th data-field="tSpeed" data-align="right" data-sortable="true">Speed</th>
-                      <th data-field="tRatio" data-sortable="true">Rejected</th>
+                      <th data-field="tRatio" data-sortable="true">Отклонено</th>
                       <th data-field="tPowerDraw" data-sortable="true">Power</th>
                       <th data-field="tStatus" data-sortable="true" data-filter-control="select" data-filter-strict-search="true">Status</th>
                       <th data-field="tBenchmarked" data-sortable="true">Date</th>
@@ -120,7 +120,7 @@ $(function() {
     $('#resetallbenchmarks').click(function () {
         if (confirm("Do you really want to rebench ALL miners?\n\nThis will delete all your benchmarks, so please think twice.\n\nAre you sure?")) {
             $('#myModal .modal-body').load('scripts/resetallbenchmarks.ps1', function () {
-                $('#myModal .modal-title').text('Reset All Benchmarks');
+                $('#myModal .modal-title').text('Сброс всех бенчмарков');
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
             });
@@ -130,7 +130,7 @@ $(function() {
 
     $('#resetneededbenchmarks').click(function () {
         $('#myModal .modal-body').load('scripts/resetneededbenchmarks.ps1', function () {
-            $('#myModal .modal-title').text('Reset Needed Benchmarks');
+            $('#myModal .modal-title').text('Сброс нужных бенчмарков');
             var myModal = new bootstrap.Modal(document.getElementById('myModal'));
             myModal.show();
         });
@@ -138,7 +138,7 @@ $(function() {
 
     $('#resetzerohashrateminers').click(function () {
         $('#myModal .modal-body').load('scripts/resetzerohashrateminers.ps1', function () {
-            $('#myModal .modal-title').text('Reset 0H/s Miners');
+            $('#myModal .modal-title').text('Сброс майнеров с 0 H/s');
             var myModal = new bootstrap.Modal(document.getElementById('myModal'));
             myModal.show();
         });

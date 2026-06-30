@@ -1,0 +1,32 @@
+# Runtime cache and statistics
+Cache/
+Stats/
+
+# Runtime logs
+Logs/
+*.log
+
+# Downloaded miners and runtime binaries
+Bin/
+DotNet/Bin/
+
+# Downloaded miner archives
+Downloads/
+
+# Python cache
+__pycache__/
+
+# Local configuration (generated at setup)
+Config/
+
+# Runtime data files
+Data/rbm.pid
+Data/openclplatforms.json
+Data/lastdrun.json
+Data/localapiport.json
+Data/minerinfo.json
+Data/proxy.json
+Data/sysinfo.json
+
+# Temporary files
+*.tmp

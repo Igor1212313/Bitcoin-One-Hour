@@ -22,36 +22,36 @@
                 <div class="accordion-body">
                     <!-- Form elements for Basic Setup -->
                     <div class="mb-3 row">
-                        <label for="inputWallet" class="col-sm-2 col-form-label">BTC Wallet</label>
+                        <label for="inputWallet" class="col-sm-2 col-form-label">BTC-кошелёк</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputWallet" name="Wallet" placeholder="Enter your BTC wallet address">
+                            <input type="text" class="form-control" id="inputWallet" name="Wallet" placeholder="Введите адрес BTC-кошелька">
                         </div>
                     </div>
                     <div class="mb-3 row">
-                        <label for="inputWorkerName" class="col-sm-2 col-form-label">Worker Name</label>
+                        <label for="inputWorkerName" class="col-sm-2 col-form-label">Имя воркера</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputWorkerName" name="WorkerName" placeholder="Enter your worker's name">
+                            <input type="text" class="form-control" id="inputWorkerName" name="WorkerName" placeholder="Введите имя воркера">
                         </div>
                     </div>
                     <div class="mb-3 row">
                         <label for="inputRegion" class="col-sm-2 col-form-label">Region</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputRegion" name="Region" placeholder="Enter your region" autocomplete="off">
+                            <input type="text" class="form-control" id="inputRegion" name="Region" placeholder="Введите регион" autocomplete="off">
                         </div>
                     </div>
                     <div class="mb-3 row">
-                        <label for="inputCurrency" class="col-sm-2 col-form-label">Currencies</label>
+                        <label for="inputCurrency" class="col-sm-2 col-form-label">Валюты</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputCurrency" name="Currency" placeholder="Enter all currencies to be displayed (e.g., EUR,USD,BTC)">
+                            <input type="text" class="form-control" id="inputCurrency" name="Currency" placeholder="Введите отображаемые валюты (например EUR,USD,BTC)">
                         </div>
                     </div>
                     <div class="mb-3 row">
-                        <label for="inputMiningMode" class="col-sm-2 col-form-label">Mining Mode</label>
+                        <label for="inputMiningMode" class="col-sm-2 col-form-label">Режим майнинга</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputMiningMode" name="MiningMode">
-                                <option value="legacy">Legacy (all CPU and all NVIDIA/AMD are handled as one)</option>
-                                <option value="device">Device (each CPU/GPU is handled separately)</option>
-                                <option value="combo">Combo (like "Device", plus equal GPU types are handled as combos)</option>
+                                <option value="legacy">Legacy (все CPU и NVIDIA/AMD как одно целое)</option>
+                                <option value="device">Device (каждый CPU/GPU отдельно)</option>
+                                <option value="combo">Combo (как "Device", плюс одинаковые GPU как комбо)</option>
                             </select>
                         </div>
                     </div>
@@ -66,7 +66,7 @@
                             </div>
                         </div>
                         <div class="mb-3 row">
-                            <label for="inputLinuxMinerTerminal" class="col-sm-2 col-form-label">Prefered miner terminal</label>
+                            <label for="inputLinuxMinerTerminal" class="col-sm-2 col-form-label">Предпочитаемый терминал майнера</label>
                             <div class="col-sm-10">
                                 <select class="form-select" id="inputLinuxMinerTerminal" name="LinuxMinerTerminal">
                                     <option value="auto">auto</option>
@@ -76,7 +76,7 @@
                             </div>
                         </div>
                         <div class="mb-3 row">
-                            <label for="inputEnableMinersAsRoot" class="col-sm-2 col-form-label">Miners as Root</label>
+                            <label for="inputEnableMinersAsRoot" class="col-sm-2 col-form-label">Майнеры от root</label>
                             <div class="col-sm-10">
                                 <select class="form-select" id="inputEnableMinersAsRoot" name="EnableMinersAsRoot">
                                     <option value="0">Disable</option>
@@ -104,20 +104,20 @@
                         <div class="col-sm-10" id="devices"></div>
                     </div>
                     <div class="mb-3 row">
-                        <div class="col-sm-2 col-form-label">Exclude Devices</div>
+                        <div class="col-sm-2 col-form-label">Исключить устройства</div>
                         <div class="col-sm-10" id="excludedevices"></div>
                     </div>
                     <div class="mb-3 row is--cpu">
-                        <label for="inputCPUMiningThreads" class="col-sm-2 col-form-label">CPU Mining Threads</label>
+                        <label for="inputCPUMiningThreads" class="col-sm-2 col-form-label">Потоки CPU-майнинга</label>
                         <div class="col-sm-10">
-                            <input type="number" class="form-control" id="inputCPUMiningThreads" name="CPUMiningThreads" min="1" max="255" step="1" placeholder="Enter number of CPU threads for mining on CPU">
+                            <input type="number" class="form-control" id="inputCPUMiningThreads" name="CPUMiningThreads" min="1" max="255" step="1" placeholder="Число потоков CPU для майнинга">
                         </div>
                     </div>
                     <div class="mb-3 row is--cpu">
-                        <label for="inputCPUMiningAffinity" class="col-sm-2 col-form-label">CPU Mining Affinity</label>
+                        <label for="inputCPUMiningAffinity" class="col-sm-2 col-form-label">Affinity CPU-майнинга</label>
                         <div class="col-sm-10">
                             <input type="text" class="form-control" id="inputCPUMiningAffinity" name="CPUMiningAffinity">
-                            <div id="inputCPUMiningAffinityHelp" class="form-text">Enter the CPU mining affinity as a hex string starting with 0x... or leave empty for automatic affinity</div>
+                            <div id="inputCPUMiningAffinityHelp" class="form-text">Введите affinity CPU-майнинга как hex-строку с 0x... или оставьте пустым для автоматического affinity</div>
                         </div>
                     </div>
                 </div>
@@ -143,7 +143,7 @@
 
                     <!-- Exclude Pools -->
                     <div class="mb-3 row">
-                        <div class="col-sm-2 col-form-label">Exclude Pools</div>
+                        <div class="col-sm-2 col-form-label">Исключить пулы</div>
                         <div class="col-sm-10" id="excludepools">
                             <!-- Add dynamic content here -->
                         </div>
@@ -151,87 +151,87 @@
 
                     <!-- Algorithm -->
                     <div class="mb-3 row">
-                        <label for="inputAlgorithm" class="col-sm-2 col-form-label">Algorithm</label>
+                        <label for="inputAlgorithm" class="col-sm-2 col-form-label">Алгоритм</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputAlgorithm" name="Algorithm" placeholder="Enter the algorithm you want to mine (leave empty for all)">
+                            <input type="text" class="form-control" id="inputAlgorithm" name="Algorithm" placeholder="Введите алгоритм для майнинга (пусто = все)">
                         </div>
                     </div>
 
                     <!-- Exclude Algorithm -->
                     <div class="mb-3 row">
-                        <label for="inputExcludeAlgorithm" class="col-sm-2 col-form-label">Exclude Algorithm</label>
+                        <label for="inputExcludeAlgorithm" class="col-sm-2 col-form-label">Исключить алгоритм</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputExcludeAlgorithm" name="ExcludeAlgorithm" placeholder="Enter the algorithm you do not want to exclude">
+                            <input type="text" class="form-control" id="inputExcludeAlgorithm" name="ExcludeAlgorithm" placeholder="Введите алгоритм, который нужно исключить">
                         </div>
                     </div>
 
                     <!-- Enable Algorithm Variants -->
                     <div class="mb-3 row">
-                        <label for="inputEnableAlgorithmVariants" class="col-sm-2 col-form-label">Enable automatic Algo-Variants</label>
+                        <label for="inputEnableAlgorithmVariants" class="col-sm-2 col-form-label">Автоматические варианты алгоритмов</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableAlgorithmVariants" name="EnableAlgorithmVariants">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputEnableAlgorithmVariantsHelp" class="form-text">Enable automatic use of algorithm variants (e.g., if you exclude/select Ethash, all variants like Ethash2g, EthasLowMemory, ... will be excluded/selected too)</div>
+                            <div id="inputEnableAlgorithmVariantsHelp" class="form-text">Автоматически учитывать варианты алгоритмов (например, при исключении/выборе Ethash будут затронуты все варианты вроде Ethash2g, EthashLowMemory и т.д.)</div>
                         </div>
                     </div>
 
                     <!-- Disable Unprofitable Algo List -->
                     <div class="mb-3 row">
-                        <label for="inputDisableUnprofitableAlgolist" class="col-sm-2 col-form-label">Disable the built-in list of unprofitable algorithms</label>
+                        <label for="inputDisableUnprofitableAlgolist" class="col-sm-2 col-form-label">Отключить встроенный список невыгодных алгоритмов</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputDisableUnprofitableAlgolist" name="DisableUnprofitableAlgolist">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputDisableUnprofitableAlgolistHelp" class="form-text">RainbowMiner uses an internally updated list of algorithms that are unprofitable or currently not working. The list can be disabled with this setting.</div>
+                            <div id="inputDisableUnprofitableAlgolistHelp" class="form-text">Bitcoin One Hour использует внутренний список алгоритмов, которые невыгодны или сейчас не работают. Этот список можно отключить данной настройкой.</div>
                         </div>
                     </div>
 
                     <!-- Disable Unprofitable CPU Algo List -->
                     <div class="mb-3 row">
-                        <label for="inputDisableUnprofitableCpuAlgolist" class="col-sm-2 col-form-label">Disable the built-in list of unprofitable CPU algorithms</label>
+                        <label for="inputDisableUnprofitableCpuAlgolist" class="col-sm-2 col-form-label">Отключить встроенный список невыгодных CPU-алгоритмов</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputDisableUnprofitableCpuAlgolist" name="DisableUnprofitableCpuAlgolist">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputDisableUnprofitableCpuAlgolistHelp" class="form-text">RainbowMiner uses an internally updated list of CPU algorithms that are unprofitable or currently not working. The list can be disabled with this setting.</div>
+                            <div id="inputDisableUnprofitableCpuAlgolistHelp" class="form-text">Bitcoin One Hour использует внутренний список CPU-алгоритмов, которые невыгодны или сейчас не работают. Этот список можно отключить данной настройкой.</div>
                         </div>
                     </div>
 
                     <!-- Enable Never Profitable Algos -->
                     <div class="mb-3 row">
-                        <label for="inputEnableNeverprofitableAlgos" class="col-sm-2 col-form-label">Enable never profitable algorithms</label>
+                        <label for="inputEnableNeverprofitableAlgos" class="col-sm-2 col-form-label">Включить никогда не прибыльные алгоритмы</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableNeverprofitableAlgos" name="EnableNeverprofitableAlgos">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputEnableNeverprofitableAlgosHelp" class="form-text">Enable never profitable algorithms (e.g. BMW512 for CPUs). This setting overrides DisableUnprofitableCpuAlgoslist.</div>
+                            <div id="inputEnableNeverprofitableAlgosHelp" class="form-text">Включить никогда не прибыльные алгоритмы (например BMW512 для CPU). Переопределяет DisableUnprofitableCpuAlgoslist.</div>
                         </div>
                     </div>
 
                     <!-- Miner Name -->
                     <div class="mb-3 row">
-                        <label for="inputMinerName" class="col-sm-2 col-form-label">Miner Name</label>
+                        <label for="inputMinerName" class="col-sm-2 col-form-label">Имя майнера</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputMinerName" name="MinerName" placeholder="Enter the miners you want to use (leave empty for all)">
+                            <input type="text" class="form-control" id="inputMinerName" name="MinerName" placeholder="Введите используемых майнеров (пусто = все)">
                         </div>
                     </div>
 
                     <!-- Exclude Miner Name -->
                     <div class="mb-3 row">
-                        <label for="inputExcludeMinerName" class="col-sm-2 col-form-label">Exclude Miner Name</label>
+                        <label for="inputExcludeMinerName" class="col-sm-2 col-form-label">Исключить майнера</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputExcludeMinerName" name="ExcludeMinerName" placeholder="Enter the miners you do want to exclude">
+                            <input type="text" class="form-control" id="inputExcludeMinerName" name="ExcludeMinerName" placeholder="Введите майнеров для исключения">
                         </div>
                     </div>
 
                     <!-- Disable Dual Mining -->
                     <div class="mb-3 row">
-                        <label for="inputDisableDualMining" class="col-sm-2 col-form-label">Disable Dual Mining</label>
+                        <label for="inputDisableDualMining" class="col-sm-2 col-form-label">Отключить двойной майнинг</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputDisableDualMining" name="DisableDualMining">
                                 <option value="0">Disable</option>
@@ -242,7 +242,7 @@
 
                     <!-- Dual Mining During Rental -->
                     <div class="mb-3 row">
-                        <label for="inputEnableDualMiningDuringRentals" class="col-sm-2 col-form-label">Dual Mining During Rental</label>
+                        <label for="inputEnableDualMiningDuringRentals" class="col-sm-2 col-form-label">Двойной майнинг при аренде</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableDualMiningDuringRentals" name="EnableDualMiningDuringRentals">
                                 <option value="0">Disable</option>
@@ -253,7 +253,7 @@
 
                     <!-- Disable 0-Watt Miners -->
                     <div class="mb-3 row">
-                        <label for="inputDisableZeroWattMiners" class="col-sm-2 col-form-label">Disable 0-Watt Miners</label>
+                        <label for="inputDisableZeroWattMiners" class="col-sm-2 col-form-label">Отключить майнеров с 0 Вт</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputDisableZeroWattMiners" name="DisableZeroWattMiners">
                                 <option value="0">Disable</option>
@@ -264,7 +264,7 @@
 
                     <!-- Exclude Miners with Fee -->
                     <div class="mb-3 row">
-                        <label for="inputExcludeMinersWithFee" class="col-sm-2 col-form-label">Exclude Miners with Fee</label>
+                        <label for="inputExcludeMinersWithFee" class="col-sm-2 col-form-label">Исключить майнеров с комиссией</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputExcludeMinersWithFee" name="ExcludeMinersWithFee">
                                 <option value="0">Disable</option>
@@ -275,7 +275,7 @@
 
                     <!-- Check CPU/GPU Conflicts -->
                     <div class="mb-3 row">
-                        <label for="inputEnableCheckMiningConflict" class="col-sm-2 col-form-label">Check CPU/GPU Conflicts</label>
+                        <label for="inputEnableCheckMiningConflict" class="col-sm-2 col-form-label">Проверять конфликты CPU/GPU</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableCheckMiningConflict" name="EnableCheckMiningConflict">
                                 <option value="0">Disable</option>
@@ -286,7 +286,7 @@
 
                     <!-- Enable Ethash Zombie Mode -->
                     <div class="mb-3 row">
-                        <label for="inputEnableEthashZombieMode" class="col-sm-2 col-form-label">Enable Ethash Zombie Mode</label>
+                        <label for="inputEnableEthashZombieMode" class="col-sm-2 col-form-label">Включить Ethash Zombie Mode</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableEthashZombieMode" name="EnableEthashZombieMode">
                                 <option value="0">Disable</option>
@@ -297,7 +297,7 @@
 
                     <!-- Allow Miners to Save DAG -->
                     <div class="mb-3 row">
-                        <label for="inputEnableMinersToSaveDAG" class="col-sm-2 col-form-label">Allow Miners to Save DAGs to Disk</label>
+                        <label for="inputEnableMinersToSaveDAG" class="col-sm-2 col-form-label">Разрешить сохранение DAG на диск</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableMinersToSaveDAG" name="EnableMinersToSaveDAG">
                                 <option value="0">Disallow</option>
@@ -308,7 +308,7 @@
 
                     <!-- Allow Miners to enable 1GB pages for RandomX like algorithms -->
                     <div class="mb-3 row">
-                        <label for="inputEnableRandomX1GBPages" class="col-sm-2 col-form-label">Allow miners to enable 1GB Pages for RandomX</label>
+                        <label for="inputEnableRandomX1GBPages" class="col-sm-2 col-form-label">Разрешить майнерам 1GB Pages для RandomX</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableRandomX1GBPages" name="EnableRandomX1GBPages">
                                 <option value="0">Disallow</option>
@@ -350,25 +350,25 @@
                 <div class="accordion-body">
                     <!-- Enable OC-Profiles -->
                     <div class="mb-3 row">
-                        <label for="inputEnableOCProfiles" class="col-sm-2 col-form-label">Enable OC-Profiles</label>
+                        <label for="inputEnableOCProfiles" class="col-sm-2 col-form-label">Включить профили разгона</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableOCProfiles" name="EnableOCProfiles">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputEnableOCProfilesHelp" class="form-text">Enable custom overclocking profiles in ocprofiles.config.txt</div>
+                            <div id="inputEnableOCProfilesHelp" class="form-text">Включить пользовательские профили разгона в ocprofiles.config.txt</div>
                         </div>
                     </div>
 
                     <!-- Enable Voltage OC -->
                     <div class="mb-3 row is--ocprofiles">
-                        <label for="inputEnableOCVoltage" class="col-sm-2 col-form-label">Enable Voltage OC</label>
+                        <label for="inputEnableOCVoltage" class="col-sm-2 col-form-label">Включить разгон напряжения</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableOCVoltage" name="EnableOCVoltage">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputEnableOCVoltageHelp" class="form-text">Enable custom overclocking voltage setting in ocprofiles.config.txt</div>
+                            <div id="inputEnableOCVoltageHelp" class="form-text">Включить настройку напряжения разгона в ocprofiles.config.txt</div>
                         </div>
                     </div>
 
@@ -376,25 +376,25 @@
                     <div class="is--linux">
                         <!-- Set All PStates -->
                         <div class="mb-3 row is--ocprofiles">
-                            <label for="inputEnableOCLinuxSetAllPStates" class="col-sm-2 col-form-label">Set All PStates</label>
+                            <label for="inputEnableOCLinuxSetAllPStates" class="col-sm-2 col-form-label">Установить все PStates</label>
                             <div class="col-sm-10">
                                 <select class="form-select" id="inputEnableOCLinuxSetAllPStates" name="EnableOCLinuxSetAllPStates">
                                     <option value="0">Disable</option>
                                     <option value="1">Enable</option>
                                 </select>
-                                <div id="inputEnableOCLinuxSetAllPStatesHelp" class="form-text">Enable setting memory/core offsets to all PStates, instead of the highest only.</div>
+                                <div id="inputEnableOCLinuxSetAllPStatesHelp" class="form-text">Устанавливать смещения памяти/ядра для всех PStates, а не только максимального.</div>
                             </div>
                         </div>
 
                         <!-- Force PState -->
                         <div class="mb-3 row is--ocprofiles">
-                            <label for="inputEnableOCLinuxForcePState" class="col-sm-2 col-form-label">Force PState</label>
+                            <label for="inputEnableOCLinuxForcePState" class="col-sm-2 col-form-label">Принудительный PState</label>
                             <div class="col-sm-10">
                                 <select class="form-select" id="inputEnableOCLinuxForcePState" name="EnableOCLinuxForcePState">
                                     <option value="0">Disable</option>
                                     <option value="1">Enable</option>
                                 </select>
-                                <div id="inputEnableOCLinuxForcePStateHelp" class="form-text">Force all GPUs into workload P-State, even when not mining.</div>
+                                <div id="inputEnableOCLinuxForcePStateHelp" class="form-text">Принудительно переводить все GPU в рабочий P-State, даже без майнинга.</div>
                             </div>
                         </div>
                     </div>
@@ -412,15 +412,15 @@
                 <div class="accordion-body">
                     <!-- Powerprice -->
                     <div class="mb-3 row">
-                        <label for="inputPowerPrice" class="col-sm-2 col-form-label">Powerprice</label>
+                        <label for="inputPowerPrice" class="col-sm-2 col-form-label">Тариф электроэнергии</label>
                         <div class="col-sm-10">
                             <div class="input-group">
                                 <input type="number" class="form-control" id="inputPowerPrice" name="PowerPrice" min="0" step="0.00000001"
                                        data-number-to-fixed="8" data-number-stepfactor="100000000"
-                                       placeholder="Price of 1kW/h (kilowatt per hour) that your electricity supplier charges"
+                                       placeholder="Цена 1 кВт·ч, которую берёт поставщик электроэнергии"
                                        aria-describedby="addto-inputPowerPrice" style="width:auto;">
                                 <input type="text" class="form-control" id="inputPowerPriceCurrency" name="PowerPriceCurrency" maxlength="3"
-                                       placeholder="ISO currency code (three letters) of your PowerPrice" style="width:64px;text-transform:uppercase;">
+                                       placeholder="ISO-код валюты тарифа (три буквы)" style="width:64px;text-transform:uppercase;">
                                 <span class="input-group-text" id="addto-inputPowerPrice">per kW/h</span>
                             </div>
                         </div>
@@ -428,12 +428,12 @@
 
                     <!-- Power Offset Watt -->
                     <div class="mb-3 row">
-                        <label for="inputPowerOffset" class="col-sm-2 col-form-label">Power Offset Watt</label>
+                        <label for="inputPowerOffset" class="col-sm-2 col-form-label">Поправка мощности (Вт)</label>
                         <div class="col-sm-10">
                             <div class="input-group">
                                 <input type="number" class="form-control" id="inputPowerOffset" name="PowerOffset" min="0" step="1"
                                        data-number-to-fixed="0" data-number-stepfactor="1"
-                                       placeholder="Power offset to allow consideration for overhead power" aria-describedby="addto-inputPowerOffset">
+                                       placeholder="Поправка на накладные расходы электроэнергии (Вт)" aria-describedby="addto-inputPowerOffset">
                                 <span class="input-group-text" id="addto-inputPowerOffset">Watt</span>
                             </div>
                         </div>
@@ -441,12 +441,12 @@
 
                     <!-- Power Offset Percent -->
                     <div class="mb-3 row">
-                        <label for="inputPowerOffsetPercent" class="col-sm-2 col-form-label">Power Offset Percent</label>
+                        <label for="inputPowerOffsetPercent" class="col-sm-2 col-form-label">Процентная поправка мощности</label>
                         <div class="col-sm-10">
                             <div class="input-group">
                                 <input type="number" class="form-control" id="inputPowerOffsetPercent" name="PowerOffsetPercent" min="0" max="100" step="1"
                                        data-number-to-fixed="0" data-number-stepfactor="1"
-                                       placeholder="Power offset to allow consideration for overhead power in percent"
+                                       placeholder="Процентная поправка на накладные расходы электроэнергии"
                                        aria-describedby="addto-inputPowerOffsetPercent">
                                 <span class="input-group-text" id="addto-inputPowerOffsetPercent">%</span>
                             </div>
@@ -455,7 +455,7 @@
 
                     <!-- CPU Power/TDP -->
                     <div class="mb-3 row">
-                        <label for="inputPowerCPUtdp" class="col-sm-2 col-form-label">CPU max. Power/TDP</label>
+                        <label for="inputPowerCPUtdp" class="col-sm-2 col-form-label">Макс. мощность/TDP CPU</label>
                         <div class="col-sm-10">
                             <div class="input-group">
                                 <input type="number" class="form-control" id="inputPowerCPUtdp" name="PowerCPUtdp" min="0" step="1"
@@ -471,11 +471,11 @@
 
                     <!-- Octopus Tariff Code -->
                     <div class="mb-3 row">
-                        <label for="inputOctopusTariffCode" class="col-sm-2 col-form-label">Octopus Tariff Code</label>
+                        <label for="inputOctopusTariffCode" class="col-sm-2 col-form-label">Код тарифа Octopus</label>
                         <div class="col-sm-10">
                             <input type="text" class="form-control" id="inputOctopusTariffCode" name="OctopusTariffCode" placeholder="E-1R-...">
                             <div id="inputOctopusTariffCodeHelp" class="form-text">
-                                If you live in the UK and are an Octopus customer, you can let RainbowMiner pull the variable energy prices.
+                                Если вы в Великобритании и клиент Octopus, Bitcoin One Hour может получать переменные тарифы на электроэнергию.
                                 Just enter your current tariff code.<br />
                                 It's in the format E-1R-{product_code}-{region_code}, where product code is something like SILVER-2017-1, AGILE-18-02-21, ... and
                                 region code is a capital letter, range A to P.
@@ -485,18 +485,18 @@
 
                     <!-- Power Price API -->
                     <div class="mb-3 row">
-                        <label for="inputPowerPriceApi" class="col-sm-2 col-form-label">Power Price API</label>
+                        <label for="inputPowerPriceApi" class="col-sm-2 col-form-label">API тарифа электроэнергии</label>
                         <div class="col-sm-10">
                             <input type="text" class="form-control" id="inputPowerPriceApi" name="PowerPriceApi" placeholder="http://..">
                             <div id="inputPowerPriceApiHelp" class="form-text">
-                                Connect RainbowMiner to a power price API like NodeRed. The API needs to return either a plain number or a JSON formatted string
+                                Подключите Bitcoin One Hour к API тарифа на электроэнергию (например NodeRed). API должен возвращать число или JSON-строку
                             </div>
                         </div>
                     </div>
 
                     <!-- Power Price API Value -->
                     <div class="mb-3 row">
-                        <label for="inputPowerPriceApiValue" class="col-sm-2 col-form-label">Power Price API Value</label>
+                        <label for="inputPowerPriceApiValue" class="col-sm-2 col-form-label">Значение API тарифа</label>
                         <div class="col-sm-10">
                             <input type="text" class="form-control" id="inputPowerPriceApiValue" name="PowerPriceApiValue" placeholder="">
                             <div id="inputPowerPriceApiValueHelp" class="form-text">
@@ -508,34 +508,34 @@
 
                     <!-- Power Price API Interval -->
                     <div class="mb-3 row">
-                        <label for="inputPowerPriceApiInterval" class="col-sm-2 col-form-label">Power Price API Interval</label>
+                        <label for="inputPowerPriceApiInterval" class="col-sm-2 col-form-label">Интервал API тарифа</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="0" step="30" class="form-control" id="inputPowerPriceApiInterval" name="PowerPriceApiInterval" placeholder="Enter interval in seconds">
+                                <input type="number" min="0" step="30" class="form-control" id="inputPowerPriceApiInterval" name="PowerPriceApiInterval" placeholder="Введите интервал в секундах">
                                 <span class="input-group-text">seconds</span>
                             </div>
                             <div id="inputPowerPriceApiIntervalHelp" class="form-text">
-                                Enter the call-interval for the PowerPriceApi in seconds. Set to 0 to use RainbowMiner's base interval.
+                                Интервал опроса PowerPriceApi в секундах. 0 — использовать базовый интервал Bitcoin One Hour.
                             </div>
                         </div>
                     </div>
 
                     <!-- Fixed Cost per Day -->
                     <div class="mb-3 row">
-                        <label for="inputFixedCostPerDay" class="col-sm-2 col-form-label">Fixed Cost per Day</label>
+                        <label for="inputFixedCostPerDay" class="col-sm-2 col-form-label">Фиксированные расходы в день</label>
                         <div class="col-sm-10">
                             <div class="input-group">
                                 <input type="number" class="form-control" id="inputFixedCostPerDay" name="FixedCostPerDay" min="0" step="0.00000001"
                                        data-number-to-fixed="8" data-number-stepfactor="100000000"
-                                       placeholder="Enter cumulative fixed costs per day" aria-describedby="addto-inputFixedCostPerDay">
-                                <span class="input-group-text" id="addto-inputFixedCostPerDay">per day</span>
+                                       placeholder="Введите суммарные фиксированные расходы в день" aria-describedby="addto-inputFixedCostPerDay">
+                                <span class="input-group-text" id="addto-inputFixedCostPerDay">в день</span>
                             </div>
                         </div>
                     </div>
 
                     <!-- Use Powerprice -->
                     <div class="mb-3 row">
-                        <label for="inputUsePowerPrice" class="col-sm-2 col-form-label">Use Powerprice</label>
+                        <label for="inputUsePowerPrice" class="col-sm-2 col-form-label">Использовать тариф</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputUsePowerPrice" name="UsePowerPrice">
                                 <option value="0">Disable</option>
@@ -546,7 +546,7 @@
 
                     <!-- Check Profitability -->
                     <div class="mb-3 row">
-                        <label for="inputCheckProfitability" class="col-sm-2 col-form-label">Check Profitability</label>
+                        <label for="inputCheckProfitability" class="col-sm-2 col-form-label">Проверять прибыльность</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputCheckProfitability" name="CheckProfitability">
                                 <option value="0">Disable</option>
@@ -557,12 +557,12 @@
 
                     <!-- Profitability Level -->
                     <div class="mb-3 row">
-                        <label for="inputProfitabilityLevel" class="col-sm-2 col-form-label">Profitability Level</label>
+                        <label for="inputProfitabilityLevel" class="col-sm-2 col-form-label">Уровень прибыльности</label>
                         <div class="col-sm-10">
                             <div class="input-group">
                                 <input type="number" class="form-control" id="inputProfitabilityLevel" name="ProfitabilityLevel" step="0.00000001"
                                        data-number-to-fixed="8" data-number-stepfactor="100000000"
-                                       placeholder="Enter profitability level in BTC" aria-describedby="addto-inputFixedCostPerDay">
+                                       placeholder="Введите уровень прибыльности в BTC" aria-describedby="addto-inputFixedCostPerDay">
                                 <span class="input-group-text" id="addto-inputProfitabilityLevel">BTC</span>
                             </div>
                         </div>
@@ -570,7 +570,7 @@
 
                     <!-- Enable Heat Control -->
                     <div class="mb-3 row">
-                        <label for="inputEnableMiningHeatControl" class="col-sm-2 col-form-label">Enable Heat Control</label>
+                        <label for="inputEnableMiningHeatControl" class="col-sm-2 col-form-label">Включить контроль нагрева</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableMiningHeatControl" name="EnableMiningHeatControl">
                                 <option value="0">Disable</option>
@@ -581,7 +581,7 @@
 
                     <!-- Heat Control -->
                     <div class="mb-3 row">
-                        <label for="inputMiningHeatControl" class="col-sm-2 col-form-label">Heat Control</label>
+                        <label for="inputMiningHeatControl" class="col-sm-2 col-form-label">Контроль нагрева</label>
                         <div class="col-sm-6">
                             <input type="range" class="form-range" min="0" max="5" step="0.1" id="inputMiningHeatControl" name="MiningHeatControl">
                         </div>
@@ -603,9 +603,9 @@
                 <div class="accordion-body">
                     <!-- Machine's API Port -->
                     <div class="mb-3 row">
-                        <label for="inputAPIport" class="col-sm-2 col-form-label">Machine's API port</label>
+                        <label for="inputAPIport" class="col-sm-2 col-form-label">Порт API машины</label>
                         <div class="col-sm-10">
-                            <input type="number" min="80" max="65535" step="1" class="form-control" id="inputAPIport" name="APIport" placeholder="If needed, choose a different API port">
+                            <input type="number" min="80" max="65535" step="1" class="form-control" id="inputAPIport" name="APIport" placeholder="При необходимости выберите другой порт API">
                         </div>
                     </div>
 
@@ -622,57 +622,57 @@
 
                     <!-- Username -->
                     <div class="mb-3 row is--auth">
-                        <label for="inputAPIuser" class="col-sm-2 col-form-label">Machine's Username</label>
+                        <label for="inputAPIuser" class="col-sm-2 col-form-label">Имя пользователя машины</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputAPIuser" name="APIuser" placeholder="Enter an API username">
+                            <input type="text" class="form-control" id="inputAPIuser" name="APIuser" placeholder="Введите имя пользователя API">
                         </div>
                     </div>
 
                     <!-- Password -->
                     <div class="mb-3 row is--auth">
-                        <label for="inputAPIpassword" class="col-sm-2 col-form-label">Machine's Password</label>
+                        <label for="inputAPIpassword" class="col-sm-2 col-form-label">Пароль машины</label>
                         <div class="col-sm-10">
                             <input type="password" class="form-control" id="inputAPIpassword" name="APIpassword">
-                            <div class="form-text" id="helpAPIpassword">Leave empty for no change or check &rarr; <input type="checkbox" class="form-check-input" id="inputResetAPIpassword" name="ResetAPIpassword" /> to clear password</div>
+                            <div class="form-text" id="helpAPIpassword">Оставьте пустым без изменений или отметьте &rarr; <input type="checkbox" class="form-check-input" id="inputResetAPIpassword" name="ResetAPIpassword" /> для очистки пароля</div>
                         </div>
                     </div>
 
                     <!-- Max Login Attempts -->
                     <div class="mb-3 row is--auth">
-                        <label for="inputAPImaxLoginAttemps" class="col-sm-2 col-form-label">Max. Login Attempts</label>
+                        <label for="inputAPImaxLoginAttemps" class="col-sm-2 col-form-label">Макс. попыток входа</label>
                         <div class="col-sm-10">
-                            <input type="number" min="0" step="1" class="form-control" id="inputAPImaxLoginAttemps" name="APImaxLoginAttemps" placeholder="Maximum number of failed login attempts">
-                            <div id="inputAPImaxLoginAttempsHelp" class="form-text">Maximum number of failed login attempts, until IP gets blocked (0=turn off).</div>
+                            <input type="number" min="0" step="1" class="form-control" id="inputAPImaxLoginAttemps" name="APImaxLoginAttemps" placeholder="Максимум неудачных попыток входа">
+                            <div id="inputAPImaxLoginAttempsHelp" class="form-text">Максимум неудачных попыток входа до блокировки IP (0 = отключить).</div>
                         </div>
                     </div>
 
                     <!-- Block IP Time -->
                     <div class="mb-3 row is--auth">
-                        <label for="inputAPIblockLoginAttemptsTime" class="col-sm-2 col-form-label">Block IP Time</label>
+                        <label for="inputAPIblockLoginAttemptsTime" class="col-sm-2 col-form-label">Время блокировки IP</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputAPIblockLoginAttemptsTime" name="APIblockLoginAttemptsTime" placeholder="Enter block time">
-                            <div class="form-text">Enter timespan for IP blocking after failed login attempts (e.g., 1h=one hour, default unit is seconds).</div>
+                            <input type="text" class="form-control" id="inputAPIblockLoginAttemptsTime" name="APIblockLoginAttemptsTime" placeholder="Введите время блокировки">
+                            <div class="form-text">Время блокировки IP после неудачных попыток входа (например 1h = один час, по умолчанию секунды).</div>
                         </div>
                     </div>
 
                     <!-- Parallel API Threads -->
                     <div class="mb-3 row">
-                        <label for="inputAPIthreads" class="col-sm-2 col-form-label">Parallel API Threads</label>
+                        <label for="inputAPIthreads" class="col-sm-2 col-form-label">Параллельные потоки API</label>
                         <div class="col-sm-10">
-                            <input type="number" min="0" max="100" step="1" class="form-control" id="inputAPIthreads" name="APIthreads" placeholder="Maximum number of parallel API threads (0=automatic)">
-                            <div class="form-text">Enter the maximum parallel API threads (or set to 0 for automatic).</div>
+                            <input type="number" min="0" max="100" step="1" class="form-control" id="inputAPIthreads" name="APIthreads" placeholder="Максимум параллельных потоков API (0 = авто)">
+                            <div class="form-text">Максимум параллельных потоков API (или 0 для автоматического режима).</div>
                         </div>
                     </div>
 
                     <!-- Lock Config -->
                     <div class="mb-3 row">
-                        <label for="inputAPIlockConfig" class="col-sm-2 col-form-label">Lock Config</label>
+                        <label for="inputAPIlockConfig" class="col-sm-2 col-form-label">Блокировка конфигурации</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputAPIlockConfig" name="APIlockConfig">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div class="form-text">Lock config files to prevent API/localhost changes. Warning: config.txt must be edited manually to reset.</div>
+                            <div class="form-text">Блокировать файлы конфигурации от изменений через API. Внимание: config.txt нужно редактировать вручную для сброса.</div>
                         </div>
                     </div>
                 </div>
@@ -689,12 +689,12 @@
                 <div class="accordion-body">
                     <!-- Run Mode -->
                     <div class="mb-3 row">
-                        <label for="inputRunMode" class="col-sm-2 col-form-label">Run Mode</label>
+                        <label for="inputRunMode" class="col-sm-2 col-form-label">Режим работы</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputRunMode" name="RunMode">
-                                <option value="standalone">Standalone</option>
-                                <option value="client">Machine is a Client</option>
-                                <option value="server">Machine is a Server</option>
+                                <option value="standalone">Автономный</option>
+                                <option value="client">Машина — клиент</option>
+                                <option value="server">Машина — сервер</option>
                             </select>
                         </div>
                     </div>
@@ -702,40 +702,40 @@
                     <div class="is--client">
                         <!-- Server Name or IP -->
                         <div class="mb-3 row">
-                            <label for="inputServerName" class="col-sm-2 col-form-label">Server Name or IP</label>
+                            <label for="inputServerName" class="col-sm-2 col-form-label">Имя или IP сервера</label>
                             <div class="col-sm-10">
-                                <input type="text" class="form-control" id="inputServerName" name="MinerServerName" placeholder="Enter the server's name or IP-address">
+                                <input type="text" class="form-control" id="inputServerName" name="MinerServerName" placeholder="Введите имя или IP-адрес сервера">
                             </div>
                         </div>
 
                         <!-- Server's API Port -->
                         <div class="mb-3 row">
-                            <label for="inputServerPort" class="col-sm-2 col-form-label">Server's API Port</label>
+                            <label for="inputServerPort" class="col-sm-2 col-form-label">Порт API сервера</label>
                             <div class="col-sm-10">
-                                <input type="number" min="80" max="65535" step="1" class="form-control" id="inputServerPort" name="ServerPort" placeholder="Enter the server's API port">
+                                <input type="number" min="80" max="65535" step="1" class="form-control" id="inputServerPort" name="ServerPort" placeholder="Введите порт API сервера">
                             </div>
                         </div>
 
                         <!-- Server Username -->
                         <div class="mb-3 row">
-                            <label for="inputServerUser" class="col-sm-2 col-form-label">Server's Username</label>
+                            <label for="inputServerUser" class="col-sm-2 col-form-label">Имя пользователя сервера</label>
                             <div class="col-sm-10">
-                                <input type="text" class="form-control" id="inputServerUser" name="MinerServerUser" placeholder="If auth is enabled, enter username">
+                                <input type="text" class="form-control" id="inputServerUser" name="MinerServerUser" placeholder="Если включена авторизация, введите имя пользователя">
                             </div>
                         </div>
 
                         <!-- Server Password -->
                         <div class="mb-3 row">
-                            <label for="inputServerPassword" class="col-sm-2 col-form-label">Server's Password</label>
+                            <label for="inputServerPassword" class="col-sm-2 col-form-label">Пароль сервера</label>
                             <div class="col-sm-10">
                                 <input type="password" class="form-control" id="inputServerPassword" name="ServerPassword">
-                                <div class="form-text" id="helpServerPassword">Leave empty for no change or check &rarr; <input type="checkbox" class="form-check-input" id="inputResetServerPassword" name="ResetServerPassword" /> to clear password</div>
+                                <div class="form-text" id="helpServerPassword">Оставьте пустым без изменений или отметьте &rarr; <input type="checkbox" class="form-check-input" id="inputResetServerPassword" name="ResetServerPassword" /> для очистки пароля</div>
                             </div>
                         </div>
 
                         <!-- Use Server's Config -->
                         <div class="mb-3 row">
-                            <label for="inputEnableServerConfig" class="col-sm-2 col-form-label">Use Server's Config</label>
+                            <label for="inputEnableServerConfig" class="col-sm-2 col-form-label">Использовать конфиг сервера</label>
                             <div class="col-sm-10">
                                 <select class="form-select" id="inputEnableServerConfig" name="EnableServerConfig">
                                     <option value="0">Disable</option>
@@ -746,15 +746,15 @@
 
                         <!-- Client-Group Name -->
                         <div class="mb-3 row is--serverconfig">
-                            <label for="inputGroupName" class="col-sm-2 col-form-label">Client-Group Name</label>
+                            <label for="inputGroupName" class="col-sm-2 col-form-label">Имя клиентской группы</label>
                             <div class="col-sm-10">
-                                <input type="text" class="form-control" id="inputGroupName" name="GroupName" placeholder="Group name for shared config">
+                                <input type="text" class="form-control" id="inputGroupName" name="GroupName" placeholder="Имя группы для общей конфигурации">
                             </div>
                         </div>
 
                         <!-- Server Config Files -->
                         <div class="mb-3 row is--serverconfig">
-                            <div class="col-sm-2 col-form-label">Select Server Config Files</div>
+                            <div class="col-sm-2 col-form-label">Выберите файлы конфигурации сервера</div>
                             <div class="col-sm-10" id="serverconfigname">
                                 <!-- Add dynamic content here -->
                             </div>
@@ -774,7 +774,7 @@
                 <div class="accordion-body">
                     <!-- Enable Reporting -->
                     <div class="mb-3 row">
-                        <label for="inputEnableMinerStatus" class="col-sm-2 col-form-label">Enable Reporting</label>
+                        <label for="inputEnableMinerStatus" class="col-sm-2 col-form-label">Включить отчёты</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableMinerStatus" name="EnableMinerStatus">
                                 <option value="0">Disable</option>
@@ -785,26 +785,26 @@
 
                     <!-- Miner Status Key -->
                     <div class="mb-3 row is--reporting">
-                        <label for="inputMinerStatusKey" class="col-sm-2 col-form-label">Miner Status Key</label>
+                        <label for="inputMinerStatusKey" class="col-sm-2 col-form-label">Ключ статуса майнера</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputMinerStatusKey" name="MinerStatusKey" placeholder="Enter your miner monitoring status key (or 'new' to create one)">
-                            <div id="inputMinerStatusKeyHelp" class="form-text">Enter your miner monitoring status key (or 'new' to create one).</div>
+                            <input type="text" class="form-control" id="inputMinerStatusKey" name="MinerStatusKey" placeholder="Введите ключ мониторинга майнеров (или 'new' для создания нового)">
+                            <div id="inputMinerStatusKeyHelp" class="form-text">Введите ключ мониторинга майнеров (или 'new' для создания нового).</div>
                         </div>
                     </div>
 
                     <!-- Show Remote Machines -->
                     <div class="mb-3 row">
-                        <label for="inputShowRemoteMachines" class="col-sm-2 col-form-label">Show Remote Machines</label>
+                        <label for="inputShowRemoteMachines" class="col-sm-2 col-form-label">Показывать удалённые машины</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputShowRemoteMachines" name="ShowRemoteMachines">
-                                <option value="">Only if is Server</option>
+                                <option value="">Только если сервер</option>
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputShowRemoteMachinesHelp" class="form-text">Controls whether this machine displays the status of other machines using the same Miner Status Key.<br />
+                            <div id="inputShowRemoteMachinesHelp" class="form-text">Управляет отображением статуса других машин с тем же ключом Ключ статуса майнера.<br />
                                 <ul>
-                                    <li>Server mode: By default, only Server machines show connected Clients.</li>
-                                    <li>Standalone/Client mode: Normally show only their own status. Enabling this option lets them display all other machines with the same Miner Status Key.</li>
+                                    <li>Режим сервера: по умолчанию только серверы показывают подключённых клиентов.</li>
+                                    <li>Автономный/клиент: обычно показывают только свой статус. При включении — все машины с тем же ключом.</li>
                                 </ul>
                                 <strong>Warning:</strong> Enabling this on many machines can cause significant extra web traffic.
                             </div>
@@ -813,26 +813,26 @@
 
                     <!-- Miner Status Email -->
                     <div class="mb-3 row is--reporting">
-                        <label for="inputMinerStatusEmail" class="col-sm-2 col-form-label">Miner Status Email</label>
+                        <label for="inputMinerStatusEmail" class="col-sm-2 col-form-label">Email статуса майнера</label>
                         <div class="col-sm-10">
-                            <input type="email" class="form-control" id="inputMinerStatusEmail" name="MinerStatusEmail" placeholder="Enter an offline notification email">
+                            <input type="email" class="form-control" id="inputMinerStatusEmail" name="MinerStatusEmail" placeholder="Введите email для уведомления об офлайне">
                         </div>
                     </div>
 
                     <!-- Pushover Key -->
                     <div class="mb-3 row is--reporting">
-                        <label for="inputPushOverUserKey" class="col-sm-2 col-form-label">Pushover Key</label>
+                        <label for="inputPushOverUserKey" class="col-sm-2 col-form-label">Ключ Pushover</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputPushOverUserKey" name="PushOverUserKey" placeholder="Enter your https://pushover.net user key">
+                            <input type="text" class="form-control" id="inputPushOverUserKey" name="PushOverUserKey" placeholder="Введите ключ пользователя https://pushover.net">
                         </div>
                     </div>
 
                     <!-- Miner Status Max Temp -->
                     <div class="mb-3 row is--reporting">
-                        <label for="inputMinerStatusMaxTemp" class="col-sm-2 col-form-label">Miner Status Max-Temp</label>
+                        <label for="inputMinerStatusMaxTemp" class="col-sm-2 col-form-label">Макс. температура статуса</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="0" max="100" step="1" class="form-control" id="inputMinerStatusMaxTemp" name="MinerStatusMaxTemp" placeholder="Enter maximum allowed GPU temperature">
+                                <input type="number" min="0" max="100" step="1" class="form-control" id="inputMinerStatusMaxTemp" name="MinerStatusMaxTemp" placeholder="Введите максимально допустимую температуру GPU">
                                 <span class="input-group-text">°C</span>
                             </div>
                         </div>
@@ -840,10 +840,10 @@
 
                     <!-- Max Crashes Per Hour -->
                     <div class="mb-3 row is--reporting">
-                        <label for="inputMinerStatusMaxCrashesPerHour" class="col-sm-2 col-form-label">Max. Crashes Per Hour</label>
+                        <label for="inputMinerStatusMaxCrashesPerHour" class="col-sm-2 col-form-label">Макс. сбоев в час</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="-1" step="1" class="form-control" id="inputMinerStatusMaxCrashesPerHour" name="MinerStatusMaxCrashesPerHour" placeholder="Enter maximum allowed crashes per hour">
+                                <input type="number" min="-1" step="1" class="form-control" id="inputMinerStatusMaxCrashesPerHour" name="MinerStatusMaxCrashesPerHour" placeholder="Введите максимум сбоев в час">
                                 <span class="input-group-text">cph</span>
                             </div>
                         </div>
@@ -851,10 +851,10 @@
 
                     <!-- Hard Disk Min Free Space -->
                     <div class="mb-3 row is--reporting">
-                        <label for="inputDiskMinGB" class="col-sm-2 col-form-label">Hard Disk Min. Free Space</label>
+                        <label for="inputDiskMinGB" class="col-sm-2 col-form-label">Мин. свободное место на диске</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="0" step="0.5" class="form-control" id="inputDiskMinGB" name="DiskMinGB" placeholder="Enter minimum free space on Hard Drive">
+                                <input type="number" min="0" step="0.5" class="form-control" id="inputDiskMinGB" name="DiskMinGB" placeholder="Введите минимум свободного места на диске">
                                 <span class="input-group-text">GB</span>
                             </div>
                         </div>
@@ -873,7 +873,7 @@
                 <div class="accordion-body">
                     <!-- Enable Automatic Update -->
                     <div class="mb-3 row">
-                        <label for="inputEnableAutoUpdate" class="col-sm-2 col-form-label">Enable Automatic Update</label>
+                        <label for="inputEnableAutoUpdate" class="col-sm-2 col-form-label">Включить автообновление</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableAutoUpdate" name="EnableAutoUpdate">
                                 <option value="0">Disable</option>
@@ -884,25 +884,25 @@
 
                     <!-- Updates During Pause -->
                     <div class="mb-3 row">
-                        <label for="inputEnableUpdateDuringPause" class="col-sm-2 col-form-label">Updates During Pause</label>
+                        <label for="inputEnableUpdateDuringPause" class="col-sm-2 col-form-label">Обновления на паузе</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableUpdateDuringPause" name="EnableUpdateDuringPause">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputEnableUpdateDuringPauseHelp" class="form-text">Allow automatic updates, even if RainbowMiner is paused.</div>
+                            <div id="inputEnableUpdateDuringPauseHelp" class="form-text">Разрешить автоматические обновления, даже если Bitcoin One Hour на паузе.</div>
                         </div>
                     </div>
 
                     <!-- Scheduled Updates -->
                     <div class="mb-3 row">
-                        <label for="inputEnableUpdateWhenScheduled" class="col-sm-2 col-form-label">Scheduled Updates</label>
+                        <label for="inputEnableUpdateWhenScheduled" class="col-sm-2 col-form-label">Обновления по расписанию</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableUpdateWhenScheduled" name="EnableUpdateWhenScheduled">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div id="inputEnableUpdateWhenScheduledHelp" class="form-text">Restrict automatic updates to when the scheduler allows (set EnableUpdate to "1" in scheduler.config.txt).</div>
+                            <div id="inputEnableUpdateWhenScheduledHelp" class="form-text">Ограничить автообновления расписанием (установите EnableUpdate в "1" в scheduler.config.txt).</div>
                         </div>
                     </div>
                 </div>
@@ -922,82 +922,82 @@
                         <label for="inputInterval" class="col-sm-2 col-form-label">Interval</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="20" step="1" class="form-control" id="inputInterval" name="Interval" placeholder="Enter interval in seconds">
+                                <input type="number" min="20" step="1" class="form-control" id="inputInterval" name="Interval" placeholder="Введите интервал в секундах">
                                 <span class="input-group-text">seconds</span>
                             </div>
-                            <div class="form-text">Enter the script's loop interval in seconds.</div>
+                            <div class="form-text">Интервал цикла скрипта в секундах.</div>
                         </div>
                     </div>
 
                     <!-- Minimum Mining Intervals -->
                     <div class="mb-3 row">
-                        <label for="inputMinimumMiningIntervals" class="col-sm-2 col-form-label">Min. Mining Intervals</label>
+                        <label for="inputMinimumMiningIntervals" class="col-sm-2 col-form-label">Мин. интервалов майнинга</label>
                         <div class="col-sm-10">
-                            <input type="number" min="1" step="1" class="form-control" id="inputMinimumMiningIntervals" name="MinimumMiningIntervals" placeholder="Minimum mining intervals before the regular loop starts">
-                            <div class="form-text">Minimum mining intervals before the regular loop starts.</div>
+                            <input type="number" min="1" step="1" class="form-control" id="inputMinimumMiningIntervals" name="MinimumMiningIntervals" placeholder="Минимум интервалов майнинга до начала обычного цикла">
+                            <div class="form-text">Минимум интервалов майнинга до начала обычного цикла.</div>
                         </div>
                     </div>
 
                     <!-- Benchmark Interval -->
                     <div class="mb-3 row">
-                        <label for="inputBenchmarkInterval" class="col-sm-2 col-form-label">Benchmark Interval</label>
+                        <label for="inputBenchmarkInterval" class="col-sm-2 col-form-label">Интервал бенчмарка</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="20" max="300" step="1" class="form-control" id="inputBenchmarkInterval" name="BenchmarkInterval" placeholder="Enter benchmark interval in seconds">
+                                <input type="number" min="20" max="300" step="1" class="form-control" id="inputBenchmarkInterval" name="BenchmarkInterval" placeholder="Введите интервал бенчмарка в секундах">
                                 <span class="input-group-text">seconds</span>
                             </div>
-                            <div class="form-text">Enter the script's loop interval in seconds, used for benchmarks.</div>
+                            <div class="form-text">Интервал цикла скрипта в секундах для бенчмарков.</div>
                         </div>
                     </div>
 
                     <!-- Restart Timespan -->
                     <div class="mb-3 row">
-                        <label for="inputRestartRBMTimespan" class="col-sm-2 col-form-label">Restart RainbowMiner after a timespan</label>
+                        <label for="inputRestartRBMTimespan" class="col-sm-2 col-form-label">Перезапуск Bitcoin One Hour по времени</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputRestartRBMTimespan" name="RestartRBMTimespan" placeholder="Enter maximum runtime until restart">
-                            <div class="form-text">Enter maximum runtime until restart in seconds (e.g., 1h = one hour, default unit is seconds).</div>
+                            <input type="text" class="form-control" id="inputRestartRBMTimespan" name="RestartRBMTimespan" placeholder="Введите максимальное время работы до перезапуска">
+                            <div class="form-text">Максимальное время работы до перезапуска в секундах (например 1h = один час, по умолчанию секунды).</div>
                         </div>
                     </div>
 
                     <!-- Restart Memory -->
                     <div class="mb-3 row">
-                        <label for="inputRestartRBMMemory" class="col-sm-2 col-form-label">Restart RainbowMiner after Memory</label>
+                        <label for="inputRestartRBMMemory" class="col-sm-2 col-form-label">Перезапуск Bitcoin One Hour по памяти</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputRestartRBMMemory" name="RestartRBMMemory" placeholder="Enter memory limit">
-                            <div class="form-text">Enter maximum memory usage until restart (e.g., 1.2G = 1.2 Gigabytes, default unit is bytes).</div>
+                            <input type="text" class="form-control" id="inputRestartRBMMemory" name="RestartRBMMemory" placeholder="Введите лимит памяти">
+                            <div class="form-text">Максимальное использование памяти до перезапуска (например 1.2G = 1.2 ГБ, по умолчанию байты).</div>
                         </div>
                     </div>
 
                     <!-- Fastlane for Benchmark -->
                     <div class="mb-3 row">
-                        <label for="inputEnableFastlaneBenchmark" class="col-sm-2 col-form-label">Fastlane for Benchmark</label>
+                        <label for="inputEnableFastlaneBenchmark" class="col-sm-2 col-form-label">Быстрый канал бенчмарка</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputEnableFastlaneBenchmark" name="EnableFastlaneBenchmark">
                                 <option value="0">Disable</option>
                                 <option value="1">Enable</option>
                             </select>
-                            <div class="form-text">If enabled, skips benchmarks and downloads live values from rbminer.net. This is very inaccurate.</div>
+                            <div class="form-text">При включении пропускает бенчмарки и загружает живые значения с rbminer.net. Очень неточно.</div>
                         </div>
                     </div>
 
                     <!-- Fastlane Benchmark Settings -->
                     <div class="mb-3 row is--fastlane">
-                        <label for="inputFastlaneBenchmarkTypeCPU" class="col-sm-2 col-form-label">Fastlane CPU values</label>
+                        <label for="inputFastlaneBenchmarkTypeCPU" class="col-sm-2 col-form-label">Значения Fastlane для CPU</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputFastlaneBenchmarkTypeCPU" name="FastlaneBenchmarkTypeCPU">
-                                <option value="avg">Live Average</option>
-                                <option value="min">Live Minimum</option>
-                                <option value="max">Live Maximum</option>
+                                <option value="avg">Среднее в реальном времени</option>
+                                <option value="min">Минимум в реальном времени</option>
+                                <option value="max">Максимум в реальном времени</option>
                             </select>
                         </div>
                     </div>
 
                     <!-- Switching Prevention -->
                     <div class="mb-3 row">
-                        <label for="inputSwitchingPrevention" class="col-sm-2 col-form-label">Switching Prevention</label>
+                        <label for="inputSwitchingPrevention" class="col-sm-2 col-form-label">Предотвращение переключений</label>
                         <div class="col-sm-10">
-                            <input type="number" min="0" max="10" step="1" class="form-control" id="inputSwitchingPrevention" name="SwitchingPrevention" placeholder="Adjust switching prevention">
-                            <div class="form-text">Higher values result in less switching of miners (0 to disable).</div>
+                            <input type="number" min="0" max="10" step="1" class="form-control" id="inputSwitchingPrevention" name="SwitchingPrevention" placeholder="Настройка предотвращения переключений">
+                            <div class="form-text">Большее значение — меньше переключений майнеров (0 = отключить).</div>
                         </div>
                     </div>
 
@@ -1006,7 +1006,7 @@
                         <label for="inputDelay" class="col-sm-2 col-form-label">Delay</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="0" step="1" class="form-control" id="inputDelay" name="Delay" placeholder="Enter delay in seconds">
+                                <input type="number" min="0" step="1" class="form-control" id="inputDelay" name="Delay" placeholder="Введите задержку в секундах">
                                 <span class="input-group-text">seconds</span>
                             </div>
                             <div class="form-text">Set a delay before each miner starts (use >0 to avoid BSOD).</div>
@@ -1015,34 +1015,34 @@
 
                     <!-- Pool Switching Hysteresis -->
                     <div class="mb-3 row">
-                        <label for="inputPoolSwitchingHysteresis" class="col-sm-2 col-form-label">Pool Switching Hysteresis</label>
+                        <label for="inputPoolSwitchingHysteresis" class="col-sm-2 col-form-label">Гистерезис переключения пулов</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="0" max="100" step="0.1" class="form-control" id="inputPoolSwitchingHysteresis" name="PoolSwitchingHysteresis" placeholder="Adjust pool-switching hysteresis">
+                                <input type="number" min="0" max="100" step="0.1" class="form-control" id="inputPoolSwitchingHysteresis" name="PoolSwitchingHysteresis" placeholder="Настройка гистерезиса переключения пулов">
                                 <span class="input-group-text">%</span>
                             </div>
-                            <div class="form-text">Higher values reduce pool-to-pool hopping (in %, 0 to disable).</div>
+                            <div class="form-text">Большее значение уменьшает скачки между пулами (в %, 0 = отключить).</div>
                         </div>
                     </div>
 
                     <!-- Miner Switching Hysteresis -->
                     <div class="mb-3 row">
-                        <label for="inputMinerSwitchingHysteresis" class="col-sm-2 col-form-label">Miner Switching Hysteresis</label>
+                        <label for="inputMinerSwitchingHysteresis" class="col-sm-2 col-form-label">Гистерезис переключения майнеров</label>
                         <div class="col-sm-10">
                             <div class="input-group">
-                                <input type="number" min="0" max="100" step="0.1" class="form-control" id="inputMinerSwitchingHysteresis" name="MinerSwitchingHysteresis" placeholder="Adjust miner-switching hysteresis">
+                                <input type="number" min="0" max="100" step="0.1" class="form-control" id="inputMinerSwitchingHysteresis" name="MinerSwitchingHysteresis" placeholder="Настройка гистерезиса переключения майнеров">
                                 <span class="input-group-text">%</span>
                             </div>
-                            <div class="form-text">Higher values reduce miner-to-miner hopping (in %, 0 to disable).</div>
+                            <div class="form-text">Большее значение уменьшает скачки между майнерами (в %, 0 = отключить).</div>
                         </div>
                     </div>
 
                     <!-- Max Activity Days -->
                     <div class="mb-3 row">
-                        <label for="inputMaxActivityDays" class="col-sm-2 col-form-label">Max. Activity Days</label>
+                        <label for="inputMaxActivityDays" class="col-sm-2 col-form-label">Макс. дней активности</label>
                         <div class="col-sm-10">
-                            <input type="number" min="1" step="1" class="form-control" id="inputMaxActivityDays" name="MaxActivityDays" placeholder="Activity history length in days">
-                            <div class="form-text">Length of activity history shown on localhost (in days).</div>
+                            <input type="number" min="1" step="1" class="form-control" id="inputMaxActivityDays" name="MaxActivityDays" placeholder="Длина истории активности в днях">
+                            <div class="form-text">Длина истории активности на localhost (в днях).</div>
                         </div>
                     </div>
 
@@ -1050,13 +1050,13 @@
                     <div class="mb-3 row">
                         <label for="inputProxy" class="col-sm-2 col-form-label">Proxy</label>
                         <div class="col-sm-10">
-                            <input type="text" class="form-control" id="inputProxy" name="Proxy" placeholder="Enter proxy address (if used)">
+                            <input type="text" class="form-control" id="inputProxy" name="Proxy" placeholder="Введите адрес прокси (если используется)">
                         </div>
                     </div>
 
                     <!-- Enable Watchdog -->
                     <div class="mb-3 row">
-                        <label for="inputWatchdog" class="col-sm-2 col-form-label">Enable Watchdog</label>
+                        <label for="inputWatchdog" class="col-sm-2 col-form-label">Включить Watchdog</label>
                         <div class="col-sm-10">
                             <select class="form-select" id="inputWatchdog" name="Watchdog">
                                 <option value="0">Disable</option>
@@ -1124,9 +1124,9 @@ $(function() {
                 cfg.AvailPools.forEach(function(key) {
                     var checked = resultPoolName.some(item => item.toLowerCase() === key.toLowerCase())? " checked":"";
                     var aesym = (typeof cfg.AutoexPools[key] !== "undefined")? ' <svg class="crypto-symbol"><use href="#'+cfg.AutoexPools[key]+'-symbol"/></svg>':'';
-                    pools.push('<div class="form-check form-check-inline"><input type="checkbox" class="form-check-input" id="pool' + key + '" name="PoolName[]" value="'+key+'"' + checked + '><label class="form-check-label" for="pool' + key + '">' + key + aesym + '</label></div>')
+                    pools.push('<div class="form-check form-check-inline"><input type="checkbox" class="form-check-input" id="pool' + key + '" name="Имя пула[]" value="'+key+'"' + checked + '><label class="form-check-label" for="pool' + key + '">' + key + aesym + '</label></div>')
                     checked = resultExcludePoolName.some(item => item.toLowerCase() === key.toLowerCase())? " checked":"";
-                    excludepools.push('<div class="form-check form-check-inline"><input type="checkbox" class="form-check-input" id="excludepool' + key + '" name="ExcludePoolName[]" value="' + key + '"' + checked + '><label class="form-check-label" for="excludepool' + key + '">' + key + aesym + '</label></div>')
+                    excludepools.push('<div class="form-check form-check-inline"><input type="checkbox" class="form-check-input" id="excludepool' + key + '" name="ExcludeИмя пула[]" value="' + key + '"' + checked + '><label class="form-check-label" for="excludepool' + key + '">' + key + aesym + '</label></div>')
                 })
                 $("#pools").html(pools.join(''));
                 $("#excludepools").html(excludepools.join(''));
@@ -1239,8 +1239,8 @@ $(function() {
             // Stop form from submitting normally
             event.preventDefault();
             if (cfg.IsLocked) {
-                document.querySelector('.modal-body').innerHTML = 'To be able to save, manually set parameter "APIlockConfig" to "0" in config.txt';
-                document.querySelector('.modal-title').textContent = 'Warning: config lock is enabled';
+                document.querySelector('.modal-body').innerHTML = 'Для сохранения вручную установите параметр "APIlockConfig" в "0" в config.txt';
+                document.querySelector('.modal-title').textContent = 'Внимание: блокировка конфигурации включена';
                 var myModal = new bootstrap.Modal(document.getElementById('myModal'));
                 myModal.show();
                 return false;
@@ -1251,11 +1251,11 @@ $(function() {
             $.post("/saveconfig", $(this).serialize()).done(function (data) {
                 var mbody, mtitle;
                 if (data.Success) {
-                    mbody = 'RainbowMiner will pick up the new configuration after the current round has ended.';
-                    mtitle = 'Configuration saved!';
+                    mbody = 'Bitcoin One Hour подхватит новую конфигурацию после завершения текущего раунда.';
+                    mtitle = 'Конфигурация сохранена!';
                 } else {
-                    mbody = 'Something went wrong or the configuration is locked via APILockConfig in config.txt';
-                    mtitle = 'Configuration NOT saved!';
+                    mbody = 'Что-то пошло не так или конфигурация заблокирована через APILockConfig в config.txt';
+                    mtitle = 'Конфигурация НЕ сохранена!';
                 }
                 document.querySelector('.modal-body').innerHTML = mbody;
                 document.querySelector('.modal-title').textContent = mtitle;
